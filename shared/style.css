@@ -3689,6 +3689,13 @@ a.link-button {
     text-decoration: none;
 }
 
+/* Links inside lists, tables, and sentences */
+.pair-link {
+    color: var(--color-accent-hover);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
 /* Drug summaries on physiology pages */
 .drug-name {
     display: flex;

@@ -1,6 +1,6 @@
 # Page sizes
 
-Made by `node tools/page-sizes.mjs` on 2026-11-24. Page words leave out diagrams, the Related line, references, and the review article; review words count the review article. Questions are memory / reasoning / analysis.
+Made by `node tools/page-sizes.mjs` on 2026-11-26. Page words leave out diagrams, the Related line, references, and the review article; review words count the review article. Questions are memory / reasoning / analysis.
 
 Each page's target is one question per 40 page words, rounded to the nearest 5 and kept between 10 and 50, split 2:2:1. **Change** is the number of questions to add or remove, always in groups of 5 (2 memory, 2 reasoning, 1 analysis), shown only when a page is 10 or more away from its target. An asterisk marks a quiz not yet rewritten in the new style; its change is made when it is rewritten. A dash marks a page that is not written yet.
 
@@ -10,7 +10,7 @@ Each page's target is one question per 40 page words, rounded to the nearest 5 a
 | Neurology | 57 of 102 | 43082 | 756 | 504 | 1100 |
 | Foundations | 0 of 52 | 0 | 0 | 0 | 0 |
 | Musculoskeletal | 6 of 50 | 8633 | 1439 | 0 | 215 |
-| Respiratory | 5 of 54 | 7937 | 1587 | 0 | 200 |
+| Respiratory | 59 of 59 | 63781 | 1081 | 0 | 1600 |
 | Cardiovascular | 6 of 72 | 9045 | 1508 | 0 | 230 |
 | Renal | 43 of 72 | 42988 | 1000 | 180 | 1075 |
 | Endocrine | 0 of 56 | 0 | 0 | 0 | 0 |
@@ -352,60 +352,65 @@ Each page's target is one question per 40 page words, rounded to the nearest 5 a
 | Bronchiectasis | 1308 | 0 | 3 | 0 | 0 / 0 / 0 | – | 35 | +35 |
 | Cystic Fibrosis | 1311 | 0 | 4 | 0 | 0 / 0 / 0 | – | 35 | +35 |
 | Obstructive Lung Disease: Comparison and Workup | 1101 | 0 | 1 | 0 | 0 / 0 / 0 | – | 30 | +30 |
-| Upper Respiratory Infections and Otitis Media | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Community-acquired Pneumonia | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Hospital-acquired Pneumonia | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Influenza and COVID-19 | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Lung Abscess and Aspiration | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Fungal Lung Infections | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Tuberculosis | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Respiratory Infections: Comparison and Workup | 12 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Interstitial Lung Disease | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Pneumoconiosis | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Sarcoidosis | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Restrictive Lung Disease: Comparison and Workup | 12 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Pneumothorax | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Pleural Effusion and Empyema | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Pleural Disease: Comparison and Workup | 12 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Pulmonary Embolism | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Pulmonary Hypertension | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Lung Cancer | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Mesothelioma and Mediastinal Masses | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| The Lung Nodule | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Obstructive Sleep Apnea | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Central Sleep Apnea and Obesity Hypoventilation Syndrome | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Type 1 and Type 2 Respiratory Failure | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Acute Respiratory Distress Syndrome | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Oxygen and Ventilation | 4 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Localizing Dyspnea | 4 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Localizing Cough | 4 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Localizing Hemoptysis | 4 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Breath Sounds and Chest Signs | 4 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Reading a Chest X-ray | 4 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Reading Lung Function Tests | 4 | – | – | 0 | 0 / 0 / 0 | – | – |  |
+| Upper Respiratory Infections | 1129 | 0 | 2 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| Otitis Media | 841 | 0 | 1 | 0 | 0 / 0 / 0 | – | 20 | +20 |
+| Bronchitis, Bronchiolitis, and Pertussis | 805 | 0 | 2 | 0 | 0 / 0 / 0 | – | 20 | +20 |
+| Community-acquired Pneumonia | 1070 | 0 | 2 | 0 | 0 / 0 / 0 | – | 25 | +25 |
+| Hospital-acquired Pneumonia | 757 | 0 | 2 | 0 | 0 / 0 / 0 | – | 20 | +20 |
+| Influenza and COVID-19 | 839 | 0 | 2 | 0 | 0 / 0 / 0 | – | 20 | +20 |
+| Lung Abscess and Aspiration | 768 | 0 | 1 | 0 | 0 / 0 / 0 | – | 20 | +20 |
+| Fungal Lung Infections | 968 | 0 | 2 | 0 | 0 / 0 / 0 | – | 25 | +25 |
+| Tuberculosis | 1101 | 0 | 2 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| Respiratory Infections: Comparison and Workup | 633 | 0 | 1 | 0 | 0 / 0 / 0 | – | 15 | +15 |
+| Interstitial Lung Disease | 1281 | 0 | 2 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| Pneumoconiosis | 986 | 0 | 2 | 0 | 0 / 0 / 0 | – | 25 | +25 |
+| Sarcoidosis | 1063 | 0 | 2 | 0 | 0 / 0 / 0 | – | 25 | +25 |
+| Restrictive Lung Disease: Comparison and Workup | 761 | 0 | 1 | 0 | 0 / 0 / 0 | – | 20 | +20 |
+| Pneumothorax | 1187 | 0 | 2 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| Pleural Effusion and Empyema | 1204 | 0 | 3 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| Pleural Disease: Comparison and Workup | 789 | 0 | 2 | 0 | 0 / 0 / 0 | – | 20 | +20 |
+| Pulmonary Embolism | 1373 | 0 | 4 | 0 | 0 / 0 / 0 | – | 35 | +35 |
+| Pulmonary Hypertension | 1198 | 0 | 2 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| Lung Cancer | 1329 | 0 | 3 | 0 | 0 / 0 / 0 | – | 35 | +35 |
+| Mesothelioma and Mediastinal Masses | 955 | 0 | 2 | 0 | 0 / 0 / 0 | – | 25 | +25 |
+| The Lung Nodule | 1003 | 0 | 1 | 0 | 0 / 0 / 0 | – | 25 | +25 |
+| Obstructive Sleep Apnea | 1326 | 0 | 2 | 0 | 0 / 0 / 0 | – | 35 | +35 |
+| Central Sleep Apnea and Obesity Hypoventilation Syndrome | 1275 | 0 | 2 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| Type 1 and Type 2 Respiratory Failure | 1157 | 0 | 3 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| Acute Respiratory Distress Syndrome | 1133 | 0 | 2 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| Oxygen and Ventilation | 1036 | 0 | 2 | 0 | 0 / 0 / 0 | – | 25 | +25 |
+| Localizing Dyspnea | 1520 | 0 | 1 | 0 | 0 / 0 / 0 | – | 40 | +40 |
+| Localizing Cough | 1271 | 0 | 1 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| Localizing Hemoptysis | 1231 | 0 | 1 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| Breath Sounds and Chest Signs | 1284 | 0 | 1 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| Reading a Chest X-ray | 1571 | 0 | 4 | 0 | 0 / 0 / 0 | – | 40 | +40 |
+| Reading a Chest CT | 1286 | 0 | 4 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| Reading Lung Function Tests | 1386 | 0 | 3 | 0 | 0 / 0 / 0 | – | 35 | +35 |
 
 ### Physiology (`resp/physiology.html`)
 
 | Page | Page words | Review words | Diagrams | Questions | M / R / A | Words per question | Target | Change |
 |---|---:|---:|---:|---:|---|---:|---:|---:|
-| Lung Development and Surfactant | 14 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Lung Volumes and Ventilation | 14 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Resistance and Compliance | 14 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Spirometry and Flow-volume Loops | 14 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Gas Movement and Transport | 14 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Pulmonary Circulation | 14 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| V/Q Matching | 14 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Hypoxemia and the A–a Gradient | 14 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Airway Smooth Muscle | 14 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Control of Breathing and pH | 14 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Sleep Regulation | 14 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Stages of Sleep | 14 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Bronchodilators | 4 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Inhaled Corticosteroids and Anti-inflammatory Drugs | 4 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Respiratory Antibacterials | 4 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Tuberculosis Drugs | 4 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Cough, Mucus, and Cold Drugs | 4 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| When Drugs Cause Disease | 4 | – | – | 0 | 0 / 0 / 0 | – | – |  |
+| Lung Development and Surfactant | 578 | 0 | 3 | 0 | 0 / 0 / 0 | – | 15 | +15 |
+| Lung Volumes and Ventilation | 692 | 0 | 3 | 0 | 0 / 0 / 0 | – | 15 | +15 |
+| Resistance and Compliance | 637 | 0 | 4 | 0 | 0 / 0 / 0 | – | 15 | +15 |
+| Spirometry and Flow-volume Loops | 602 | 0 | 4 | 0 | 0 / 0 / 0 | – | 15 | +15 |
+| Gas Movement and Transport | 872 | 0 | 4 | 0 | 0 / 0 / 0 | – | 20 | +20 |
+| Pulmonary Circulation | 632 | 0 | 4 | 0 | 0 / 0 / 0 | – | 15 | +15 |
+| V/Q Matching | 576 | 0 | 3 | 0 | 0 / 0 / 0 | – | 15 | +15 |
+| Hypoxemia and the A–a Gradient | 673 | 0 | 3 | 0 | 0 / 0 / 0 | – | 15 | +15 |
+| Airway Smooth Muscle | 513 | 0 | 3 | 0 | 0 / 0 / 0 | – | 15 | +15 |
+| Control of Breathing and pH | 765 | 0 | 3 | 0 | 0 / 0 / 0 | – | 20 | +20 |
+| Sleep Regulation and Stages | 942 | 0 | 5 | 0 | 0 / 0 / 0 | – | 25 | +25 |
+| Bronchodilators | 1245 | 0 | 2 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| Inhaled Corticosteroids and Anti-inflammatory Drugs | 1415 | 0 | 1 | 0 | 0 / 0 / 0 | – | 35 | +35 |
+| Airway Clearance and CFTR Drugs | 1030 | 0 | 1 | 0 | 0 / 0 / 0 | – | 25 | +25 |
+| Respiratory Antibacterials | 2077 | 0 | 1 | 0 | 0 / 0 / 0 | – | 50 | +50 |
+| Tuberculosis Drugs | 901 | 0 | 2 | 0 | 0 / 0 / 0 | – | 25 | +25 |
+| Antiviral and Antifungal Drugs | 1532 | 0 | 2 | 0 | 0 / 0 / 0 | – | 40 | +40 |
+| Pulmonary Vascular and Antifibrotic Drugs | 1005 | 0 | 1 | 0 | 0 / 0 / 0 | – | 25 | +25 |
+| Breathing, Sleep, and Smoking Cessation Drugs | 1111 | 0 | 1 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| Drugs That Cause Lung Disease | 530 | 0 | 1 | 0 | 0 / 0 / 0 | – | 15 | +15 |
 
 ## Cardiovascular
 

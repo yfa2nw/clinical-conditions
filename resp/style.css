@@ -481,3 +481,8 @@ body {
     font-size: 13px;
     font-weight: 600;
 }
+
+/* A drawing that belongs to a worked case */
+.cause-map.rs-case-figure {
+    max-width: 24rem;
+}

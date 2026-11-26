@@ -1,4 +1,5 @@
 // Prints an HTML string to a PDF with headless Edge. Used by the PDF builders in this folder.
+// Without footer text, the document's own @page rules set its margins, headers, and footers.
 import { spawn } from "node:child_process";
 import { mkdtempSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -44,7 +45,7 @@ export async function printPdf(html, output, footerText) {
     const result = await send("Page.printToPDF", {
         printBackground: true,
         preferCSSPageSize: true,
-        displayHeaderFooter: true,
+        displayHeaderFooter: Boolean(footerText),
         headerTemplate: "<span></span>",
         footerTemplate: footer,
         marginTop: 0.63,

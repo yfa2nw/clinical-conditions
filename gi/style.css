@@ -783,12 +783,6 @@
     margin-top: 28px;
 }
 
-.pair-link {
-    color: var(--color-accent-hover);
-    text-decoration: underline;
-    text-underline-offset: 3px;
-}
-
 .phys-nerve {
     fill: none;
     stroke: var(--color-bolus);
