@@ -1,5 +1,5 @@
 // Textbook chapter: Esophageal Disease: Comparison and Workup. Marks and helpers as described in gerd-esophagitis.mjs.
-import { fig, table, box, term, pageDiagram } from "../kit.mjs";
+import { fig, table, box, term, pageDiagram, flow } from "../kit.mjs";
 
 export const title = "Esophageal Disease: Comparison and Workup";
 export const blurb = "Trouble swallowing, pain, reflux, or bleeding: sorting the esophagus by pattern and test";
@@ -16,6 +16,21 @@ export const objectives = [
 ];
 
 export const opening = `<p>The esophagus has few ways to complain. Almost every disease in the last four chapters shows itself as trouble swallowing, pain, reflux, or bleeding. What separates them is the <strong>pattern over time</strong> (who, which food, how fast) and a <strong>look inside</strong>. This chapter puts the conditions side by side, adds the structural causes that have no chapter of their own, and sets out which test answers which question.</p>`;
+
+/* Dysphagia: where, then which food, then how it behaves */
+const algorithm = flow("dysphagia-flow", {
+    label: "Approach to dysphagia",
+    cols: [196, 196, 220],
+    nodes: [
+        { id: "start", c: 1, r: 0, kind: "start", lines: ["Difficulty swallowing", "Emergency? Airway, impaction, leak"] },
+        { id: "where", c: 1, r: 1, lines: ["Where does it stick?", "Starting the swallow, or after"] },
+        { id: "oro", c: 0, r: 1, kind: "test", lines: ["Oropharyngeal", "Videofluoroscopy"] },
+        { id: "food", c: 1, r: 2, lines: ["Esophageal: which food?", "EGD first if alarm features"] },
+        { id: "narrow", c: 0, r: 3, align: "left", kind: "end", lines: ["A narrowing: EGD and biopsy", "Progressive: stricture, cancer", "Intermittent: ring, EoE", "Behind the top: Zenker (barium)"] },
+        { id: "motor", c: 2, r: 3, align: "left", kind: "end", lines: ["A motility disorder", "EGD, then manometry", "Achalasia, spasm, scleroderma"] },
+    ],
+    edges: [["start", "where"], ["where", "oro", "Starting it"], ["where", "food", "Seconds after"], ["food", "narrow", "Solids only"], ["food", "motor", "Solids and liquids"]],
+});
 
 export const body = `
 <h3 id="comparison">Comparison</h3>
@@ -47,12 +62,10 @@ ${fig("structural", pageDiagram(0), "Structural causes of dysphagia along the es
 <h3 id="diagnosis">Diagnosis</h3>
 <p>EGD with biopsy is the first test for almost every alarm symptom, and the other tests answer what it cannot: shape, movement, acid, depth, or a leak. The first questions are about urgency and level: is this an emergency (airway, impaction, leak, or bleeding), and is the problem in the mouth and throat or in the chest?</p>
 ${term("Oropharyngeal dysphagia", "Difficulty starting a swallow, with cough, choking, or nasal regurgitation.")}
-<p>Oropharyngeal dysphagia, with cough, choking, or nasal regurgitation as the swallow starts, points to the striated muscle and nerves of the throat and is assessed by videofluoroscopy. Esophageal dysphagia, felt seconds after swallowing, follows the leading symptom ({t:symptom}).[[dysphagia]]</p>
-${table("symptom", "By leading symptom", ["If there is", "Consider", "Obtain"], [
+<p>Oropharyngeal dysphagia, with cough, choking, or nasal regurgitation as the swallow starts, points to the striated muscle and nerves of the throat and is assessed by videofluoroscopy. Esophageal dysphagia, felt seconds after swallowing, is sorted by which food sticks and how it behaves over time ({f:algorithm}). Other leading symptoms point elsewhere ({t:symptom}).[[dysphagia]]</p>
+${fig("algorithm", algorithm, "An approach to dysphagia. Tests are outlined in green, and the end of each path is amber.", "is-wide")}
+${table("symptom", "Other leading symptoms", ["If there is", "Consider", "Obtain"], [
     ["Heartburn, no alarm features", "GERD", "PPI trial"],
-    ["Progressive dysphagia to solids", "Stricture or cancer", "EGD"],
-    ["Intermittent dysphagia to solids", "Schatzki ring or EoE", "EGD and biopsy"],
-    ["Dysphagia to solids and liquids", "Achalasia, spasm, scleroderma", "EGD, then manometry"],
     ["Odynophagia", "Infection, pill, or caustic", "EGD"],
     ["Hematemesis", "Varices, tear, esophagitis, or ulcer", "EGD"],
     ["Severe pain after vomiting or a procedure", "Perforation", "CT"],

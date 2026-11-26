@@ -1,5 +1,5 @@
 // Builds an organ system's practice exam in one of two forms, as a PDF.
-// Run from the project root: node tools/build-form-pdf.mjs <gi|neuro> <a|b>
+// Run from the project root: node tools/build-form-pdf.mjs <gi|neuro|resp> <a|b>
 // Form A is the classic paper: 100 multiple choice questions in 120 minutes.
 // Form B is the reasoning paper, with new data and unseen mechanisms. A content file with PARTS (gi) has five timed parts;
 // one with PART1 to PART4 (neuro) has four.
@@ -12,10 +12,11 @@ import { printPdf } from "./print-pdf.mjs";
 const THEMES = {
     gi: { accent: "#0f766e", soft: "#e2f1ee", dark: "#0a3a35", band: ["#0d433d", "#06231f"], light: "#8fd8cb", deck: "#d3e6e2", base: "#9fbab5", calm: ["#eef7f5", "#d4ece7"] },
     neuro: { accent: "#4f46c8", soft: "#e9e8fb", dark: "#1b1a47", band: ["#24225e", "#0d0c26"], light: "#c3bff7", deck: "#dddcf5", base: "#a6a4cc", calm: ["#f3f2fd", "#dddbf7"] },
+    resp: { accent: "#4c7419", soft: "#e8f2d8", dark: "#1d2a14", band: ["#24380f", "#0f1a07"], light: "#c2e391", deck: "#dbe8cb", base: "#a6b893", calm: ["#f2f7ea", "#dceccb"] },
 };
 const [SYSTEM = "gi", FORM_ARG = "a"] = process.argv.slice(2);
 const FORM = FORM_ARG.toLowerCase();
-if (!THEMES[SYSTEM] || !["a", "b"].includes(FORM)) throw new Error("Usage: node tools/build-form-pdf.mjs <gi|neuro> <a|b>");
+if (!THEMES[SYSTEM] || !["a", "b"].includes(FORM)) throw new Error("Usage: node tools/build-form-pdf.mjs <gi|neuro|resp> <a|b>");
 const THEME = THEMES[SYSTEM];
 const content = await import(`./exam-${SYSTEM}-form-${FORM}.mjs`);
 const { EXAM, EXTRA_TERMS = {} } = content;
@@ -54,7 +55,8 @@ const panelStart = landing.indexOf(`<article class="world is-${SYSTEM}">`);
 const coverArt = landing.slice(landing.indexOf("<svg", panelStart), landing.indexOf("</svg>", panelStart) + 6)
     .replace(/ role="img" aria-label="[^"]*"/, ' aria-hidden="true"')
     .replace(/<text class="art-label[^"]*"[\s\S]*?<\/text>/g, "")
-    .replace(/<path class="(?:gi-bolus|neuro-pulse)[^"]*"[^>]*\/>/g, "");
+    .replace(/<path class="(?:gi-bolus|neuro-pulse|lung-air is-)[^"]*"[^>]*\/>/g, "")
+    .replace(/<circle class="loop-point"[^>]*\/>/g, "");
 const totalMinutes = isA ? EXAM.minutes : EXAM.parts.reduce((t, p) => t + p.minutes, 0);
 const totalQuestions = isA ? 100 : FIVE ? FIVE.reduce((t, p) => t + p.sets.reduce((u, x) => u + setQuestions(x).length, 0), 0) : (content.PART1 || []).reduce((t, p) => t + p.questions.length, 0)
     + (content.PART2 || []).reduce((t, c) => t + c.stages.reduce((u, st) => u + st.questions.length, 0), 0)
@@ -408,6 +410,17 @@ const html = `<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>
     .cover-art .neuro-trace { fill: none; stroke: var(--art); stroke-linecap: round; stroke-linejoin: round; stroke-width: 3; }
     .cover-art .neuro-post { fill: none; stroke: var(--art); stroke-linecap: round; stroke-width: 2.5; }
     .cover-art .neuro-transmitter { display: none; }
+    .cover-art svg:has(.lungs) { overflow: hidden; }
+    .cover-art .lung { fill: none; stroke: var(--art); stroke-linejoin: round; stroke-width: 2.5; }
+    .cover-art .lung-fissure { fill: none; stroke: var(--art); stroke-width: 1.5; opacity: 0.45; }
+    .cover-art .lung-airway { fill: none; stroke: var(--art); stroke-linecap: round; stroke-width: 1.5; }
+    .cover-art .lung-airway.is-d0 { stroke-width: 12; } .cover-art .lung-airway.is-d1 { stroke-width: 8; } .cover-art .lung-airway.is-d2 { stroke-width: 4.5; } .cover-art .lung-airway.is-d3 { stroke-width: 3; } .cover-art .lung-airway.is-d4 { stroke-width: 2; }
+    .cover-art .lung-rings { fill: none; stroke: var(--art); stroke-dasharray: 2 6; stroke-width: 12; opacity: 0.5; }
+    .cover-art .lung-alveoli { fill: none; stroke: var(--art); stroke-linecap: round; stroke-width: 4; }
+    .cover-art .lung-diaphragm { fill: none; stroke: var(--art); stroke-width: 3; }
+    .cover-art .loop-axis { fill: none; stroke: var(--art); stroke-width: 1.5; opacity: 0.45; }
+    .cover-art .loop-ghost { fill: none; stroke: var(--art); stroke-width: 1.5; stroke-dasharray: 2 5; opacity: 0.4; }
+    .cover-art .loop-trace { fill: none; stroke: var(--art); stroke-linecap: round; stroke-linejoin: round; stroke-width: 3; }
     .cover-band { position: absolute; left: 0; right: 0; bottom: 0; }
     .headline { position: absolute; left: 16mm; right: 16mm; bottom: 34mm; }
     .headline .kicker { margin-bottom: 3mm; }

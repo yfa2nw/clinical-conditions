@@ -6,7 +6,7 @@ Each page's target is one question per 40 page words, rounded to the nearest 5 a
 
 | System | Pages written | Page words | Average per page | Questions | Target for written pages |
 |---|---|---:|---:|---:|---:|
-| GI | 78 of 78 | 98530 | 1263 | 905 | 2335 |
+| GI | 79 of 79 | 99694 | 1262 | 905 | 2365 |
 | Neurology | 57 of 102 | 43082 | 756 | 504 | 1100 |
 | Foundations | 0 of 52 | 0 | 0 | 0 | 0 |
 | Musculoskeletal | 6 of 50 | 8633 | 1439 | 0 | 215 |
@@ -93,7 +93,8 @@ Each page's target is one question per 40 page words, rounded to the nearest 5 a
 | Liver Function | 1406 | 1720 | 6 | 40 | 16 / 16 / 8 | 35 | 35 |  |
 | Digestion and Absorption* | 923 | 910 | 7 | 33 | 17 / 16 / 0 | 28 | 25 | -8 |
 | Enteric Nervous System* | 817 | 848 | 5 | 9 | 5 / 4 / 0 | 91 | 20 | +11 |
-| Motility by Region | 1551 | 0 | 10 | 0 | 0 / 0 / 0 | – | 40 | +40 |
+| Deglutition | 1520 | 0 | 4 | 0 | 0 / 0 / 0 | – | 40 | +40 |
+| Motility by Region | 1195 | 0 | 7 | 0 | 0 / 0 / 0 | – | 30 | +30 |
 | Emetic Center | 747 | 844 | 3 | 25 | 10 / 10 / 5 | 30 | 20 |  |
 | Immune System of the Gut* | 1172 | 1116 | 4 | 9 | 7 / 2 / 0 | 130 | 30 | +21 |
 | Acid-Suppressing and Protective Drugs* | 1041 | 1034 | 2 | 5 | 1 / 4 / 0 | 208 | 25 | +20 |

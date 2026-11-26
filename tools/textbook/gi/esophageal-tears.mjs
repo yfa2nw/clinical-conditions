@@ -1,5 +1,5 @@
 // Textbook chapter: Esophageal Tears and Varices. Marks and helpers as described in gerd-esophagitis.mjs.
-import { fig, table, box, term, pageDiagram } from "../kit.mjs";
+import { fig, table, box, term, pageDiagram, flow } from "../kit.mjs";
 
 export const title = "Esophageal Tears and Varices";
 export const blurb = "A wall that splits under pressure, and veins that burst under it";
@@ -22,6 +22,26 @@ export const objectives = [
 
 export const opening = `<p>The esophagus can fail suddenly in two ways. It can <strong>tear</strong>, when pressure rises faster than the wall can stretch or an instrument breaks it, and the depth of the tear decides whether it bleeds or leaks. Or its <strong>veins</strong> can burst, when portal hypertension forces blood through the submucosal veins of the lower esophagus until they balloon into varices. A shallow tear that bleeds, a full-thickness one that leaks, and a varix that ruptures look alike only in that each follows a trigger; their courses and treatments differ completely.[[perforation,varices]]</p>
 <p>A simple rule frames the chapter. Bleeding without pain suggests a tear or a varix, and pain without much bleeding suggests a perforation.</p>`;
+
+/* Bleed or leak: the first decision */
+const algorithm = flow("tears-flow", {
+    label: "Approach to hematemesis or chest pain after vomiting or a procedure",
+    cols: [190, 210, 200],
+    nodes: [
+        { id: "start", c: 1, r: 0, kind: "start", lines: ["Hematemesis, or pain after", "vomiting or a procedure"] },
+        { id: "resus", c: 1, r: 1, kind: "treat", lines: ["Resuscitate", "Airway; hemoglobin 70–80 g/L"] },
+        { id: "leak", c: 1, r: 2, lines: ["Pain, crepitus, or effusion?", "Signs of a leak"] },
+        { id: "ct", c: 0, r: 3, kind: "test", lines: ["CT with oral", "water-soluble contrast"] },
+        { id: "perf", c: 0, r: 4, kind: "end", lines: ["Leak: perforation", "NPO, ABX, drain, surgeon"] },
+        { id: "liver", c: 2, r: 3, lines: ["Liver disease likely?", "Stigmata, known cirrhosis"] },
+        { id: "drugs", c: 2, r: 4, kind: "treat", lines: ["Vasoactive drug", "and ceftriaxone first"] },
+        { id: "egd", c: 1, r: 4, kind: "test", lines: ["EGD", "After resuscitation"] },
+        { id: "varix", c: 2, r: 5, kind: "end", lines: ["Varices: band", "Pre-emptive TIPS if high risk"] },
+        { id: "tear", c: 1, r: 5, kind: "end", lines: ["Mallory-Weiss tear: PPI;", "clip if bleeding. Or an ulcer"] },
+    ],
+    edges: [["start", "resus"], ["resus", "leak"], ["leak", "ct", "Yes"], ["ct", "perf"], ["leak", "liver", "No: a bleed"],
+        ["liver", "drugs", "Yes"], ["liver", "egd", "No"], ["drugs", "varix", "EGD within 12 hours"], ["egd", "tear"]],
+});
 
 export const body = `
 <h3 id="pathophysiology">Pathophysiology</h3>
@@ -59,7 +79,8 @@ ${table("apart", "Telling them apart", ["Feature", "Mallory-Weiss", "Perforation
 <p>The complications follow from blood loss or contamination. Varices cause hemorrhagic shock, hepatic encephalopathy (blood in the gut is a protein load), acute kidney injury, infection, and rebleeding, most within 6 weeks. Perforation causes mediastinitis, empyema, and sepsis, and late fistula and stricture. Variceal bleeding carries a mortality of 10–20% at 6 weeks.[[varices]]</p>
 
 <h3 id="diagnosis">Diagnosis</h3>
-<p>Airway and circulation come before any test. The first decision is whether this is a bleed or a leak: <strong>bleeding goes to EGD</strong>, after resuscitation and within 12 hours if varices are likely, while a <strong>suspected perforation goes to CT</strong> with oral water-soluble contrast first.[[baveno,perforation]]</p>
+<p>Airway and circulation come before any test. The first decision is whether this is a bleed or a leak: <strong>bleeding goes to EGD</strong>, after resuscitation and within 12 hours if varices are likely, while a <strong>suspected perforation goes to CT</strong> with oral water-soluble contrast first.[[baveno,perforation]] {f:algorithm} sets out the path.</p>
+${fig("algorithm", algorithm, "Bleed or leak: the first decision. Tests are outlined in green, treatments are filled, and the end of each path is amber.", "is-wide")}
 <h4>Perforation</h4>
 <p>CT shows air, fluid, and the leak, and is the best first test. A chest x-ray (CXR) may show pneumomediastinum, an effusion, or the V sign, streaks of air behind the heart shaped like a V, but it can be normal early. A contrast swallow (water-soluble first, then barium if negative) misses 10–38%. Pleural fluid with a pH below 6, high amylase, or food particles points to a leak. EGD is used only when the answer is unclear or to treat.[[perforation,boerhaave]]</p>
 <h4>Bleeding</h4>

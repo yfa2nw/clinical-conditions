@@ -1,5 +1,5 @@
 // Textbook chapter: Esophageal Motility Disorders. Marks and helpers as described in gerd-esophagitis.mjs.
-import { fig, table, box, term, pageDiagram } from "../kit.mjs";
+import { fig, table, box, term, pageDiagram, flow } from "../kit.mjs";
 
 export const title = "Esophageal Motility Disorders";
 export const blurb = "When the sphincter will not open, or the body cannot push";
@@ -24,6 +24,22 @@ export const objectives = [
 
 export const opening = `<p>A swallow is a timed sequence. The lower esophageal sphincter (LES) relaxes first, the esophageal body follows with a wave that sweeps from top to bottom, and the bolus arrives at an open door. <strong>Motility disorders</strong> are failures of that sequence: a sphincter that will not open, a body that contracts too early or too hard, or one that barely contracts at all. They share one clue that separates them from a narrowing. Because the fault is in movement rather than in the size of the lumen, liquids stick as well as solids.</p>
 <p>They are uncommon. Achalasia, the best understood, affects about 1 in 100000 people a year.[[achalasia]] Yet they are easily missed: heartburn is common in achalasia and leads to years of treatment for reflux, and chest pain from spasm is often first investigated as cardiac.[[achalasia,patel]]</p>`;
+
+/* Diagnosis of dysphagia to solids and liquids, ending in the Chicago 4.0 reading */
+const algorithm = flow("motility-flow", {
+    label: "Approach to suspected esophageal dysmotility",
+    cols: [210, 176, 226],
+    nodes: [
+        { id: "start", c: 1, r: 0, kind: "start", lines: ["Dysphagia to solids", "and liquids"] },
+        { id: "egd", c: 1, r: 1, kind: "test", lines: ["EGD with biopsies", "Cancer, stricture, EoE?"] },
+        { id: "found", c: 2, r: 1, kind: "end", lines: ["Treat what it shows", "Mass at the EGJ: CT, EUS"] },
+        { id: "hrm", c: 1, r: 2, kind: "test", lines: ["Manometry, off opioids", "Does the LES relax (IRP)?"] },
+        { id: "tight", c: 0, r: 3, align: "left", lines: ["IRP high", "No peristalsis: achalasia,", "type I, II, or III by pattern", "Some peristalsis: EGJ outflow", "obstruction; confirm by TBE or FLIP"] },
+        { id: "open", c: 2, r: 3, align: "left", lines: ["IRP normal: read the wave", "Premature (DL < 4.5 s): spasm", "Too strong (DCI > 8000):", "hypercontractile", "Weak in over 70%: ineffective", "None: absent contractility"] },
+        { id: "unclear", c: 1, r: 4, kind: "note", lines: ["Unclear, or not matching", "symptoms: TBE or FLIP"] },
+    ],
+    edges: [["start", "egd"], ["egd", "found", "Found"], ["egd", "hrm", "Normal"], ["hrm", "tight", "Does not relax"], ["hrm", "open", "Relaxes"]],
+});
 
 export const body = `
 <h3 id="pathophysiology">Pathophysiology</h3>
@@ -78,15 +94,8 @@ ${term("Pressure map", "Manometry plotted with time across, the esophagus down, 
 <li><strong>How strong is it?</strong> The distal contractile integral (DCI) measures vigor: below 100 mmHg·s·cm failed, 100–450 weak, over 8000 hypercontractile.</li>
 </ul>
 ${fig("maps", pageDiagram(3, { relabel: { E: "A", F: "B", G: "C", H: "D", I: "E", J: "F" } }), "Manometry pressure maps. A, normal: a diagonal wave and an LES that opens. B, type I achalasia: no wave and no pressure, late and dilated. C, type II: the whole esophagus pressurizes at once in 20% or more of swallows. D, type III: premature, spastic contractions in 20% or more. E, distal spasm: the LES opens, but the wave comes early. F, hypercontractile: the LES opens, with a very strong wave.")}
-<p>The answers combine into a diagnosis ({t:chicago}). Achalasia has three types, and the type predicts the response to treatment: type II responds best and type III least.</p>
-${table("chicago", "Reading manometry step by step (Chicago 4.0)", ["LES relaxes?", "Peristalsis", "Diagnosis"], [
-    ["No", "None", "Achalasia types I–III"],
-    ["No, lying and upright", "Some, with increased pressure in the bolus", "EGJ outflow obstruction: needs symptoms and TBE or FLIP to confirm"],
-    ["Yes", "None", "Absent contractility"],
-    ["Yes", "Premature in 20% or more", "Distal spasm"],
-    ["Yes", "Very strong in 20% or more", "Hypercontractile"],
-    ["Yes", "Weak in over 70%", "Ineffective motility"],
-])}
+<p>The answers combine into a diagnosis ({f:algorithm}). Achalasia has three types, and the type predicts the response to treatment: type II responds best and type III least.[[chicago,patel]]</p>
+${fig("algorithm", algorithm, "An approach to suspected dysmotility, ending in the Chicago 4.0 reading of manometry. Tests are outlined in green.", "is-wide")}
 <h4>Other tests</h4>
 <p>A <strong>barium swallow</strong> shows the bird's beak, a dilated esophagus, and no gastric air bubble in achalasia, and a corkscrew in spasm. The TBE measures the barium column at 1, 2, and 5 minutes, which also follows treatment. FLIP measures how far the EGJ opens. pH monitoring asks whether reflux drives spasm.[[chicago,patel]] CT is for <strong>pseudoachalasia</strong>, a cancer at the junction that mimics achalasia, suspected over the age of 50–60 with less than 6 months of symptoms and rapid weight loss. Other mimics are GERD (acid taste, PPI response), EoE (solids, impaction, atopy), stricture or cancer (solids before liquids), and oropharyngeal dysphagia (cough and nasal regurgitation).</p>
 <p>The cause is then sought: opioids and other drugs (2–4, 7), autoantibodies with absent contractility, anti-centromere and anti-Scl-70 antibodies with skin and nail-fold changes for scleroderma (6), and travel and <em>Trypanosoma</em> serology for Chagas disease (7).</p>

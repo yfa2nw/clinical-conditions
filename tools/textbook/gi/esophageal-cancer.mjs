@@ -1,5 +1,5 @@
 // Textbook chapter: Barrett Esophagus and Esophageal Cancer. Marks and helpers as described in gerd-esophagitis.mjs.
-import { fig, table, box, term, pageDiagram } from "../kit.mjs";
+import { fig, table, box, term, pageDiagram, flow } from "../kit.mjs";
 
 export const title = "Barrett Esophagus and Esophageal Cancer";
 export const blurb = "Two cancers with different causes, sites, and treatments, and the lesion that comes before one of them";
@@ -19,6 +19,25 @@ export const objectives = [
 ];
 
 export const opening = `<p>Esophageal cancer is two diseases that share an organ. <strong>Squamous cell carcinoma</strong> arises from the native lining, driven mainly by tobacco and alcohol, and accounts for about 85% of cases worldwide, most of them in eastern Asia and Africa. <strong>Adenocarcinoma</strong> arises in the lower esophagus from <strong>Barrett esophagus</strong>, columnar lining that has replaced squamous lining after years of reflux; it dominates in high-income countries and is rising.[[sung]] Both present late, because the esophagus stretches until the lumen is mostly closed, and both spread early, because the esophagus has lymphatics in its mucosa and no serosa to hold a tumor in.[[sung,cancer]]</p>`;
+
+/* From the first EGD to Barrett surveillance or a stage-based treatment */
+const algorithm = flow("cancer-flow", {
+    label: "Approach to suspected Barrett esophagus or esophageal cancer",
+    cols: [190, 210, 200],
+    nodes: [
+        { id: "start", c: 1, r: 0, kind: "start", lines: ["Dysphagia with weight loss", "Or bleeding, or screening"] },
+        { id: "egd", c: 1, r: 1, kind: "test", lines: ["EGD with biopsy", "Within 2 weeks"] },
+        { id: "barrett", c: 0, r: 2, kind: "test", lines: ["Barrett esophagus", "Prague C and M; biopsies"] },
+        { id: "survey", c: 0, r: 3, kind: "end", lines: ["Surveil or eradicate", "By length and dysplasia,", "confirmed by a second pathologist"] },
+        { id: "cancer", c: 2, r: 2, kind: "test", lines: ["Cancer: CT and PET-CT", "Chest and abdomen"] },
+        { id: "distant", c: 2, r: 3, lines: ["Distant spread?"] },
+        { id: "eus", c: 1, r: 4, kind: "test", lines: ["EUS", "Depth and nodes; fitness"] },
+        { id: "palliate", c: 2, r: 4, kind: "end", lines: ["Palliation", "Drugs and stents"] },
+        { id: "stage", c: 1, r: 5, align: "left", kind: "end", lines: ["Treat by depth", "T1a: endoscopic resection", "T1b–T2, no nodes: surgery", "T3, T4a, or nodes:", "treatment, then surgery"] },
+    ],
+    edges: [["start", "egd"], ["egd", "barrett", "Salmon mucosa"], ["egd", "cancer", "Tumor"], ["barrett", "survey"], ["cancer", "distant"],
+        ["distant", "palliate", "Yes"], ["distant", "eus", "No"], ["eus", "stage"]],
+});
 
 export const body = `
 <h3 id="pathophysiology">Pathophysiology</h3>
@@ -64,7 +83,8 @@ ${table("spread", "Signs of local and distant spread", ["Sign", "Means"], [
 <p>Signs of spread follow from what lies beside the esophagus ({t:spread}). <strong>Obstruction and malnutrition</strong> are the main causes of decline. Others are aspiration, a tracheoesophageal fistula (mostly squamous), aortic erosion with massive bleeding, metastases to the liver, lung, and bone, and second cancers of the head, neck, and lung after squamous cell carcinoma, from the same exposures.</p>
 
 <h3 id="diagnosis">Diagnosis</h3>
-<p>EGD with biopsy diagnoses both Barrett esophagus and cancer. Dysphagia or bleeding with weight loss warrants EGD within 2 weeks.</p>
+<p>EGD with biopsy diagnoses both Barrett esophagus and cancer, and the path then divides ({f:algorithm}). Dysphagia or bleeding with weight loss warrants EGD within 2 weeks.</p>
+${fig("algorithm", algorithm, "From the first EGD to Barrett surveillance or treatment by stage. Tests are outlined in green, and the end of each path is amber.", "is-wide")}
 <h4>Barrett esophagus</h4>
 ${term("Prague criteria", "C, the circumferential length of Barrett mucosa; M, the maximal length, to the tip of the longest tongue.")}
 <p>The diagnosis needs <strong>salmon-colored mucosa extending 1 cm or more above the EGJ, with intestinal metaplasia on biopsy</strong>.[[acg]] The junction is the top of the gastric folds, and the extent is recorded by the Prague criteria ({f:prague}). Biopsies are taken from four quadrants every 2 cm (every 1 cm if dysplasia has been seen), plus any visible lesion. Dysplasia is confirmed by a second expert pathologist, because agreement on low-grade dysplasia is poor and many cases are downgraded on review.[[acg]] Screening once is offered for chronic reflux with 3 or more risk factors: male sex, age over 50, White race, smoking, obesity, or a first-degree relative.[[acg]]</p>

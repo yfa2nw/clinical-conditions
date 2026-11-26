@@ -1,7 +1,7 @@
 // Textbook chapter: GERD and Esophagitis. Plain HTML with these marks, filled in by tools/build-textbook-pdf.mjs:
 //   [[katz,lyon]]   citations, by key in `sources`          {f:wall} {t:drugs}   cross-references to a figure or table
 //   fig(key, svg, caption)   table(key, caption, head, rows)   box(kind, title, html)   term(name, meaning): a margin definition
-import { fig, table, box, term, pageDiagram } from "../kit.mjs";
+import { fig, table, box, term, pageDiagram, flow } from "../kit.mjs";
 
 export const title = "GERD and Esophagitis";
 export const blurb = "Five ways the esophageal lining is injured, and why reflux is by far the most common";
@@ -50,24 +50,25 @@ ${lane(46, "Esophageal body")}${lane(104, "LES")}${lane(162, "Crural diaphragm")
 })();
 
 /* Decision pathway for suspected reflux */
-const algorithm = (() => {
-    const b = (x, y, w, h, lines, cls = "") => `<g class="tb-node ${cls}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="8"/>${lines.map((l, i) => `<text class="${i ? "is-sub" : ""}" x="${x + w / 2}" y="${y + h / 2 + 4 + (i - (lines.length - 1) / 2) * 15}" text-anchor="middle">${l}</text>`).join("")}</g>`;
-    const a = (d) => `<path class="tb-arrow" d="${d}" marker-end="url(#tb-tip)"/>`;
-    const l = (x, y, t, anchor = "start") => `<text class="tb-edge" x="${x}" y="${y}" text-anchor="${anchor}">${t}</text>`;
-    return `<svg viewBox="0 0 640 424" role="img" aria-label="Approach to suspected reflux"><defs><marker id="tb-tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="tb-tip" d="M0 0L10 5L0 10Z"/></marker></defs>
-${b(200, 4, 220, 48, ["Heartburn or regurgitation", "With chest pain: ECG first"], "is-start")}
-${a("M310 52V80")}${b(200, 82, 220, 48, ["Alarm features?", "Or several Barrett risk factors"])}
-${a("M420 106H478")}${l(449, 99, "Yes", "middle")}${b(480, 82, 156, 48, ["EGD first", "Then treat the cause"], "is-test")}
-${a("M310 130V160")}${l(318, 150, "No")}${b(200, 162, 220, 48, ["PPI trial, 8 weeks", "Once daily before a meal"], "is-treat")}
-${a("M200 186H150")}${l(175, 179, "Better", "middle")}${b(4, 162, 144, 48, ["Stop the PPI", "Or the least that works"], "is-treat")}
-${a("M310 210V240")}${l(318, 230, "No response, or relapse")}${b(200, 242, 220, 48, ["EGD", "Off PPI for 2–4 weeks"], "is-test")}
-${a("M420 266H478")}${l(449, 259, "Shows", "middle")}${b(480, 236, 156, 60, ["LA grade B, C, or D,", "Barrett esophagus,", "or peptic stricture"])}
-${a("M558 296V324")}
-${a("M310 290V320")}${l(318, 310, "Normal, or grade A")}${b(200, 322, 220, 48, ["pH monitoring", "Off PPI, up to 96 hours"], "is-test")}
-${a("M420 346H478")}${l(449, 339, "&gt; 6%", "middle")}${b(480, 326, 156, 40, ["GERD is proven"], "is-end")}
-${a("M200 346H150")}${l(175, 339, "&lt; 4%", "middle")}${b(4, 316, 144, 60, ["GERD unlikely", "Hypersensitivity, or", "functional heartburn"], "is-end")}
-${a("M310 370V392")}${l(310, 410, "AET 4–6%: weigh the other evidence", "middle")}</svg>`;
-})();
+const algorithm = flow("gerd-flow", {
+    label: "Approach to suspected reflux",
+    cols: [144, 220, 156],
+    nodes: [
+        { id: "start", c: 1, r: 0, kind: "start", lines: ["Heartburn or regurgitation", "With chest pain: ECG first"] },
+        { id: "alarm", c: 1, r: 1, lines: ["Alarm features?", "Or several Barrett risk factors"] },
+        { id: "egd1", c: 2, r: 1, kind: "test", lines: ["EGD first", "Then treat the cause"] },
+        { id: "ppi", c: 1, r: 2, kind: "treat", lines: ["PPI trial, 8 weeks", "Once daily before a meal"] },
+        { id: "stop", c: 0, r: 2, kind: "treat", lines: ["Stop the PPI", "Or the least that works"] },
+        { id: "egd2", c: 1, r: 3, kind: "test", lines: ["EGD", "Off PPI for 2–4 weeks"] },
+        { id: "proof", c: 2, r: 3, lines: ["LA grade B, C, or D,", "Barrett esophagus,", "or peptic stricture"] },
+        { id: "ph", c: 1, r: 4, kind: "test", lines: ["pH monitoring", "Off PPI, up to 96 hours"] },
+        { id: "proven", c: 2, r: 4, kind: "end", lines: ["GERD is proven"] },
+        { id: "unlikely", c: 0, r: 4, kind: "end", lines: ["GERD unlikely", "Hypersensitivity, or", "functional heartburn"] },
+        { id: "gray", c: 1, r: 5, kind: "note", lines: ["AET 4–6%: weigh the other evidence"] },
+    ],
+    edges: [["start", "alarm"], ["alarm", "egd1", "Yes"], ["alarm", "ppi", "No"], ["ppi", "stop", "Better"], ["ppi", "egd2", "No response, or relapse"],
+        ["egd2", "proof", "Shows"], ["proof", "proven"], ["egd2", "ph", "Normal, or grade A"], ["ph", "proven", "> 6%"], ["ph", "unlikely", "< 4%"], ["ph", "gray"]],
+});
 
 export const body = `
 <h3 id="normal">The normal esophagus and its defenses</h3>

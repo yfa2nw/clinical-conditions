@@ -320,6 +320,7 @@ const STYLES = `
     .tb-arrow { fill: none; stroke: #5b6470; stroke-width: 1.5; }
     .tb-tip { fill: #5b6470; }
     .tb-edge { fill: #5b6470; font-size: 11px; font-style: italic; }
+    .tb-node.is-note text { fill: #5b6470; font-size: 11px; font-style: italic; font-weight: 400; }
 
     .abbr { columns: 3; column-gap: 7mm; }
     .abbr p { margin: 0 0 1.2mm; font: 8.2pt/1.36 var(--sans); break-inside: avoid; }
