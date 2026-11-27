@@ -1,5 +1,5 @@
 // Content of the GI practice exam, Form B, read by tools/build-form-pdf.mjs gi b.
-// Five timed parts, 200 minutes, 160 points: 1 Foundations (8 problems of 5), 2 Reasoning (6 stations of 5),
+// Five timed parts in two sittings, 270 minutes, 160 points (Parts 1 and 2, a 90-minute break, then Parts 3 to 5): 1 Foundations (8 problems of 5), 2 Reasoning (6 stations of 5),
 // 3 Clinical Scenarios (3 patients of 15), 4 Pharmacology (5 patients, 15 multiple-choice questions of 1), 5 Research Analysis (1 paper of 30).
 // The previous four-part exam is kept, unlinked, in exam-gi-form-b-old.mjs.
 // Form B rewards inference: every piece of data in a passage is needed, most questions need two or more of them, and
@@ -16,12 +16,15 @@ export const EXAM = {
     title: "Gastrointestinal Practice Exam, Form B",
     system: "Gastrointestinal",
     deck: "Five parts that ask you to reason past what you have memorized: problems, stations, unfolding patients, drug choices, and a research paper.",
+    // Two sittings: Parts 1 and 2, a 90-minute break, then Parts 3 to 5
+    sittings: [[1, 2], [3, 4, 5]],
+    breakMinutes: 90,
     parts: [
-        { name: "Foundations", focus: "How the gut is built and how it works, from new data", questions: "8 problems", points: 40, minutes: 45 },
-        { name: "Reasoning", focus: "Where is the fault, and what could mislead?", questions: "6 stations", points: 30, minutes: 40 },
+        { name: "Foundations", focus: "How the gut is built and how it works, from new data", questions: "8 problems", points: 40, minutes: 60 },
+        { name: "Reasoning", focus: "Where is the fault, and what could mislead?", questions: "6 stations", points: 30, minutes: 60 },
         { name: "Clinical Scenarios", focus: "Three patients, followed over stages of new data", questions: "3 scenarios", points: 45, minutes: 60 },
-        { name: "Pharmacology", focus: "Multiple choice: the right drug, the reason for it, and its risk", questions: "15 questions", points: 15, minutes: 20 },
-        { name: "Research Analysis", focus: "One published trial: what it shows and what it cannot", questions: "1 paper", points: 30, minutes: 35 },
+        { name: "Pharmacology", focus: "Multiple choice: the right drug, the reason for it, and its risk", questions: "15 questions", points: 15, minutes: 30 },
+        { name: "Research Analysis", focus: "One published trial: what it shows and what it cannot", questions: "1 paper", points: 30, minutes: 60 },
     ],
 };
 

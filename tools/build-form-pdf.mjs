@@ -58,6 +58,11 @@ const coverArt = landing.slice(landing.indexOf("<svg", panelStart), landing.inde
     .replace(/<path class="(?:gi-bolus|neuro-pulse|lung-air is-)[^"]*"[^>]*\/>/g, "")
     .replace(/<circle class="loop-point"[^>]*\/>/g, "");
 const totalMinutes = isA ? EXAM.minutes : EXAM.parts.reduce((t, p) => t + p.minutes, 0);
+// Five-part forms are taken in sittings (EXAM.sittings: part numbers per sitting) with a break between them
+const SITTINGS = !isA && EXAM.sittings ? EXAM.sittings : null;
+const sittingOf = (n) => (SITTINGS ? SITTINGS.findIndex((st) => st.includes(n)) : -1);
+const NUMBER_WORDS = ["zero", "one", "two", "three", "four"];
+const sittingMinutes = (st) => st.reduce((t, n) => t + EXAM.parts[n - 1].minutes, 0);
 const totalQuestions = isA ? 100 : FIVE ? FIVE.reduce((t, p) => t + p.sets.reduce((u, x) => u + setQuestions(x).length, 0), 0) : (content.PART1 || []).reduce((t, p) => t + p.questions.length, 0)
     + (content.PART2 || []).reduce((t, c) => t + c.stages.reduce((u, st) => u + st.questions.length, 0), 0)
     + (content.PART3?.questions?.length || 0) + (content.PART4?.questions?.length || 0);
@@ -100,18 +105,18 @@ function matrixHtml() {
 }
 const formB = isA ? "" : `
         <div class="facts">
-            <div><strong>${totalMinutes} minutes</strong><span>in ${FIVE ? "five" : "four"} timed parts</span></div>
+            <div><strong>${totalMinutes} minutes</strong><span>${SITTINGS ? `in ${NUMBER_WORDS[SITTINGS.length]} sittings, with a ${EXAM.breakMinutes}-minute break` : `in ${FIVE ? "five" : "four"} timed parts`}</span></div>
             <div><strong>${totalQuestions} questions</strong><span>mostly short written answers</span></div>
             <div><strong>${totalPoints} points</strong><span>marked by reasoning step</span></div>
         </div>
         <table class="structure"><thead><tr><th>Part</th><th>Focus</th><th>Questions</th><th>Points</th><th>Time</th></tr></thead><tbody>
-            ${EXAM.parts.map((part, i) => `<tr><td>Part ${i + 1}</td><td><strong>${part.name}.</strong> ${part.focus}</td><td>${part.questions}</td><td>${part.points}</td><td>${part.minutes} min</td></tr>`).join("")}
-            <tr class="total"><td></td><td>Total</td><td></td><td>${totalPoints}</td><td>${totalMinutes} min</td></tr>
+            ${EXAM.parts.map((part, i) => `${SITTINGS && sittingOf(i + 1) > 0 && SITTINGS[sittingOf(i + 1)][0] === i + 1 ? `<tr class="break"><td></td><td><em>Break</em></td><td></td><td></td><td>${EXAM.breakMinutes} min</td></tr>` : ""}<tr><td>Part ${i + 1}</td><td><strong>${part.name}.</strong> ${part.focus}</td><td>${part.questions}</td><td>${part.points}</td><td>${part.minutes} min</td></tr>`).join("")}
+            <tr class="total"><td></td><td>Total${SITTINGS ? ", without the break" : ""}</td><td></td><td>${totalPoints}</td><td>${totalMinutes} min</td></tr>
         </tbody></table>
         ${FIVE ? matrixHtml() : '<p class="formats-note">The question formats, and how each is marked, are on the next page.</p>'}
         <p class="kicker">Taking the exam</p>
         <ul>
-            <li>Take one part at a time and time each part separately. Do not return to a part once its time is up. A short break between parts is allowed.</li>
+            ${SITTINGS ? `<li><strong>The exam is taken in ${NUMBER_WORDS[SITTINGS.length]} sittings.</strong> ${SITTINGS.map((st, k) => `Sitting ${k + 1} is ${st.length > 2 ? `Parts ${st.slice(0, -1).join(", ")}, and ${st[st.length - 1]}` : `Parts ${st.join(" and ")}`} (${sittingMinutes(st)} minutes)`).join("; ")}, with a ${EXAM.breakMinutes}-minute break between them. Within a sitting, time each part separately and move straight on to the next; do not return to a part once its time is up.</li>` : "<li>Take one part at a time and time each part separately. Do not return to a part once its time is up. A short break between parts is allowed.</li>"}
             <li><strong>Some questions describe a disease or drug you have not studied.</strong> Everything you need is in the passage or its supplementary material; the task is to apply what you know to it.</li>
             <li><strong>In Part ${FIVE ? 3 : 2}, each stage of a ${FIVE ? "scenario" : "case"} starts on a new page.</strong> Answer the questions on a page before turning it, and <strong>do not turn back</strong>: later stages can reveal earlier answers. The opening is repeated at the top of its later pages.</li>${FIVE ? "<li>All patients and their data are invented, except in Part 5.</li>" : ""}
             <li>Answers are marked by step, such as the mechanism, the finding it predicts, and the next step, so show your reasoning even when you are unsure of the final answer. Words beyond a limit are not marked.</li>
@@ -368,7 +373,7 @@ if (FIVE) {
             ? `<article class="case${j ? " is-new" : ""}">${head(set, j)}<div class="passage">${set.opening}${set.stages[0].passage}</div>${set.stages[0].questions.map(questionHtml).join("")}${set.stages.slice(1).map((st, k) => `<div class="stage"><p class="turn">Do not turn back · ${p.unit} ${j + 1}, stage ${k + 2} of ${set.stages.length}</p><p class="recap">${set.recap}</p><div class="passage">${st.passage}</div>${st.questions.map(questionHtml).join("")}</div>`).join("")}</article>`
             : p.paper ? `<article class="paper">${head(set, j)}<div class="passage paper-text">${set.passage}</div></article><div class="paper-questions">${set.questions.map(questionHtml).join("")}</div>`
             : `<article class="problem">${head(set, j)}<div class="passage">${set.passage}</div>${set.questions.map(questionHtml).join("")}</article>`).join("");
-        return `<section class="part"><header class="page-head"><h1>Part ${i + 1}</h1><p>${part.name}<span>${part.minutes} minutes · ${part.points} points</span></p></header><p class="part-intro">${p.intro}</p>${sets}<p class="finished">${last ? "You have finished the exam. The answers and explanations follow." : `You have finished Part ${i + 1}. Stop the timer; take a short break if you need one before starting Part ${i + 2}.`}</p></section>`;
+        return `<section class="part"><header class="page-head"><h1>Part ${i + 1}</h1><p>${part.name}<span>${part.minutes} minutes · ${part.points} points</span></p></header><p class="part-intro">${p.intro}</p>${sets}<p class="finished">${last ? "You have finished the exam. The answers and explanations follow." : (SITTINGS && sittingOf(i + 2) !== sittingOf(i + 1) ? `You have finished Part ${i + 1} and sitting ${sittingOf(i + 1) + 1}. Stop the timer and take the ${EXAM.breakMinutes}-minute break before starting Part ${i + 2}.` : SITTINGS ? `You have finished Part ${i + 1}. Stop the timer and start Part ${i + 2}.` : `You have finished Part ${i + 1}. Stop the timer; take a short break if you need one before starting Part ${i + 2}.`)}</p></section>`;
     }).join("");
     fiveAnswers = `<section class="answers"><header class="page-head"><h1>Answers</h1><p>Parts 1 to 5<span>${totalPoints} points</span></p></header>${numbered.map((p, i) => `<h2 class="answer-part${i ? " is-new" : ""}">Part ${i + 1} · ${EXAM.parts[i].name}</h2>${p.sets.map((set, j) => `${p.paper ? "" : `<p class="kicker">${p.unit} ${j + 1}</p>`}${set.recap ? `<p class="recap">${set.recap}</p>` : ""}${setQuestions(set).map(answerHtml).join("")}${set.keyPoints ? `<div class="key-points"><p class="marking-label">Key points</p><ul>${set.keyPoints.map((k) => `<li>${k}</li>`).join("")}</ul></div>` : ""}`).join("")}`).join("")}</section>`;
     const refs = numbered.flatMap((p) => p.sets.flatMap((x) => x.references || []));
@@ -571,6 +576,7 @@ const html = `<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>
     .order { margin: 1mm 0 0; padding: 0; list-style: none; }
     .order li { display: flex; align-items: center; gap: 3mm; margin-bottom: 1.6mm; }
     .order b { flex: none; width: 6.5mm; height: 5.5mm; border: 0.6pt solid #a9b3ba; border-radius: 1.2mm; }
+    .structure tr.break td { color: var(--muted, #6b7280); font-size: 9pt; }
     .finished { margin: 6mm 0 0; padding-top: 3mm; border-top: 0.6pt solid var(--line); color: var(--dark); font-style: italic; }
     .answer p { margin: 0 0 1.5mm; }
     .account.is-answer tbody th { width: 52mm; }

@@ -12,7 +12,7 @@ export const CHANGE_AT = 10;
 // The article's visible text, without its diagrams, Related line, references, title, or review article
 export function pageWords(article) {
     const body = article
-        .replace(/<dialog class="quick-review"[\s\S]*?<\/dialog>/, "")
+        .replace(/<dialog class="quick-review"[\s\S]*?<\/dialog>/g, "")
         .replace(/<section class="references"[\s\S]*?<\/section>/, "")
         .replace(/<p class="see-also">[\s\S]*?<\/p>/, "")
         .replace(/<h2[^>]*>[\s\S]*?<\/h2>/, "")

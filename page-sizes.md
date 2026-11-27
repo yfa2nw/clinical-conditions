@@ -1,18 +1,18 @@
 # Page sizes
 
-Made by `node tools/page-sizes.mjs` on 2026-11-26. Page words leave out diagrams, the Related line, references, and the review article; review words count the review article. Questions are memory / reasoning / analysis.
+Made by `node tools/page-sizes.mjs` on 2026-11-27. Page words leave out diagrams, the Related line, references, and the review article; review words count the review article. Questions are memory / reasoning / analysis.
 
 Each page's target is one question per 40 page words, rounded to the nearest 5 and kept between 10 and 50, split 2:2:1. **Change** is the number of questions to add or remove, always in groups of 5 (2 memory, 2 reasoning, 1 analysis), shown only when a page is 10 or more away from its target. An asterisk marks a quiz not yet rewritten in the new style; its change is made when it is rewritten. A dash marks a page that is not written yet.
 
 | System | Pages written | Page words | Average per page | Questions | Target for written pages |
 |---|---|---:|---:|---:|---:|
-| GI | 79 of 79 | 99694 | 1262 | 905 | 2365 |
-| Neurology | 57 of 102 | 43082 | 756 | 504 | 1100 |
+| GI | 79 of 79 | 95203 | 1205 | 905 | 2365 |
+| Neurology | 57 of 102 | 42637 | 748 | 504 | 1090 |
 | Foundations | 0 of 52 | 0 | 0 | 0 | 0 |
 | Musculoskeletal | 6 of 50 | 8633 | 1439 | 0 | 215 |
 | Respiratory | 59 of 59 | 63781 | 1081 | 0 | 1600 |
 | Cardiovascular | 6 of 72 | 9045 | 1508 | 0 | 230 |
-| Renal | 43 of 72 | 42988 | 1000 | 180 | 1075 |
+| Renal | 58 of 71 | 78187 | 1348 | 180 | 1920 |
 | Endocrine | 0 of 56 | 0 | 0 | 0 | 0 |
 | Review | 0 of 55 | 0 | 0 | 0 | 0 |
 
@@ -98,11 +98,11 @@ Each page's target is one question per 40 page words, rounded to the nearest 5 a
 | Emetic Center | 747 | 844 | 3 | 25 | 10 / 10 / 5 | 30 | 20 |  |
 | Immune System of the Gut* | 1172 | 1116 | 4 | 9 | 7 / 2 / 0 | 130 | 30 | +21 |
 | Acid-Suppressing and Protective Drugs* | 1041 | 1034 | 2 | 5 | 1 / 4 / 0 | 208 | 25 | +20 |
-| Anti-Infectives* | 3227 | 1372 | 2 | 2 | 0 / 2 / 0 | 1614 | 50 | +48 |
-| Antiemetics, Motility, and Pain Drugs* | 3820 | 710 | 3 | 2 | 2 / 0 / 0 | 1910 | 50 | +48 |
+| Anti-Infectives* | 2055 | 2544 | 2 | 2 | 0 / 2 / 0 | 1028 | 50 | +48 |
+| Antiemetics, Motility, and Pain Drugs* | 2092 | 2438 | 3 | 2 | 2 / 0 / 0 | 1046 | 50 | +48 |
 | Laxatives and Antidiarrheals* | 1179 | 880 | 2 | 3 | 1 / 2 / 0 | 393 | 30 | +27 |
 | IBD and Immune Drugs* | 1440 | 1103 | 1 | 5 | 2 / 3 / 0 | 288 | 35 | +30 |
-| Liver Drugs* | 4038 | 946 | 3 | 3 | 1 / 2 / 0 | 1346 | 50 | +47 |
+| Liver Drugs* | 2447 | 2537 | 3 | 3 | 1 / 2 / 0 | 816 | 50 | +47 |
 | Replacement Therapy* | 724 | 679 | 1 | 2 | 0 / 2 / 0 | 362 | 20 | +18 |
 | GI Cancer Drugs | 449 | 0 | 1 | 0 | 0 / 0 / 0 | – | 10 | +10 |
 | Drugs That Cause GI Disease* | 398 | 389 | 0 | 2 | 2 / 0 / 0 | 199 | 10 | +8 |
@@ -214,7 +214,7 @@ Each page's target is one question per 40 page words, rounded to the nearest 5 a
 | Blood Pressure and Brain Pressure Drugs* | 385 | 605 | 1 | 2 | 1 / 1 / 0 | 193 | 10 | +8 |
 | Antiseizure Drugs* | 1130 | 1359 | 1 | 9 | 4 / 5 / 0 | 126 | 30 | +21 |
 | MS, NMOSD, and MOGAD Drugs* | 1091 | 1329 | 0 | 5 | 3 / 2 / 0 | 218 | 25 | +20 |
-| Spasticity, Bladder, Autonomic, and Vertigo Drugs* | 1203 | 678 | 2 | 2 | 0 / 2 / 0 | 602 | 30 | +28 |
+| Spasticity, Bladder, Autonomic, and Vertigo Drugs* | 758 | 1123 | 2 | 2 | 0 / 2 / 0 | 379 | 20 | +18 |
 | Dementia and Mood Drugs* | 419 | 621 | 1 | 3 | 1 / 2 / 0 | 140 | 10 | +7 |
 | Movement Disorder Drugs* | 753 | 1011 | 1 | 4 | 1 / 3 / 0 | 188 | 20 | +16 |
 | Analgesics and Anesthetics* | 596 | 805 | 1 | 2 | 1 / 1 / 0 | 298 | 15 | +13 |
@@ -509,46 +509,45 @@ Each page's target is one question per 40 page words, rounded to the nearest 5 a
 | Acute Tubular Necrosis | 1488 | 1487 | 2 | 0 | 0 / 0 / 0 | – | 35 | +35 |
 | Acute Interstitial Nephritis | 981 | 1055 | 2 | 0 | 0 / 0 / 0 | – | 25 | +25 |
 | AKI: Comparison and Workup | 1546 | 1211 | 1 | 40 | 16 / 16 / 8 | 39 | 40 |  |
-| Chronic Kidney Disease | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Complications of Chronic Kidney Disease | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Dialysis and Transplant | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Chronic Kidney Disease: Comparison and Workup | 12 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Minimal Change Disease, FSGS, and Membranous Nephropathy | 881 | 845 | 6 | 0 | 0 / 0 / 0 | – | 20 | +20 |
-| Diabetic Kidney Disease and Amyloid Nephropathy | 753 | 755 | 5 | 0 | 0 / 0 / 0 | – | 20 | +20 |
-| Anti-GBM Disease, ANCA-Associated Vasculitis, and Alport Syndrome | 818 | 873 | 6 | 0 | 0 / 0 / 0 | – | 20 | +20 |
-| IgA Nephropathy, PSGN, and MPGN | 914 | 889 | 7 | 0 | 0 / 0 / 0 | – | 25 | +25 |
-| Glomerular Disease: Comparison and Workup | 1781 | 1103 | 15 | 0 | 0 / 0 / 0 | – | 45 | +45 |
-| Thrombotic Microangiopathy | 1103 | 964 | 4 | 0 | 0 / 0 / 0 | – | 30 | +30 |
-| Renal Artery Disease | 802 | 830 | 2 | 0 | 0 / 0 / 0 | – | 20 | +20 |
-| Renal Vein Thrombosis | 689 | 726 | 2 | 0 | 0 / 0 / 0 | – | 15 | +15 |
-| Polycystic Kidney Disease | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Other Cystic and Inherited Kidney Disease | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Cystitis | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Pyelonephritis | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Kidney Stones | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Urinary Tract Obstruction | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Renal Cell Carcinoma and Wilms Tumor | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Bladder Cancer | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Hypovolemia | 1109 | 1608 | 1 | 0 | 0 / 0 / 0 | – | 30 | +30 |
-| Hypervolemia | 1172 | 1424 | 1 | 0 | 0 / 0 / 0 | – | 30 | +30 |
-| Fluid Volume: Comparison and Workup | 818 | 637 | 0 | 0 | 0 / 0 / 0 | – | 20 | +20 |
-| Hyponatremia | 1529 | 1922 | 2 | 0 | 0 / 0 / 0 | – | 40 | +40 |
-| Hypernatremia | 1095 | 1401 | 2 | 0 | 0 / 0 / 0 | – | 25 | +25 |
-| Syndrome of Inappropriate ADH Secretion (SIADH) | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Diabetes Insipidus | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Sodium Disorders: Comparison and Workup | 1117 | 643 | 0 | 0 | 0 / 0 / 0 | – | 30 | +30 |
-| Hypokalemia | 1353 | 1403 | 3 | 0 | 0 / 0 / 0 | – | 35 | +35 |
-| Hyperkalemia | 1070 | 1268 | 3 | 0 | 0 / 0 / 0 | – | 25 | +25 |
-| Hypoaldosteronism and Hyperaldosteronism | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Potassium Disorders: Comparison and Workup | 1151 | 1049 | 0 | 0 | 0 / 0 / 0 | – | 30 | +30 |
-| Hypocalcemia | 1001 | 1149 | 2 | 0 | 0 / 0 / 0 | – | 25 | +25 |
-| Hypercalcemia | 823 | 1012 | 2 | 0 | 0 / 0 / 0 | – | 20 | +20 |
-| Hypomagnesemia | 721 | 915 | 1 | 0 | 0 / 0 / 0 | – | 20 | +20 |
-| Hypermagnesemia | 659 | 787 | 1 | 0 | 0 / 0 / 0 | – | 15 | +15 |
-| Hypophosphatemia and Hyperphosphatemia | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Calcium and Magnesium Disorders: Comparison and Workup | 953 | 762 | 0 | 0 | 0 / 0 / 0 | – | 25 | +25 |
-| Metabolic Acidosis | 1602 | 2187 | 2 | 28 | 9 / 12 / 7 | 57 | 40 | +12 |
-| Metabolic Alkalosis | 1048 | 1388 | 2 | 38 | 13 / 15 / 10 | 28 | 25 | -13 |
+| Chronic Kidney Disease | 2390 | 0 | 4 | 0 | 0 / 0 / 0 | – | 50 | +50 |
+| Complications of Chronic Kidney Disease | 2116 | 0 | 2 | 0 | 0 / 0 / 0 | – | 50 | +50 |
+| Dialysis | 1449 | 0 | 1 | 0 | 0 / 0 / 0 | – | 35 | +35 |
+| Kidney Transplant | 1456 | 0 | 1 | 0 | 0 / 0 / 0 | – | 35 | +35 |
+| Minimal Change Disease, FSGS, and Membranous Nephropathy | 1332 | 842 | 6 | 0 | 0 / 0 / 0 | – | 35 | +35 |
+| Diabetic Kidney Disease | 1065 | 755 | 4 | 0 | 0 / 0 / 0 | – | 25 | +25 |
+| Paraprotein and Amyloid Kidney Disease | 1238 | 0 | 3 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| Anti-GBM Disease, ANCA-Associated Vasculitis, and Alport Syndrome | 1250 | 873 | 6 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| IgA Nephropathy, PSGN, and MPGN | 1369 | 889 | 7 | 0 | 0 / 0 / 0 | – | 35 | +35 |
+| Lupus Nephritis | 1212 | 0 | 4 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| Glomerular Disease: Comparison and Workup | 1610 | 1103 | 15 | 0 | 0 / 0 / 0 | – | 40 | +40 |
+| Thrombotic Microangiopathy | 1215 | 964 | 4 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| Renal Artery Disease | 1071 | 831 | 2 | 0 | 0 / 0 / 0 | – | 25 | +25 |
+| Renal Vein Thrombosis | 1027 | 726 | 2 | 0 | 0 / 0 / 0 | – | 25 | +25 |
+| Polycystic Kidney Disease | 1875 | 0 | 1 | 0 | 0 / 0 / 0 | – | 45 | +45 |
+| Kidney Cysts: Comparison and Workup | 1073 | 0 | 1 | 0 | 0 / 0 / 0 | – | 25 | +25 |
+| Cystitis | 1917 | 0 | 1 | 0 | 0 / 0 / 0 | – | 50 | +50 |
+| Pyelonephritis | 1664 | 0 | 1 | 0 | 0 / 0 / 0 | – | 40 | +40 |
+| Kidney Stones | 1824 | 0 | 1 | 0 | 0 / 0 / 0 | – | 45 | +45 |
+| Urinary Tract Obstruction | 1580 | 0 | 2 | 0 | 0 / 0 / 0 | – | 40 | +40 |
+| Kidney Tumors | 1499 | 0 | 1 | 0 | 0 / 0 / 0 | – | 35 | +35 |
+| Bladder and Urothelial Cancer | 1318 | 0 | 1 | 0 | 0 / 0 / 0 | – | 35 | +35 |
+| Hypovolemia | 1626 | 1613 | 1 | 0 | 0 / 0 / 0 | – | 40 | +40 |
+| Hypervolemia | 1606 | 1429 | 1 | 0 | 0 / 0 / 0 | – | 40 | +40 |
+| Hyponatremia | 1877 | 1929 | 2 | 0 | 0 / 0 / 0 | – | 45 | +45 |
+| Hypernatremia | 1596 | 1408 | 2 | 0 | 0 / 0 / 0 | – | 40 | +40 |
+| Syndrome of Inappropriate ADH Secretion (SIADH) | 1741 | 0 | 1 | 0 | 0 / 0 / 0 | – | 45 | +45 |
+| Diabetes Insipidus | 1674 | 0 | 1 | 0 | 0 / 0 / 0 | – | 40 | +40 |
+| Water and Sodium: Comparison and Workup | 1702 | 1284 | 0 | 0 | 0 / 0 / 0 | – | 45 | +45 |
+| Hypokalemia | 1724 | 1402 | 3 | 0 | 0 / 0 / 0 | – | 45 | +45 |
+| Hyperkalemia | 1550 | 1267 | 3 | 0 | 0 / 0 / 0 | – | 40 | +40 |
+| Aldosterone Disorders | 2019 | 0 | 1 | 0 | 0 / 0 / 0 | – | 50 | +50 |
+| Potassium Disorders: Comparison and Workup | 1260 | 1048 | 0 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| Calcium Disorders | 2045 | 2164 | 4 | 0 | 0 / 0 / 0 | – | 50 | +50 |
+| Magnesium Disorders | 1627 | 1706 | 2 | 0 | 0 / 0 / 0 | – | 40 | +40 |
+| Phosphate Disorders | 1621 | 0 | 1 | 0 | 0 / 0 / 0 | – | 40 | +40 |
+| Calcium, Magnesium, and Phosphate: Comparison and Workup | 1291 | 766 | 0 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| Metabolic Acidosis | 1602 | 2186 | 2 | 28 | 9 / 12 / 7 | 57 | 40 | +12 |
+| Metabolic Alkalosis | 1048 | 1387 | 2 | 38 | 13 / 15 / 10 | 28 | 25 | -13 |
 | Respiratory Acidosis and Alkalosis | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
 | Acid-base Disorders: Comparison and Workup | 987 | 806 | 0 | 14 | 8 / 3 / 3 | 71 | 25 | +11 |
 | Reading a Urinalysis | 4 | – | – | 0 | 0 / 0 / 0 | – | – |  |
@@ -568,11 +567,11 @@ Each page's target is one question per 40 page words, rounded to the nearest 5 a
 | Tubular Acidosis and Transport Defects | 14 | – | – | 0 | 0 / 0 / 0 | – | – |  |
 | Fluids | 1296 | 1322 | 3 | 0 | 0 / 0 / 0 | – | 30 | +30 |
 | Volume and Osmolality Regulation | 586 | 577 | 0 | 0 | 0 / 0 / 0 | – | 15 | +15 |
-| Renin-Angiotensin-Aldosterone System | 567 | 556 | 1 | 0 | 0 / 0 / 0 | – | 15 | +15 |
+| Renin-Angiotensin-Aldosterone System | 566 | 555 | 1 | 0 | 0 / 0 / 0 | – | 15 | +15 |
 | ADH and Thirst | 443 | 497 | 0 | 0 | 0 / 0 / 0 | – | 10 | +10 |
 | SNS and Natriuretic Peptides | 413 | 477 | 0 | 0 | 0 / 0 / 0 | – | 10 | +10 |
-| Potassium Balance | 902 | 811 | 3 | 0 | 0 / 0 / 0 | – | 25 | +25 |
-| Calcium, Phosphate, and Magnesium Balance | 864 | 891 | 2 | 0 | 0 / 0 / 0 | – | 20 | +20 |
+| Potassium Balance | 901 | 811 | 3 | 0 | 0 / 0 / 0 | – | 25 | +25 |
+| Calcium, Phosphate, and Magnesium Balance | 868 | 895 | 2 | 0 | 0 / 0 / 0 | – | 20 | +20 |
 | Acid-base Balance | 1418 | 1238 | 2 | 0 | 0 / 0 / 0 | – | 35 | +35 |
 | Kidney Endocrine Function | 14 | – | – | 0 | 0 / 0 / 0 | – | – |  |
 | Diuretics | 4 | – | – | 0 | 0 / 0 / 0 | – | – |  |

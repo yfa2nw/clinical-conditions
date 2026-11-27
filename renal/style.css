@@ -273,6 +273,28 @@ body {
     stroke-width: 1.5;
 }
 
+/* A risk grid, such as the KDIGO heat map, from low to very high */
+.rn-risk {
+    stroke: var(--color-surface);
+    stroke-width: 2;
+}
+
+.rn-risk.is-low {
+    fill: color-mix(in srgb, var(--color-correct) 26%, var(--color-surface));
+}
+
+.rn-risk.is-moderate {
+    fill: color-mix(in srgb, var(--color-up) 18%, var(--color-surface));
+}
+
+.rn-risk.is-high {
+    fill: color-mix(in srgb, var(--color-up) 42%, var(--color-surface));
+}
+
+.rn-risk.is-very-high {
+    fill: color-mix(in srgb, var(--color-wrong) 42%, var(--color-surface));
+}
+
 /* Arterioles whose width shows their tone, and the urinary tract */
 .rn-art {
     fill: none;

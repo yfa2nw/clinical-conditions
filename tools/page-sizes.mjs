@@ -53,14 +53,14 @@ for (const system of SYSTEMS) {
         articles.sort((a, b) => (order.indexOf(a.id) + 1 || 1e6) - (order.indexOf(b.id) + 1 || 1e6));
         for (const { id, html: article } of articles) {
             const title = (article.match(/<h2[^>]*>([\s\S]*?)<\/h2>/) || [, id])[1].replace(/<[^>]+>/g, "").trim();
-            const review = (article.match(/<dialog class="quick-review"[\s\S]*?<\/dialog>/) || [""])[0];
+            const review = [...article.matchAll(/<dialog class="quick-review"[\s\S]*?<\/dialog>/g)].map((m) => m[0]).join(" ");
             const size = pageWords(article);
             const questions = bank.filter((q) => q.condition === id);
             rows.push({
                 page: file === "index.html" ? "Conditions" : "Physiology",
                 title, id, pending: /pending-content/.test(article),
                 words: size, review: words(review),
-                diagrams: (article.replace(review, "").match(/<svg/g) || []).length,
+                diagrams: (article.replace(/<dialog class="quick-review"[\s\S]*?<\/dialog>/g, "").match(/<svg/g) || []).length,
                 questions: questions.length,
                 kinds: ["memory", "reasoning", "analysis"].map((k) => questions.filter((q) => q.kind === k).length),
                 goal: quizGoal(size, questions.length),
