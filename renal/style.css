@@ -557,3 +557,12 @@ body {
         left: -42px;
     }
 }
+
+/* Imaging films: dark in either theme */
+.rn-film { fill: #0d1216; stroke: #3b454c; stroke-width: 1; }
+.rn-film-gray { fill: #4d575e; }
+.rn-film-bright { fill: #aab4bb; }
+.rn-film-white { fill: #e4e9ec; }
+.rn-film-dark { fill: #05080a; }
+.rn-film-shadow { fill: #000; opacity: 0.85; }
+.rn-film-label { fill: var(--color-text-muted); font-size: 12px; font-weight: 600; }

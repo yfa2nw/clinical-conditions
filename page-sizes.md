@@ -1,6 +1,6 @@
 # Page sizes
 
-Made by `node tools/page-sizes.mjs` on 2026-11-27. Page words leave out diagrams, the Related line, references, and the review article; review words count the review article. Questions are memory / reasoning / analysis.
+Made by `node tools/page-sizes.mjs` on 2026-11-29. Page words leave out diagrams, the Related line, references, and the review article; review words count the review article. Questions are memory / reasoning / analysis.
 
 Each page's target is one question per 40 page words, rounded to the nearest 5 and kept between 10 and 50, split 2:2:1. **Change** is the number of questions to add or remove, always in groups of 5 (2 memory, 2 reasoning, 1 analysis), shown only when a page is 10 or more away from its target. An asterisk marks a quiz not yet rewritten in the new style; its change is made when it is rewritten. A dash marks a page that is not written yet.
 
@@ -10,9 +10,9 @@ Each page's target is one question per 40 page words, rounded to the nearest 5 a
 | Neurology | 57 of 102 | 42637 | 748 | 504 | 1090 |
 | Foundations | 0 of 52 | 0 | 0 | 0 | 0 |
 | Musculoskeletal | 6 of 50 | 8633 | 1439 | 0 | 215 |
-| Respiratory | 59 of 59 | 63781 | 1081 | 0 | 1600 |
+| Respiratory | 59 of 59 | 63812 | 1082 | 0 | 1600 |
 | Cardiovascular | 6 of 72 | 9045 | 1508 | 0 | 230 |
-| Renal | 58 of 71 | 78187 | 1348 | 180 | 1920 |
+| Renal | 75 of 75 | 100782 | 1344 | 180 | 2490 |
 | Endocrine | 0 of 56 | 0 | 0 | 0 | 0 |
 | Review | 0 of 55 | 0 | 0 | 0 | 0 |
 
@@ -377,7 +377,7 @@ Each page's target is one question per 40 page words, rounded to the nearest 5 a
 | The Lung Nodule | 1003 | 0 | 1 | 0 | 0 / 0 / 0 | – | 25 | +25 |
 | Obstructive Sleep Apnea | 1326 | 0 | 2 | 0 | 0 / 0 / 0 | – | 35 | +35 |
 | Central Sleep Apnea and Obesity Hypoventilation Syndrome | 1275 | 0 | 2 | 0 | 0 / 0 / 0 | – | 30 | +30 |
-| Type 1 and Type 2 Respiratory Failure | 1157 | 0 | 3 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| Type 1 and Type 2 Respiratory Failure | 1188 | 0 | 3 | 0 | 0 / 0 / 0 | – | 30 | +30 |
 | Acute Respiratory Distress Syndrome | 1133 | 0 | 2 | 0 | 0 / 0 / 0 | – | 30 | +30 |
 | Oxygen and Ventilation | 1036 | 0 | 2 | 0 | 0 / 0 / 0 | – | 25 | +25 |
 | Localizing Dyspnea | 1520 | 0 | 1 | 0 | 0 / 0 / 0 | – | 40 | +40 |
@@ -513,7 +513,7 @@ Each page's target is one question per 40 page words, rounded to the nearest 5 a
 | Complications of Chronic Kidney Disease | 2116 | 0 | 2 | 0 | 0 / 0 / 0 | – | 50 | +50 |
 | Dialysis | 1449 | 0 | 1 | 0 | 0 / 0 / 0 | – | 35 | +35 |
 | Kidney Transplant | 1456 | 0 | 1 | 0 | 0 / 0 / 0 | – | 35 | +35 |
-| Minimal Change Disease, FSGS, and Membranous Nephropathy | 1332 | 842 | 6 | 0 | 0 / 0 / 0 | – | 35 | +35 |
+| Minimal Change Disease, FSGS, and Membranous Nephropathy | 1348 | 842 | 6 | 0 | 0 / 0 / 0 | – | 35 | +35 |
 | Diabetic Kidney Disease | 1065 | 755 | 4 | 0 | 0 / 0 / 0 | – | 25 | +25 |
 | Paraprotein and Amyloid Kidney Disease | 1238 | 0 | 3 | 0 | 0 / 0 / 0 | – | 30 | +30 |
 | Anti-GBM Disease, ANCA-Associated Vasculitis, and Alport Syndrome | 1250 | 873 | 6 | 0 | 0 / 0 / 0 | – | 30 | +30 |
@@ -527,10 +527,10 @@ Each page's target is one question per 40 page words, rounded to the nearest 5 a
 | Kidney Cysts: Comparison and Workup | 1073 | 0 | 1 | 0 | 0 / 0 / 0 | – | 25 | +25 |
 | Cystitis | 1917 | 0 | 1 | 0 | 0 / 0 / 0 | – | 50 | +50 |
 | Pyelonephritis | 1664 | 0 | 1 | 0 | 0 / 0 / 0 | – | 40 | +40 |
-| Kidney Stones | 1824 | 0 | 1 | 0 | 0 / 0 / 0 | – | 45 | +45 |
+| Kidney Stones | 1827 | 0 | 1 | 0 | 0 / 0 / 0 | – | 45 | +45 |
 | Urinary Tract Obstruction | 1580 | 0 | 2 | 0 | 0 / 0 / 0 | – | 40 | +40 |
 | Kidney Tumors | 1499 | 0 | 1 | 0 | 0 / 0 / 0 | – | 35 | +35 |
-| Bladder and Urothelial Cancer | 1318 | 0 | 1 | 0 | 0 / 0 / 0 | – | 35 | +35 |
+| Bladder and Urothelial Cancer | 1319 | 0 | 1 | 0 | 0 / 0 / 0 | – | 35 | +35 |
 | Hypovolemia | 1626 | 1613 | 1 | 0 | 0 / 0 / 0 | – | 40 | +40 |
 | Hypervolemia | 1606 | 1429 | 1 | 0 | 0 / 0 / 0 | – | 40 | +40 |
 | Hyponatremia | 1877 | 1929 | 2 | 0 | 0 / 0 / 0 | – | 45 | +45 |
@@ -546,39 +546,43 @@ Each page's target is one question per 40 page words, rounded to the nearest 5 a
 | Magnesium Disorders | 1627 | 1706 | 2 | 0 | 0 / 0 / 0 | – | 40 | +40 |
 | Phosphate Disorders | 1621 | 0 | 1 | 0 | 0 / 0 / 0 | – | 40 | +40 |
 | Calcium, Magnesium, and Phosphate: Comparison and Workup | 1291 | 766 | 0 | 0 | 0 / 0 / 0 | – | 30 | +30 |
-| Metabolic Acidosis | 1602 | 2186 | 2 | 28 | 9 / 12 / 7 | 57 | 40 | +12 |
-| Metabolic Alkalosis | 1048 | 1387 | 2 | 38 | 13 / 15 / 10 | 28 | 25 | -13 |
-| Respiratory Acidosis and Alkalosis | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Acid-base Disorders: Comparison and Workup | 987 | 806 | 0 | 14 | 8 / 3 / 3 | 71 | 25 | +11 |
-| Reading a Urinalysis | 4 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Reading UECs and Urine Electrolytes | 4 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Reading a Blood Gas | 4 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Hematuria and Proteinuria | 4 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Localizing Edema | 4 | – | – | 0 | 0 / 0 / 0 | – | – |  |
+| Metabolic Acidosis | 1901 | 2186 | 2 | 28 | 9 / 12 / 7 | 68 | 50 | +22 |
+| Metabolic Alkalosis | 1439 | 1387 | 2 | 38 | 13 / 15 / 10 | 38 | 35 | -3 |
+| Respiratory Acidosis and Alkalosis | 1318 | 0 | 1 | 0 | 0 / 0 / 0 | – | 35 | +35 |
+| Acid-base Disorders: Comparison and Workup | 1301 | 806 | 0 | 14 | 8 / 3 / 3 | 93 | 35 | +21 |
+| Localizing Hematuria and Proteinuria | 1141 | 0 | 1 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| Localizing Edema | 1023 | 0 | 2 | 0 | 0 / 0 / 0 | – | 25 | +25 |
+| Reading a Urinalysis | 1285 | 0 | 2 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| Reading UECs and Urine Electrolytes | 1291 | 0 | 1 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| Reading a Blood Gas | 1168 | 0 | 1 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| Reading Kidney Imaging | 1122 | 0 | 1 | 0 | 0 / 0 / 0 | – | 30 | +30 |
 
 ### Physiology (`renal/physiology.html`)
 
 | Page | Page words | Review words | Diagrams | Questions | M / R / A | Words per question | Target | Change |
 |---|---:|---:|---:|---:|---|---:|---:|---:|
 | Nephron Structure | 641 | 658 | 1 | 0 | 0 / 0 / 0 | – | 15 | +15 |
-| Glomerular Filtration | 1141 | 797 | 1 | 0 | 0 / 0 / 0 | – | 30 | +30 |
-| Tubular Transport | 729 | 631 | 2 | 0 | 0 / 0 / 0 | – | 20 | +20 |
-| Urine Concentration and Dilution | 698 | 650 | 1 | 0 | 0 / 0 / 0 | – | 15 | +15 |
-| Tubular Acidosis and Transport Defects | 14 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Fluids | 1296 | 1322 | 3 | 0 | 0 / 0 / 0 | – | 30 | +30 |
-| Volume and Osmolality Regulation | 586 | 577 | 0 | 0 | 0 / 0 / 0 | – | 15 | +15 |
-| Renin-Angiotensin-Aldosterone System | 566 | 555 | 1 | 0 | 0 / 0 / 0 | – | 15 | +15 |
-| ADH and Thirst | 443 | 497 | 0 | 0 | 0 / 0 / 0 | – | 10 | +10 |
-| SNS and Natriuretic Peptides | 413 | 477 | 0 | 0 | 0 / 0 / 0 | – | 10 | +10 |
-| Potassium Balance | 901 | 811 | 3 | 0 | 0 / 0 / 0 | – | 25 | +25 |
-| Calcium, Phosphate, and Magnesium Balance | 868 | 895 | 2 | 0 | 0 / 0 / 0 | – | 20 | +20 |
-| Acid-base Balance | 1418 | 1238 | 2 | 0 | 0 / 0 / 0 | – | 35 | +35 |
-| Kidney Endocrine Function | 14 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Diuretics | 4 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| RAAS and SGLT2 Drugs | 4 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Electrolyte and Binder Drugs | 4 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Drug Dosing and Dialysis | 4 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| When Drugs Cause Disease | 4 | – | – | 0 | 0 / 0 / 0 | – | – |  |
+| Glomerular Filtration | 1324 | 797 | 2 | 0 | 0 / 0 / 0 | – | 35 | +35 |
+| Tubular Transport | 1024 | 631 | 5 | 0 | 0 / 0 / 0 | – | 25 | +25 |
+| Urine Concentration and Dilution | 827 | 650 | 1 | 0 | 0 / 0 / 0 | – | 20 | +20 |
+| Renal Tubular Acidosis and Tubulopathies | 1648 | 0 | 1 | 0 | 0 / 0 / 0 | – | 40 | +40 |
+| Fluids | 1502 | 1322 | 3 | 0 | 0 / 0 / 0 | – | 40 | +40 |
+| Volume and Osmolality Regulation | 740 | 577 | 1 | 0 | 0 / 0 / 0 | – | 20 | +20 |
+| Renin-Angiotensin-Aldosterone System | 671 | 555 | 1 | 0 | 0 / 0 / 0 | – | 15 | +15 |
+| ADH and Thirst | 589 | 497 | 1 | 0 | 0 / 0 / 0 | – | 15 | +15 |
+| SNS and Natriuretic Peptides | 422 | 477 | 0 | 0 | 0 / 0 / 0 | – | 10 | +10 |
+| Potassium Balance | 1024 | 811 | 3 | 0 | 0 / 0 / 0 | – | 25 | +25 |
+| Calcium, Phosphate, and Magnesium Balance | 972 | 895 | 2 | 0 | 0 / 0 / 0 | – | 25 | +25 |
+| Acid-base Balance | 1520 | 1238 | 2 | 0 | 0 / 0 / 0 | – | 40 | +40 |
+| Kidney Hormones | 807 | 0 | 1 | 0 | 0 / 0 / 0 | – | 20 | +20 |
+| Diuretics | 1064 | 0 | 1 | 0 | 0 / 0 / 0 | – | 25 | +25 |
+| RAAS and SGLT2 Drugs | 1138 | 0 | 1 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| Water and Electrolyte Drugs | 1436 | 0 | 1 | 0 | 0 / 0 / 0 | – | 35 | +35 |
+| Mineral, Bone, and Anemia Drugs | 1255 | 0 | 1 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| Immunosuppressants and Complement Inhibitors | 1452 | 0 | 1 | 0 | 0 / 0 / 0 | – | 35 | +35 |
+| Urinary Tract Drugs | 1476 | 0 | 1 | 0 | 0 / 0 / 0 | – | 35 | +35 |
+| Prescribing in Kidney Disease | 705 | 0 | 1 | 0 | 0 / 0 / 0 | – | 20 | +20 |
+| Drugs That Cause Kidney Disease | 686 | 0 | 1 | 0 | 0 / 0 / 0 | – | 15 | +15 |
 
 ## Endocrine
 

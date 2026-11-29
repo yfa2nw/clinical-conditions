@@ -1,5 +1,5 @@
 // Builds an organ system's practice exam in one of two forms, as a PDF.
-// Run from the project root: node tools/build-form-pdf.mjs <gi|neuro|resp> <a|b>
+// Run from the project root: node tools/build-form-pdf.mjs <gi|neuro|resp|renal> <a|b>
 // Form A is the classic paper: 100 multiple choice questions in 120 minutes.
 // Form B is the reasoning paper, with new data and unseen mechanisms. A content file with PARTS (gi) has five timed parts;
 // one with PART1 to PART4 (neuro) has four.
@@ -13,10 +13,11 @@ const THEMES = {
     gi: { accent: "#0f766e", soft: "#e2f1ee", dark: "#0a3a35", band: ["#0d433d", "#06231f"], light: "#8fd8cb", deck: "#d3e6e2", base: "#9fbab5", calm: ["#eef7f5", "#d4ece7"] },
     neuro: { accent: "#4f46c8", soft: "#e9e8fb", dark: "#1b1a47", band: ["#24225e", "#0d0c26"], light: "#c3bff7", deck: "#dddcf5", base: "#a6a4cc", calm: ["#f3f2fd", "#dddbf7"] },
     resp: { accent: "#4c7419", soft: "#e8f2d8", dark: "#1d2a14", band: ["#24380f", "#0f1a07"], light: "#c2e391", deck: "#dbe8cb", base: "#a6b893", calm: ["#f2f7ea", "#dceccb"] },
+    renal: { accent: "#1c6db0", soft: "#e3eff9", dark: "#0d2a45", band: ["#11365a", "#071a2d"], light: "#9dcbf2", deck: "#d6e6f4", base: "#9fb4c8", calm: ["#eef5fb", "#d6e7f6"] },
 };
 const [SYSTEM = "gi", FORM_ARG = "a"] = process.argv.slice(2);
 const FORM = FORM_ARG.toLowerCase();
-if (!THEMES[SYSTEM] || !["a", "b"].includes(FORM)) throw new Error("Usage: node tools/build-form-pdf.mjs <gi|neuro|resp> <a|b>");
+if (!THEMES[SYSTEM] || !["a", "b"].includes(FORM)) throw new Error("Usage: node tools/build-form-pdf.mjs <gi|neuro|resp|renal> <a|b>");
 const THEME = THEMES[SYSTEM];
 const content = await import(`./exam-${SYSTEM}-form-${FORM}.mjs`);
 const { EXAM, EXTRA_TERMS = {} } = content;
@@ -55,7 +56,8 @@ const panelStart = landing.indexOf(`<article class="world is-${SYSTEM}">`);
 const coverArt = landing.slice(landing.indexOf("<svg", panelStart), landing.indexOf("</svg>", panelStart) + 6)
     .replace(/ role="img" aria-label="[^"]*"/, ' aria-hidden="true"')
     .replace(/<text class="art-label[^"]*"[\s\S]*?<\/text>/g, "")
-    .replace(/<path class="(?:gi-bolus|neuro-pulse|lung-air is-)[^"]*"[^>]*\/>/g, "")
+    .replace(/<path class="(?:gi-bolus|neuro-pulse|lung-air is-|renal-water)[^"]*"[^>]*\/>/g, "")
+    .replace(/<circle class="renal-dot[^"]*"[^>]*\/>/g, "")
     .replace(/<circle class="loop-point"[^>]*\/>/g, "");
 const totalMinutes = isA ? EXAM.minutes : EXAM.parts.reduce((t, p) => t + p.minutes, 0);
 // Five-part forms are taken in sittings (EXAM.sittings: part numbers per sitting) with a break between them
@@ -426,6 +428,13 @@ const html = `<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>
     .cover-art .loop-axis { fill: none; stroke: var(--art); stroke-width: 1.5; opacity: 0.45; }
     .cover-art .loop-ghost { fill: none; stroke: var(--art); stroke-width: 1.5; stroke-dasharray: 2 5; opacity: 0.4; }
     .cover-art .loop-trace { fill: none; stroke: var(--art); stroke-linecap: round; stroke-linejoin: round; stroke-width: 3; }
+    .cover-art .renal-vessel { fill: none; stroke: var(--art); stroke-linecap: round; stroke-width: 14; opacity: 0.55; }
+    .cover-art .renal-vessel.is-efferent { stroke-width: 10; opacity: 0.4; }
+    .cover-art .renal-capsule { fill: none; stroke: var(--art); stroke-linecap: round; stroke-width: 6; }
+    .cover-art .renal-tubule { fill: none; stroke: var(--art); stroke-linecap: round; stroke-width: 15; opacity: 0.35; }
+    .cover-art .renal-tuft { fill: none; stroke: var(--art); stroke-linecap: round; stroke-linejoin: round; stroke-width: 9; opacity: 0.8; }
+    .cover-art .renal-axis { fill: none; stroke: var(--art); stroke-dasharray: 2 6; stroke-width: 1.5; opacity: 0.45; }
+    .cover-art .renal-graph { fill: none; stroke: var(--art); stroke-linejoin: round; stroke-width: 3.5; }
     .cover-band { position: absolute; left: 0; right: 0; bottom: 0; }
     .headline { position: absolute; left: 16mm; right: 16mm; bottom: 34mm; }
     .headline .kicker { margin-bottom: 3mm; }
