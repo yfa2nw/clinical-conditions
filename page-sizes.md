@@ -1,6 +1,6 @@
 # Page sizes
 
-Made by `node tools/page-sizes.mjs` on 2026-11-29. Page words leave out diagrams, the Related line, references, and the review article; review words count the review article. Questions are memory / reasoning / analysis.
+Made by `node tools/page-sizes.mjs` on 2026-11-30. Page words leave out diagrams, the Related line, references, and the review article; review words count the review article. Questions are memory / reasoning / analysis.
 
 Each page's target is one question per 40 page words, rounded to the nearest 5 and kept between 10 and 50, split 2:2:1. **Change** is the number of questions to add or remove, always in groups of 5 (2 memory, 2 reasoning, 1 analysis), shown only when a page is 10 or more away from its target. An asterisk marks a quiz not yet rewritten in the new style; its change is made when it is rewritten. A dash marks a page that is not written yet.
 
@@ -11,8 +11,8 @@ Each page's target is one question per 40 page words, rounded to the nearest 5 a
 | Foundations | 0 of 52 | 0 | 0 | 0 | 0 |
 | Musculoskeletal | 6 of 50 | 8633 | 1439 | 0 | 215 |
 | Respiratory | 59 of 59 | 63812 | 1082 | 0 | 1600 |
-| Cardiovascular | 6 of 72 | 9045 | 1508 | 0 | 230 |
-| Renal | 75 of 75 | 100782 | 1344 | 180 | 2490 |
+| Cardiovascular | 9 of 72 | 14655 | 1628 | 0 | 370 |
+| Renal | 75 of 75 | 100919 | 1346 | 180 | 2490 |
 | Endocrine | 0 of 56 | 0 | 0 | 0 | 0 |
 | Review | 0 of 55 | 0 | 0 | 0 | 0 |
 
@@ -425,9 +425,9 @@ Each page's target is one question per 40 page words, rounded to the nearest 5 a
 | Mitral Regurgitation | 1399 | 0 | 4 | 0 | 0 / 0 / 0 | – | 35 | +35 |
 | Tricuspid and Pulmonary Valve Disease | 1779 | 0 | 4 | 0 | 0 / 0 / 0 | – | 45 | +45 |
 | Valvular Disease: Comparison and Workup | 1569 | 0 | 3 | 0 | 0 / 0 / 0 | – | 40 | +40 |
-| Acute Rheumatic Fever and Rheumatic Heart Disease | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Infective Endocarditis | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Myocarditis | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
+| Acute Rheumatic Fever and Rheumatic Heart Disease | 1903 | 0 | 2 | 0 | 0 / 0 / 0 | – | 50 | +50 |
+| Infective Endocarditis | 2047 | 0 | 2 | 0 | 0 / 0 / 0 | – | 50 | +50 |
+| Myocarditis | 1660 | 0 | 2 | 0 | 0 / 0 / 0 | – | 40 | +40 |
 | Atherosclerosis and Dyslipidemia | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
 | Stable Angina | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
 | Vasospastic Angina | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
@@ -550,8 +550,8 @@ Each page's target is one question per 40 page words, rounded to the nearest 5 a
 | Metabolic Alkalosis | 1439 | 1387 | 2 | 38 | 13 / 15 / 10 | 38 | 35 | -3 |
 | Respiratory Acidosis and Alkalosis | 1318 | 0 | 1 | 0 | 0 / 0 / 0 | – | 35 | +35 |
 | Acid-base Disorders: Comparison and Workup | 1301 | 806 | 0 | 14 | 8 / 3 / 3 | 93 | 35 | +21 |
-| Localizing Hematuria and Proteinuria | 1141 | 0 | 1 | 0 | 0 / 0 / 0 | – | 30 | +30 |
-| Localizing Edema | 1023 | 0 | 2 | 0 | 0 / 0 / 0 | – | 25 | +25 |
+| Localizing Hematuria and Proteinuria | 1265 | 0 | 1 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| Localizing Edema | 1036 | 0 | 2 | 0 | 0 / 0 / 0 | – | 25 | +25 |
 | Reading a Urinalysis | 1285 | 0 | 2 | 0 | 0 / 0 / 0 | – | 30 | +30 |
 | Reading UECs and Urine Electrolytes | 1291 | 0 | 1 | 0 | 0 / 0 / 0 | – | 30 | +30 |
 | Reading a Blood Gas | 1168 | 0 | 1 | 0 | 0 / 0 / 0 | – | 30 | +30 |
