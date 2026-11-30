@@ -11,7 +11,7 @@ Each page's target is one question per 40 page words, rounded to the nearest 5 a
 | Foundations | 0 of 52 | 0 | 0 | 0 | 0 |
 | Musculoskeletal | 6 of 50 | 8633 | 1439 | 0 | 215 |
 | Respiratory | 59 of 59 | 63812 | 1082 | 0 | 1600 |
-| Cardiovascular | 9 of 72 | 14655 | 1628 | 0 | 370 |
+| Cardiovascular | 16 of 73 | 23609 | 1476 | 0 | 595 |
 | Renal | 75 of 75 | 100919 | 1346 | 180 | 2490 |
 | Endocrine | 0 of 56 | 0 | 0 | 0 | 0 |
 | Review | 0 of 55 | 0 | 0 | 0 | 0 |
@@ -425,15 +425,16 @@ Each page's target is one question per 40 page words, rounded to the nearest 5 a
 | Mitral Regurgitation | 1399 | 0 | 4 | 0 | 0 / 0 / 0 | – | 35 | +35 |
 | Tricuspid and Pulmonary Valve Disease | 1779 | 0 | 4 | 0 | 0 / 0 / 0 | – | 45 | +45 |
 | Valvular Disease: Comparison and Workup | 1569 | 0 | 3 | 0 | 0 / 0 / 0 | – | 40 | +40 |
-| Acute Rheumatic Fever and Rheumatic Heart Disease | 1903 | 0 | 2 | 0 | 0 / 0 / 0 | – | 50 | +50 |
+| Acute Rheumatic Fever and Rheumatic Heart Disease | 1922 | 0 | 2 | 0 | 0 / 0 / 0 | – | 50 | +50 |
 | Infective Endocarditis | 2047 | 0 | 2 | 0 | 0 / 0 / 0 | – | 50 | +50 |
 | Myocarditis | 1660 | 0 | 2 | 0 | 0 / 0 / 0 | – | 40 | +40 |
-| Atherosclerosis and Dyslipidemia | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Stable Angina | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Vasospastic Angina | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| NSTEMI and Unstable Angina | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| STEMI | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Complications of Myocardial Infarction | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
+| Atherosclerosis and Cardiovascular Risk | 1452 | 0 | 2 | 0 | 0 / 0 / 0 | – | 35 | +35 |
+| Stable Angina | 1416 | 0 | 1 | 0 | 0 / 0 / 0 | – | 35 | +35 |
+| Vasospastic and Microvascular Angina | 1136 | 0 | 1 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| NSTEMI and Unstable Angina | 1249 | 0 | 1 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| STEMI | 1346 | 0 | 2 | 0 | 0 / 0 / 0 | – | 35 | +35 |
+| Complications of Myocardial Infarction | 1320 | 0 | 1 | 0 | 0 / 0 / 0 | – | 35 | +35 |
+| Acute Coronary Syndromes: Comparison and Workup | 1016 | 0 | 2 | 0 | 0 / 0 / 0 | – | 25 | +25 |
 | Primary Hypertension | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
 | Secondary Hypertension | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
 | Hypertensive Emergency | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
