@@ -1,6 +1,6 @@
 # Page sizes
 
-Made by `node tools/page-sizes.mjs` on 2026-11-30. Page words leave out diagrams, the Related line, references, and the review article; review words count the review article. Questions are memory / reasoning / analysis.
+Made by `node tools/page-sizes.mjs` on 2026-12-01. Page words leave out diagrams, the Related line, references, and the review article; review words count the review article. Questions are memory / reasoning / analysis.
 
 Each page's target is one question per 40 page words, rounded to the nearest 5 and kept between 10 and 50, split 2:2:1. **Change** is the number of questions to add or remove, always in groups of 5 (2 memory, 2 reasoning, 1 analysis), shown only when a page is 10 or more away from its target. An asterisk marks a quiz not yet rewritten in the new style; its change is made when it is rewritten. A dash marks a page that is not written yet.
 
@@ -11,7 +11,7 @@ Each page's target is one question per 40 page words, rounded to the nearest 5 a
 | Foundations | 0 of 52 | 0 | 0 | 0 | 0 |
 | Musculoskeletal | 6 of 50 | 8633 | 1439 | 0 | 215 |
 | Respiratory | 59 of 59 | 63812 | 1082 | 0 | 1600 |
-| Cardiovascular | 16 of 73 | 23609 | 1476 | 0 | 595 |
+| Cardiovascular | 19 of 73 | 27711 | 1458 | 0 | 695 |
 | Renal | 75 of 75 | 100919 | 1346 | 180 | 2490 |
 | Endocrine | 0 of 56 | 0 | 0 | 0 | 0 |
 | Review | 0 of 55 | 0 | 0 | 0 | 0 |
@@ -429,15 +429,15 @@ Each page's target is one question per 40 page words, rounded to the nearest 5 a
 | Infective Endocarditis | 2047 | 0 | 2 | 0 | 0 / 0 / 0 | – | 50 | +50 |
 | Myocarditis | 1660 | 0 | 2 | 0 | 0 / 0 / 0 | – | 40 | +40 |
 | Atherosclerosis and Cardiovascular Risk | 1452 | 0 | 2 | 0 | 0 / 0 / 0 | – | 35 | +35 |
-| Stable Angina | 1416 | 0 | 1 | 0 | 0 / 0 / 0 | – | 35 | +35 |
-| Vasospastic and Microvascular Angina | 1136 | 0 | 1 | 0 | 0 / 0 / 0 | – | 30 | +30 |
-| NSTEMI and Unstable Angina | 1249 | 0 | 1 | 0 | 0 / 0 / 0 | – | 30 | +30 |
-| STEMI | 1346 | 0 | 2 | 0 | 0 / 0 / 0 | – | 35 | +35 |
-| Complications of Myocardial Infarction | 1320 | 0 | 1 | 0 | 0 / 0 / 0 | – | 35 | +35 |
-| Acute Coronary Syndromes: Comparison and Workup | 1016 | 0 | 2 | 0 | 0 / 0 / 0 | – | 25 | +25 |
-| Primary Hypertension | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Secondary Hypertension | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Hypertensive Emergency | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
+| Stable Angina | 1415 | 0 | 1 | 0 | 0 / 0 / 0 | – | 35 | +35 |
+| Vasospastic and Microvascular Angina | 1154 | 0 | 1 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| NSTEMI and Unstable Angina | 1266 | 0 | 1 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| STEMI | 1369 | 0 | 2 | 0 | 0 / 0 / 0 | – | 35 | +35 |
+| Complications of Myocardial Infarction | 1407 | 0 | 1 | 0 | 0 / 0 / 0 | – | 35 | +35 |
+| Acute Coronary Syndromes: Comparison and Workup | 1022 | 0 | 2 | 0 | 0 / 0 / 0 | – | 25 | +25 |
+| Primary Hypertension | 1619 | 0 | 1 | 0 | 0 / 0 / 0 | – | 40 | +40 |
+| Secondary Hypertension | 1149 | 0 | 1 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| Hypertensive Emergency and Urgency | 1184 | 0 | 1 | 0 | 0 / 0 / 0 | – | 30 | +30 |
 | Bradyarrhythmias and Heart Block | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
 | Atrial Fibrillation and Atrial Flutter | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
 | Supraventricular Tachycardia | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
