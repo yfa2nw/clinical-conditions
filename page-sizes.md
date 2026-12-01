@@ -11,7 +11,7 @@ Each page's target is one question per 40 page words, rounded to the nearest 5 a
 | Foundations | 0 of 52 | 0 | 0 | 0 | 0 |
 | Musculoskeletal | 6 of 50 | 8633 | 1439 | 0 | 215 |
 | Respiratory | 59 of 59 | 63812 | 1082 | 0 | 1600 |
-| Cardiovascular | 19 of 73 | 27711 | 1458 | 0 | 695 |
+| Cardiovascular | 22 of 73 | 31153 | 1416 | 0 | 785 |
 | Renal | 75 of 75 | 100919 | 1346 | 180 | 2490 |
 | Endocrine | 0 of 56 | 0 | 0 | 0 | 0 |
 | Review | 0 of 55 | 0 | 0 | 0 | 0 |
@@ -452,9 +452,9 @@ Each page's target is one question per 40 page words, rounded to the nearest 5 a
 | Chronic Heart Failure | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
 | Acute Heart Failure | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
 | Shock | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Pericarditis | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Pericardial Effusion and Tamponade | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Constrictive Pericarditis | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
+| Pericarditis | 1300 | 0 | 2 | 0 | 0 / 0 / 0 | – | 35 | +35 |
+| Pericardial Effusion and Tamponade | 1130 | 0 | 2 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| Constrictive Pericarditis | 1012 | 0 | 1 | 0 | 0 / 0 / 0 | – | 25 | +25 |
 | Left-to-right Shunts | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
 | Cyanotic Heart Disease | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
 | Coarctation of the Aorta | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
