@@ -11,7 +11,7 @@ Each page's target is one question per 40 page words, rounded to the nearest 5 a
 | Foundations | 0 of 52 | 0 | 0 | 0 | 0 |
 | Musculoskeletal | 6 of 50 | 8633 | 1439 | 0 | 215 |
 | Respiratory | 59 of 59 | 63812 | 1082 | 0 | 1600 |
-| Cardiovascular | 40 of 74 | 49776 | 1244 | 0 | 1240 |
+| Cardiovascular | 44 of 74 | 51983 | 1181 | 0 | 1295 |
 | Renal | 75 of 75 | 100919 | 1346 | 180 | 2490 |
 | Endocrine | 0 of 56 | 0 | 0 | 0 | 0 |
 | Review | 0 of 55 | 0 | 0 | 0 | 0 |
@@ -457,7 +457,7 @@ Each page's target is one question per 40 page words, rounded to the nearest 5 a
 | Pericardial Effusion and Tamponade | 1130 | 0 | 2 | 0 | 0 / 0 / 0 | – | 30 | +30 |
 | Constrictive Pericarditis | 1012 | 0 | 1 | 0 | 0 / 0 / 0 | – | 25 | +25 |
 | Left-to-right Shunts | 1044 | 0 | 1 | 0 | 0 / 0 / 0 | – | 25 | +25 |
-| Cyanotic Heart Disease | 1142 | 0 | 1 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| Cyanotic Heart Disease | 1153 | 0 | 1 | 0 | 0 / 0 / 0 | – | 30 | +30 |
 | Coarctation of the Aorta | 835 | 0 | 1 | 0 | 0 / 0 / 0 | – | 20 | +20 |
 | Aortic Aneurysm | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
 | Aortic Dissection | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
@@ -476,10 +476,10 @@ Each page's target is one question per 40 page words, rounded to the nearest 5 a
 
 | Page | Page words | Review words | Diagrams | Questions | M / R / A | Words per question | Target | Change |
 |---|---:|---:|---:|---:|---|---:|---:|---:|
-| Cardiac Cycle | 14 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Heart Valves and Sounds | 14 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| PV Loops and the Wiggers Diagram | 14 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Excitation-contraction Coupling | 14 | – | – | 0 | 0 / 0 / 0 | – | – |  |
+| Cardiac Cycle and the Wiggers Diagram | 609 | 0 | 1 | 0 | 0 / 0 / 0 | – | 15 | +15 |
+| Heart Valves and Sounds | 585 | 0 | 1 | 0 | 0 / 0 / 0 | – | 15 | +15 |
+| Pressure-Volume Loops | 447 | 0 | 1 | 0 | 0 / 0 / 0 | – | 10 | +10 |
+| Excitation-contraction Coupling | 555 | 0 | 1 | 0 | 0 / 0 / 0 | – | 15 | +15 |
 | Cardiac Action Potentials and Pacemaking | 14 | – | – | 0 | 0 / 0 / 0 | – | – |  |
 | ECG Theory | 14 | – | – | 0 | 0 / 0 / 0 | – | – |  |
 | Determinants of Cardiac Output | 14 | – | – | 0 | 0 / 0 / 0 | – | – |  |
