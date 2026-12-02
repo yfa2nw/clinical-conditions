@@ -11,7 +11,7 @@ Each page's target is one question per 40 page words, rounded to the nearest 5 a
 | Foundations | 0 of 52 | 0 | 0 | 0 | 0 |
 | Musculoskeletal | 6 of 50 | 8633 | 1439 | 0 | 215 |
 | Respiratory | 59 of 59 | 63812 | 1082 | 0 | 1600 |
-| Cardiovascular | 44 of 74 | 51983 | 1181 | 0 | 1295 |
+| Cardiovascular | 47 of 75 | 53848 | 1146 | 0 | 1345 |
 | Renal | 75 of 75 | 100919 | 1346 | 180 | 2490 |
 | Endocrine | 0 of 56 | 0 | 0 | 0 | 0 |
 | Review | 0 of 55 | 0 | 0 | 0 | 0 |
@@ -480,8 +480,9 @@ Each page's target is one question per 40 page words, rounded to the nearest 5 a
 | Heart Valves and Sounds | 585 | 0 | 1 | 0 | 0 / 0 / 0 | – | 15 | +15 |
 | Pressure-Volume Loops | 447 | 0 | 1 | 0 | 0 / 0 / 0 | – | 10 | +10 |
 | Excitation-contraction Coupling | 555 | 0 | 1 | 0 | 0 / 0 / 0 | – | 15 | +15 |
-| Cardiac Action Potentials and Pacemaking | 14 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| ECG Theory | 14 | – | – | 0 | 0 / 0 / 0 | – | – |  |
+| Cardiac Action Potentials | 511 | 0 | 1 | 0 | 0 / 0 / 0 | – | 15 | +15 |
+| Pacemaking and Conduction | 652 | 0 | 2 | 0 | 0 / 0 / 0 | – | 15 | +15 |
+| ECG Theory | 702 | 0 | 2 | 0 | 0 / 0 / 0 | – | 20 | +20 |
 | Determinants of Cardiac Output | 14 | – | – | 0 | 0 / 0 / 0 | – | – |  |
 | Blood Pressure Regulation | 14 | – | – | 0 | 0 / 0 / 0 | – | – |  |
 | Autonomic Influence on Circulation | 14 | – | – | 0 | 0 / 0 / 0 | – | – |  |

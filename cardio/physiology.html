@@ -64,7 +64,8 @@
                 <div class="station" data-organ="electrical">
                 <p class="group-label" id="group-electrical">The electrical heart</p>
                 <div class="condition-group" role="group" aria-labelledby="group-electrical">
-                    <button type="button" class="condition-item" data-condition="cardiac-action-potentials">Action potentials and pacemaking</button>
+                    <button type="button" class="condition-item" data-condition="cardiac-action-potentials">Cardiac action potentials</button>
+                    <button type="button" class="condition-item" data-condition="pacemaking-conduction">Pacemaking and conduction</button>
                     <button type="button" class="condition-item" data-condition="ecg-theory">ECG theory</button>
                 </div>
                 </div>
@@ -637,21 +638,284 @@
             </article>
 
             <article class="condition-content" id="cardiac-action-potentials">
-                <h2>Cardiac Action Potentials and Pacemaking</h2>
+                <h2>Cardiac Action Potentials</h2>
 
                 <section class="content-section">
                     <h3>Overview</h3>
-                    <p class="pending-content">To be added.</p>
+<p>A working heart cell rests near the K+ equilibrium potential, fires a fast sodium upstroke, holds a long calcium plateau that drives contraction, and repolarizes through potassium channels, and the long plateau keeps it refractory until it has relaxed.</p>
+<ol class="pathway">
+<li><span class="pathway-title">Phase 4: rest</span><span class="pathway-detail"><abbr class="term" tabindex="0" data-definition="The inward rectifier potassium current">IK1</abbr> holds −90 mV</span></li>
+<li><span class="pathway-title">Phase 0: upstroke</span><span class="pathway-detail">Sodium channels</span></li>
+<li><span class="pathway-title">Phase 1: notch</span><span class="pathway-detail"><abbr class="term" tabindex="0" data-definition="The transient outward potassium current">Ito</abbr></span></li>
+<li><span class="pathway-title">Phase 2: plateau</span><span class="pathway-detail">Calcium in, K+ out</span></li>
+<li><span class="pathway-title">Phase 3: repolarization</span><span class="pathway-detail"><abbr class="term" tabindex="0" data-definition="The rapid delayed rectifier potassium current">IKr</abbr>, <abbr class="term" tabindex="0" data-definition="The slow delayed rectifier potassium current">IKs</abbr>, <abbr class="term" tabindex="0" data-definition="The inward rectifier potassium current">IK1</abbr></span></li>
+</ol>
+<div class="subsection">
+<h4 class="sc-heading">The ventricular action potential</h4>
+<div class="etiology-map">
+<figure class="cause-map"><svg viewBox="0 0 480 300" role="img" aria-label="A ventricular action potential, membrane potential against time over 400 ms. Phase 4, rest at about −90 mV, held by IK1; phase 0, a fast upstroke to about +45 mV through sodium channels; phase 1, a brief notch of early repolarization through Ito; phase 2, the plateau, where L-type calcium current in balances potassium current out; phase 3, repolarization through IKr, IKs, and IK1. The shaded band is the effective refractory period, lasting from the upstroke until the cell repolarizes to about −60 mV">
+<rect class="cv-gap" x="98" y="30" width="247" height="250" opacity="0.5"/>
+<path class="cv-axis" d="M60 30V280H450"/><path class="cv-axis" d="M60 130H450" stroke-dasharray="4 5"/>
+<path class="cv-curve is-lv" d="M60.0 274.0C65.7 274.0 87.9 282.0 94.2 274.0C100.5 266.0 97.0 261.7 98.0 226.0C99.0 190.3 98.6 83.6 99.9 59.6C101.2 35.6 103.4 72.9 105.6 82.0C107.8 91.1 109.7 109.2 113.2 114.0C116.7 118.8 111.6 110.3 126.5 110.8C141.4 111.3 178.8 114.0 202.5 117.2C226.3 120.4 251.6 122.5 269.0 130.0C286.4 137.5 294.3 143.3 307.0 162.0C319.7 180.7 333.9 223.6 345.0 242.0C356.1 260.4 362.4 267.1 373.5 272.4C384.6 277.7 400.4 273.7 411.5 274.0C422.6 274.3 435.3 274.0 440.0 274.0"/>
+<text class="cv-small" x="54" y="134" text-anchor="end">0</text><text class="cv-small" x="54" y="278" text-anchor="end">−90</text>
+<text class="cv-small" x="255" y="298" text-anchor="middle">Time (ms)</text><text class="cv-small" x="221.5" y="229.2" text-anchor="middle">Refractory</text>
+<g class="site-marker"><circle cx="73.3" cy="248.4" r="11"/><text x="73.3" y="252.9">4</text></g><g class="site-marker"><circle cx="84.7" cy="82" r="11"/><text x="84.7" y="86.5">0</text></g><g class="site-marker"><circle cx="117" cy="62.8" r="11"/><text x="117" y="67.3">1</text></g><g class="site-marker"><circle cx="221.5" cy="88.4" r="11"/><text x="221.5" y="92.9">2</text></g><g class="site-marker"><circle cx="350.7" cy="187.6" r="11"/><text x="350.7" y="192.1">3</text></g>
+</svg></figure>
+<ul class="cause-list">
+<li><span class="cause-number" aria-hidden="true">4</span><span class="cause-text"><span class="cause-name">Rest</span><span class="cause-detail">About −90 mV, near the K+ equilibrium potential, held by <abbr class="term" tabindex="0" data-definition="The inward rectifier potassium current">IK1</abbr></span></span></li>
+<li><span class="cause-number" aria-hidden="true">0</span><span class="cause-text"><span class="cause-name">Upstroke</span><span class="cause-detail">Sodium channels open at about −70 mV; −90 to +45 mV in under 1 ms</span></span></li>
+<li><span class="cause-number" aria-hidden="true">1</span><span class="cause-text"><span class="cause-name">Early repolarization</span><span class="cause-detail">Sodium channels inactivate; <abbr class="term" tabindex="0" data-definition="The transient outward potassium current">Ito</abbr> (transient outward K+) opens briefly</span></span></li>
+<li><span class="cause-number" aria-hidden="true">2</span><span class="cause-text"><span class="cause-name">Plateau</span><span class="cause-detail">L-type calcium current in balances <abbr class="term" tabindex="0" data-definition="The slow delayed rectifier potassium current">IKs</abbr> and <abbr class="term" tabindex="0" data-definition="The rapid delayed rectifier potassium current">IKr</abbr> out, for 100–200 ms; the calcium triggers contraction</span></span></li>
+<li><span class="cause-number" aria-hidden="true">3</span><span class="cause-text"><span class="cause-name">Repolarization</span><span class="cause-detail">Calcium channels close; <abbr class="term" tabindex="0" data-definition="The rapid delayed rectifier potassium current">IKr</abbr>, <abbr class="term" tabindex="0" data-definition="The slow delayed rectifier potassium current">IKs</abbr>, then <abbr class="term" tabindex="0" data-definition="The inward rectifier potassium current">IK1</abbr> carry K+ out</span></span></li>
+</ul>
+</div>
+</div>
+<p class="note"><strong>Note:</strong> <abbr class="term" tabindex="0" data-definition="The inward rectifier potassium current">IK1</abbr> is an inward rectifier: it carries K+ out at rest but shuts off when the cell depolarizes, which is what lets the plateau last.</p>
+                </section>
+
+                <section class="content-section">
+                    <h3>The channels</h3>
+<div class="table-wrap"><table class="data-table compare-table"><thead><tr><th scope="col">Current</th><th scope="col">Channel</th><th scope="col">Phase</th><th scope="col">Direction</th></tr></thead><tbody>
+<tr><th scope="row"><abbr class="term" tabindex="0" data-definition="The fast sodium current">INa</abbr></th><td>Fast sodium channel (NaV1.5)</td><td>0</td><td>Na+ in</td></tr>
+<tr><th scope="row"><abbr class="term" tabindex="0" data-definition="The transient outward potassium current">Ito</abbr></th><td>Transient outward K+ channel</td><td>1</td><td>K+ out</td></tr>
+<tr><th scope="row"><abbr class="term" tabindex="0" data-definition="The L-type calcium current">ICa,L</abbr></th><td>L-type calcium channel</td><td>2</td><td>Ca2+ in</td></tr>
+<tr><th scope="row"><abbr class="term" tabindex="0" data-definition="The rapid delayed rectifier potassium current">IKr</abbr></th><td>KV11.1 (<abbr class="term" tabindex="0" data-definition="Human ether-a-go-go-related gene potassium channel (KV11.1)">hERG</abbr>)</td><td>3</td><td>K+ out, rapid</td></tr>
+<tr><th scope="row"><abbr class="term" tabindex="0" data-definition="The slow delayed rectifier potassium current">IKs</abbr></th><td>KV7.1</td><td>2–3</td><td>K+ out, slow</td></tr>
+<tr><th scope="row"><abbr class="term" tabindex="0" data-definition="The inward rectifier potassium current">IK1</abbr></th><td>Inward rectifier (Kir2)</td><td>3–4</td><td>K+ out at rest</td></tr>
+<tr><th scope="row"><abbr class="term" tabindex="0" data-definition="The sodium-calcium exchanger current">INCX</abbr></th><td>Sodium-calcium exchanger</td><td>Late 2</td><td>Removes Ca2+, bringing in 3 Na+: net inward current</td></tr>
+</tbody></table></div>
+<ul class="pair-list">
+<li><span class="pair-from">Atrial cells</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to">Shorter plateau and a less negative rest, so atrial action potentials are briefer</span></li>
+</ul>
+                </section>
+
+                <section class="content-section">
+                    <h3>Refractoriness and afterdepolarizations</h3>
+<div class="subsection">
+<h4 class="sc-heading">Refractory periods</h4>
+<ul class="pair-list">
+<li><span class="pair-from">Effective</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to">From the upstroke until about −60 mV: no stimulus can start a new action potential, because sodium channels are inactivated</span></li>
+<li><span class="pair-from">Relative</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to">Late phase 3: a strong stimulus can fire a weaker action potential</span></li>
+<li><span class="pair-from">No tetanus</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to">The refractory period lasts nearly as long as contraction, so the heart relaxes between beats</span></li>
+</ul>
+</div>
+<div class="subsection">
+<h4 class="sc-heading">Afterdepolarizations</h4>
+<div class="table-wrap"><table class="data-table compare-table"><thead><tr><th scope="col">Type</th><th scope="col">When</th><th scope="col">Mechanism</th><th scope="col">Causes</th></tr></thead><tbody>
+<tr><th scope="row"><abbr class="term" tabindex="0" data-definition="Early afterdepolarization">EAD</abbr></th><td>Phase 2 or 3</td><td>A long action potential lets L-type channels reopen</td><td>Long <abbr class="term" tabindex="0" data-definition="The interval from the start of the QRS complex to the end of the T wave">QT</abbr>, low K+, slow rates: torsades</td></tr>
+<tr><th scope="row"><abbr class="term" tabindex="0" data-definition="Delayed afterdepolarization">DAD</abbr></th><td>Phase 4</td><td>Calcium overload leaks from the <abbr class="term" tabindex="0" data-definition="Sarcoplasmic reticulum">SR</abbr>; <abbr class="term" tabindex="0" data-definition="Sodium-calcium exchanger">NCX</abbr> brings in Na+</td><td>Digoxin toxicity, <abbr class="term" tabindex="0" data-definition="Catecholaminergic polymorphic ventricular tachycardia">CPVT</abbr>, high catecholamines</td></tr>
+</tbody></table></div>
+</div>
+<div class="subsection">
+<h4 class="sc-heading">Electrolytes</h4>
+<div class="table-wrap"><table class="data-table compare-table"><thead><tr><th scope="col">If there is</th><th scope="col">Effect</th></tr></thead><tbody>
+<tr><th scope="row">High K+</th><td>Less negative rest, sodium channels partly inactivated: slow conduction, peaked T waves, wide <abbr class="term" tabindex="0" data-definition="The ventricular depolarization complex on an ECG">QRS</abbr></td></tr>
+<tr><th scope="row">Low K+</th><td>Less <abbr class="term" tabindex="0" data-definition="The rapid delayed rectifier potassium current">IKr</abbr> and <abbr class="term" tabindex="0" data-definition="The inward rectifier potassium current">IK1</abbr>: slow repolarization, U waves, <abbr class="term" tabindex="0" data-definition="Early afterdepolarizations">EADs</abbr></td></tr>
+<tr><th scope="row">High Ca2+</th><td>Shorter plateau: short <abbr class="term" tabindex="0" data-definition="The interval from the start of the QRS complex to the end of the T wave">QT</abbr></td></tr>
+<tr><th scope="row">Low Ca2+</th><td>Longer plateau: long <abbr class="term" tabindex="0" data-definition="The interval from the start of the QRS complex to the end of the T wave">QT</abbr></td></tr>
+</tbody></table></div>
+</div>
                 </section>
 
                 <section class="content-section">
                     <h3>When it fails</h3>
-                    <p class="pending-content">To be added.</p>
+<div class="subsection">
+<h4 class="sc-heading">By step</h4>
+<ul class="pair-list">
+<li><span class="pair-from">Channel genes</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to"><a class="pair-link" href="index.html#long-qt">Long QT and inherited arrhythmia syndromes</a>: KV7.1, <abbr class="term" tabindex="0" data-definition="Human ether-a-go-go-related gene potassium channel (KV11.1)">hERG</abbr>, NaV1.5, <abbr class="term" tabindex="0" data-definition="Ryanodine receptor 2">RyR2</abbr></span></li>
+<li><span class="pair-from">Triggered beats</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to"><a class="pair-link" href="index.html#ventricular-arrhythmias">Ventricular arrhythmias</a> and torsades from <abbr class="term" tabindex="0" data-definition="Early afterdepolarizations">EADs</abbr> and <abbr class="term" tabindex="0" data-definition="Delayed afterdepolarizations">DADs</abbr></span></li>
+<li><span class="pair-from">Scar and ischemia</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to">Slow, patchy conduction that allows re-entry</span></li>
+<li><span class="pair-from">Potassium</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to">High and low K+ change every phase, as on the renal potassium pages</span></li>
+</ul>
+</div>
                 </section>
 
                 <section class="content-section">
                     <h3>Pharmacology</h3>
-                    <p class="pending-content">To be added.</p>
+<div class="table-wrap"><table class="data-table compare-table"><thead><tr><th scope="col">Class</th><th scope="col">Acts on</th><th scope="col">Full profile</th></tr></thead><tbody>
+<tr><th scope="row">I: sodium channel blockers (flecainide, lidocaine)</th><td>Phase 0: slow the upstroke and conduction</td><td><button type="button" class="link-button" data-goto="cardio-pharm-rhythm">Antiarrhythmics</button></td></tr>
+<tr><th scope="row">II: β-blockers</th><td>Sympathetic drive to pacemaker and nodal cells</td><td><button type="button" class="link-button" data-goto="cardio-pharm-rhythm">Antiarrhythmics</button></td></tr>
+<tr><th scope="row">III: potassium channel blockers (amiodarone, sotalol)</th><td>Phase 3: lengthen the action potential and refractory period</td><td><button type="button" class="link-button" data-goto="cardio-pharm-rhythm">Antiarrhythmics</button></td></tr>
+<tr><th scope="row"><abbr class="term" tabindex="0" data-definition="Intravenous">IV</abbr>: verapamil and diltiazem</th><td>L-type channels in nodal tissue</td><td><button type="button" class="link-button" data-goto="cardio-pharm-rhythm">Antiarrhythmics</button></td></tr>
+<tr><th scope="row"><abbr class="term" tabindex="0" data-definition="The interval from the start of the QRS complex to the end of the T wave">QT</abbr>-prolonging drugs</th><td>Block <abbr class="term" tabindex="0" data-definition="Human ether-a-go-go-related gene potassium channel (KV11.1)">hERG</abbr> (<abbr class="term" tabindex="0" data-definition="The rapid delayed rectifier potassium current">IKr</abbr>)</td><td><button type="button" class="link-button" data-goto="cardio-pharm-causes">Drugs that cause heart disease</button></td></tr>
+</tbody></table></div>
+                </section>
+
+                <p class="see-also">
+                    Related:
+                    <button type="button" class="link-button" data-goto="pacemaking-conduction">Pacemaking and Conduction</button>
+                    <button type="button" class="link-button" data-goto="ecg-theory">ECG Theory</button>
+                    <button type="button" class="link-button" data-goto="excitation-contraction">Excitation-contraction Coupling</button>
+                    <button type="button" class="link-button" data-goto="cardio-pharm-rhythm">Antiarrhythmics</button>
+                    <a class="link-button" href="index.html#long-qt">Long QT and Inherited Arrhythmia Syndromes</a>
+                    <a class="link-button" href="index.html#ventricular-arrhythmias">Ventricular Arrhythmias</a>
+                    <a class="link-button" href="index.html#arrhythmia-workup">Arrhythmias: Comparison and Workup</a>
+                </p>
+
+                <section class="references" aria-label="References">
+                    <h3>References</h3>
+                    <ol>
+                        <li>Grider MH, Jessu R, Kabir R. Physiology, Action Potential. 2023. In: <em>StatPearls</em>. StatPearls Publishing. <a href="https://www.ncbi.nlm.nih.gov/books/NBK538143/" target="_blank" rel="noopener">NBK538143</a></li>
+                        <li>Patel P, Goyal A. Antiarrhythmic Medications. 2024. In: <em>StatPearls</em>. StatPearls Publishing. <a href="https://www.ncbi.nlm.nih.gov/books/NBK482322/" target="_blank" rel="noopener">NBK482322</a></li>
+                    </ol>
+                </section>
+            </article>
+
+            <article class="condition-content" id="pacemaking-conduction">
+                <h2>Pacemaking and Conduction</h2>
+
+                <section class="content-section">
+                    <h3>Overview</h3>
+<p>The <abbr class="term" tabindex="0" data-definition="Sinoatrial">SA</abbr> node fires spontaneously because its cells have no stable resting potential, the impulse spreads through the atria, is delayed at the <abbr class="term" tabindex="0" data-definition="Atrioventricular">AV</abbr> node, and then races down the His-Purkinje system so the ventricles contract together from the apex upward.</p>
+<ol class="pathway">
+<li><span class="pathway-title"><abbr class="term" tabindex="0" data-definition="Sinoatrial">SA</abbr> node fires</span><span class="pathway-detail">Spontaneous phase 4</span></li>
+<li><span class="pathway-title">Atria activate</span><span class="pathway-detail">P wave</span></li>
+<li><span class="pathway-title"><abbr class="term" tabindex="0" data-definition="Atrioventricular">AV</abbr> node delays</span><span class="pathway-detail"><abbr class="term" tabindex="0" data-definition="The interval from the start of the P wave to the start of the QRS complex">PR</abbr> interval</span></li>
+<li><span class="pathway-title">His-Purkinje</span><span class="pathway-detail">Fast</span></li>
+<li><span class="pathway-title">Ventricles activate</span><span class="pathway-detail"><abbr class="term" tabindex="0" data-definition="The ventricular depolarization complex on an ECG">QRS</abbr></span></li>
+</ol>
+<div class="subsection">
+<h4 class="sc-heading">The conduction system</h4>
+<div class="etiology-map">
+<figure class="cause-map"><svg viewBox="0 0 480 300" role="img" aria-label="The conduction system of the heart. 1, the SA node, high in the right atrium; 2, the internodal pathways through the atria; 3, the AV node, low in the atrial septum, where conduction slows; 4, the bundle of His, the only normal electrical link through the fibrous ring between atria and ventricles; 5, the left and right bundle branches down the septum; 6, the Purkinje fibers, spreading through the inner walls of both ventricles from the apex upward">
+<path class="cv-organ" d="M120 60C170 30 300 30 360 60C420 90 430 170 380 220C330 270 270 290 240 292C210 290 150 270 100 220C50 170 60 90 120 60Z"/>
+<path class="cv-axis" d="M80 150C160 140 320 140 400 150" stroke-dasharray="5 6"/>
+<path class="cv-go" d="M150 76C170 100 190 120 214 140M150 76C190 90 210 110 216 138M150 76C150 110 180 130 212 142"/>
+<path class="cv-go" d="M216 142L226 170M226 170C226 200 230 230 240 262M226 170C238 196 262 214 300 236M226 170C214 196 190 214 160 236"/>
+<path class="cv-coronary" d="M240 262C200 262 160 244 130 210M240 262C280 262 330 244 360 206M300 236C320 226 340 214 350 196M160 236C140 226 126 214 118 196"/>
+<circle class="cv-calc" cx="150" cy="76" r="9"/><circle class="cv-calc" cx="216" cy="142" r="8"/>
+<text class="cv-small" x="100" y="120">Atria</text><text class="cv-small" x="330" y="190">Ventricles</text>
+<g class="site-marker"><circle cx="120" cy="70" r="11"/><text x="120" y="74.5">1</text></g><g class="site-marker"><circle cx="188" cy="96" r="11"/><text x="188" y="100.5">2</text></g><g class="site-marker"><circle cx="244" cy="130" r="11"/><text x="244" y="134.5">3</text></g><g class="site-marker"><circle cx="252" cy="172" r="11"/><text x="252" y="176.5">4</text></g><g class="site-marker"><circle cx="186" cy="214" r="11"/><text x="186" y="218.5">5</text></g><g class="site-marker"><circle cx="120" cy="238" r="11"/><text x="120" y="242.5">6</text></g>
+</svg></figure>
+<ul class="cause-list">
+<li><span class="cause-number" aria-hidden="true">1</span><span class="cause-text"><span class="cause-name"><abbr class="term" tabindex="0" data-definition="Sinoatrial">SA</abbr> node</span><span class="cause-detail">Fires at 60–100/min; the normal pacemaker</span></span></li>
+<li><span class="cause-number" aria-hidden="true">2</span><span class="cause-text"><span class="cause-name">Internodal pathways</span><span class="cause-detail">Carry the impulse across the atria to the <abbr class="term" tabindex="0" data-definition="Atrioventricular">AV</abbr> node</span></span></li>
+<li><span class="cause-number" aria-hidden="true">3</span><span class="cause-text"><span class="cause-name"><abbr class="term" tabindex="0" data-definition="Atrioventricular">AV</abbr> node</span><span class="cause-detail">Slow, decremental conduction: the delay that lets the ventricles fill</span></span></li>
+<li><span class="cause-number" aria-hidden="true">4</span><span class="cause-text"><span class="cause-name">Bundle of His</span><span class="cause-detail">The only normal link through the fibrous ring</span></span></li>
+<li><span class="cause-number" aria-hidden="true">5</span><span class="cause-text"><span class="cause-name">Bundle branches</span><span class="cause-detail">Left and right, down the septum</span></span></li>
+<li><span class="cause-number" aria-hidden="true">6</span><span class="cause-text"><span class="cause-name">Purkinje fibers</span><span class="cause-detail">Fastest conduction; activate the ventricles from inside out</span></span></li>
+</ul>
+</div>
+</div>
+<p class="note"><strong>Note:</strong> The fibrous ring insulates atria from ventricles, so an accessory pathway that crosses it bypasses the <abbr class="term" tabindex="0" data-definition="Atrioventricular">AV</abbr> node delay (<abbr class="term" tabindex="0" data-definition="Wolff-Parkinson-White">WPW</abbr>).</p>
+                </section>
+
+                <section class="content-section">
+                    <h3>The pacemaker potential</h3>
+<div class="table-wrap"><table class="data-table compare-table"><thead><tr><th scope="col">Feature</th><th scope="col">SA node cell</th><th scope="col">Ventricular cell</th></tr></thead><tbody>
+<tr><th scope="row">Phase 4</th><td>Slow drift upward from about −60 mV (<abbr class="term" tabindex="0" data-definition="The funny current">If</abbr>)</td><td>Stable rest at −90 mV (<abbr class="term" tabindex="0" data-definition="The inward rectifier potassium current">IK1</abbr>)</td></tr>
+<tr><th scope="row">Threshold</th><td>About −40 mV</td><td>About −70 mV</td></tr>
+<tr><th scope="row">Phase 0</th><td>Slow, through L-type calcium channels</td><td>Fast, through sodium channels</td></tr>
+<tr><th scope="row">Phases 1 and 2</th><td>Absent</td><td>Present</td></tr>
+<tr><th scope="row">Repolarization</th><td><abbr class="term" tabindex="0" data-definition="The rapid delayed rectifier potassium current">IKr</abbr> and <abbr class="term" tabindex="0" data-definition="The slow delayed rectifier potassium current">IKs</abbr>; no <abbr class="term" tabindex="0" data-definition="The inward rectifier potassium current">IK1</abbr>, so no stable rest</td><td><abbr class="term" tabindex="0" data-definition="The rapid delayed rectifier potassium current">IKr</abbr>, <abbr class="term" tabindex="0" data-definition="The slow delayed rectifier potassium current">IKs</abbr>, and <abbr class="term" tabindex="0" data-definition="The inward rectifier potassium current">IK1</abbr></td></tr>
+</tbody></table></div>
+<div class="subsection">
+<h4 class="sc-heading">The funny current</h4>
+<ul class="pair-list">
+<li><span class="pair-from">Channel</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to"><abbr class="term" tabindex="0" data-definition="Hyperpolarization-activated cyclic nucleotide-gated channel">HCN</abbr>, letting in Na+ (and some K+)</span></li>
+<li><span class="pair-from">Opens</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to">When the cell is hyperpolarized at the end of repolarization; closes as it depolarizes</span></li>
+<li><span class="pair-from"><abbr class="term" tabindex="0" data-definition="Cyclic adenosine monophosphate">cAMP</abbr></span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to">Binds <abbr class="term" tabindex="0" data-definition="Hyperpolarization-activated cyclic nucleotide-gated channel">HCN</abbr> directly and opens it more: the link to sympathetic tone</span></li>
+<li><span class="pair-from">Then</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to">T-type and L-type calcium channels finish phase 4 and fire the upstroke</span></li>
+</ul>
+</div>
+                </section>
+
+                <section class="content-section">
+                    <h3>Autonomic control</h3>
+<div class="etiology-map">
+<figure class="cause-map"><svg viewBox="0 0 480 320" role="img" aria-label="SA node action potentials. A, normal: the membrane drifts up from about −60 mV to threshold at −40 mV (phase 4), then an L-type calcium upstroke (phase 0) and potassium repolarization (phase 3); B, sympathetic stimulation steepens phase 4, so threshold is reached sooner and the rate rises; C, parasympathetic stimulation makes the cell start more negative and flattens phase 4, so threshold comes later and the rate falls">
+<path class="cv-axis" d="M60 30V290H450"/><path class="cv-axis" d="M60 214H450" stroke-dasharray="4 5"/>
+<path class="cv-curve is-ao" d="M60.0 266.0Q126.5 253.0 155.0 214.0L168.3 73.6C185.4 68.4 204.4 149.0 227.2 260.8Q236.7 273.8 250.0 266.0"/>
+<path class="cv-curve is-lv" d="M60.0 266.0Q179.7 253.0 231.0 214.0L244.3 73.6C261.4 68.4 280.4 149.0 303.2 260.8Q312.7 273.8 326.0 266.0"/>
+<path class="cv-curve is-calm" d="M60.0 281.6Q251.5 264.7 333.6 214.0L346.9 73.6C364.0 68.4 383.0 149.0 405.8 260.8Q415.3 273.8 428.6 266.0"/>
+<text class="cv-small" x="54" y="218" text-anchor="end">−40</text><text class="cv-small" x="54" y="114" text-anchor="end">0</text>
+<text class="cv-small" x="255" y="312" text-anchor="middle">Time</text><text class="cv-small" x="440" y="208" text-anchor="end">Threshold</text>
+<g class="site-marker"><circle cx="174" cy="32" r="11"/><text x="174" y="36.5">B</text></g><g class="site-marker"><circle cx="253.8" cy="32" r="11"/><text x="253.8" y="36.5">A</text></g><g class="site-marker"><circle cx="369.7" cy="37.2" r="11"/><text x="369.7" y="41.7">C</text></g>
+</svg></figure>
+<ul class="cause-list">
+<li><span class="cause-number" aria-hidden="true">A</span><span class="cause-text"><span class="cause-name">Normal</span><span class="cause-detail">Phase 4 reaches threshold at the resting rate</span></span></li>
+<li><span class="cause-number" aria-hidden="true">B</span><span class="cause-text"><span class="cause-name">Sympathetic</span><span class="cause-detail">Noradrenaline on <abbr class="term" tabindex="0" data-definition="β1 adrenergic receptor">β1-AdR</abbr>: more <abbr class="term" tabindex="0" data-definition="Cyclic adenosine monophosphate">cAMP</abbr>, more <abbr class="term" tabindex="0" data-definition="The funny current">If</abbr> and <abbr class="term" tabindex="0" data-definition="The L-type calcium current">ICa,L</abbr>, a steeper phase 4</span></span></li>
+<li><span class="cause-number" aria-hidden="true">C</span><span class="cause-text"><span class="cause-name">Parasympathetic</span><span class="cause-detail"><abbr class="term" tabindex="0" data-definition="Acetylcholine">ACh</abbr> on <abbr class="term" tabindex="0" data-definition="Muscarinic acetylcholine receptor type 2">M2-AChR</abbr>: Gi lowers <abbr class="term" tabindex="0" data-definition="Cyclic adenosine monophosphate">cAMP</abbr>, reducing <abbr class="term" tabindex="0" data-definition="The funny current">If</abbr> and <abbr class="term" tabindex="0" data-definition="The L-type calcium current">ICa,L</abbr>, and opens <abbr class="term" tabindex="0" data-definition="The acetylcholine-activated potassium current">IK,ACh</abbr>, so the cell starts more negative and drifts more slowly</span></span></li>
+</ul>
+</div>
+<ul class="pair-list">
+<li><span class="pair-from">Rest</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to">Vagal tone dominates: the intrinsic <abbr class="term" tabindex="0" data-definition="Sinoatrial">SA</abbr> rate is about 100/min, but resting rates are lower</span></li>
+<li><span class="pair-from"><abbr class="term" tabindex="0" data-definition="Atrioventricular">AV</abbr> node</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to">Sympathetic tone speeds conduction; vagal tone slows it and lengthens the <abbr class="term" tabindex="0" data-definition="The interval from the start of the P wave to the start of the QRS complex">PR</abbr> interval</span></li>
+<li><span class="pair-from">Ventricles</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to">Sympathetic nerves raise contractility; vagal fibers reach them only sparsely</span></li>
+</ul>
+                </section>
+
+                <section class="content-section">
+                    <h3>Conduction</h3>
+<div class="table-wrap"><table class="data-table compare-table"><thead><tr><th scope="col">Site</th><th scope="col">Conduction speed</th><th scope="col">Rate if it takes over</th></tr></thead><tbody>
+<tr><th scope="row"><abbr class="term" tabindex="0" data-definition="Sinoatrial">SA</abbr> node (1)</th><td>Slow</td><td>60–100/min</td></tr>
+<tr><th scope="row">Atrial muscle (2)</th><td>About 1 m/s</td><td>–</td></tr>
+<tr><th scope="row"><abbr class="term" tabindex="0" data-definition="Atrioventricular">AV</abbr> node (3)</th><td>About 0.05 m/s</td><td>40–60/min (junctional escape)</td></tr>
+<tr><th scope="row">His-Purkinje (4–6)</th><td>2–4 m/s</td><td>20–40/min (ventricular escape)</td></tr>
+<tr><th scope="row">Ventricular muscle</th><td>About 0.3–1 m/s</td><td>–</td></tr>
+</tbody></table></div>
+<ul class="pair-list">
+<li><span class="pair-from">Hierarchy</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to">The fastest pacemaker suppresses the others (overdrive suppression); slower ones escape only when it fails</span></li>
+<li><span class="pair-from">Order</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to">The septum activates first, left to right, then the walls from endocardium to epicardium and apex to base</span></li>
+<li><span class="pair-from"><abbr class="term" tabindex="0" data-definition="Atrioventricular">AV</abbr> delay</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to">Lets the atria finish emptying and protects the ventricles from fast atrial rhythms</span></li>
+</ul>
+<div class="subsection">
+<h4 class="sc-heading">Mechanisms of arrhythmia</h4>
+<div class="table-wrap"><table class="data-table compare-table"><thead><tr><th scope="col">Mechanism</th><th scope="col">How it works</th><th scope="col">Examples</th></tr></thead><tbody>
+<tr><th scope="row">Abnormal automaticity</th><td>A focus fires faster than the <abbr class="term" tabindex="0" data-definition="Sinoatrial">SA</abbr> node, or the <abbr class="term" tabindex="0" data-definition="Sinoatrial">SA</abbr> node too slowly</td><td>Focal atrial tachycardia, sinus bradycardia</td></tr>
+<tr><th scope="row">Triggered activity</th><td>Afterdepolarizations reach threshold, as on the action potential page</td><td>Torsades, digoxin toxicity</td></tr>
+<tr><th scope="row">Re-entry</th><td>A loop of two paths, one with one-way block and slow conduction, so the impulse circles</td><td><abbr class="term" tabindex="0" data-definition="Atrioventricular nodal re-entrant tachycardia">AVNRT</abbr>, <abbr class="term" tabindex="0" data-definition="Atrioventricular re-entrant tachycardia">AVRT</abbr>, flutter, scar <abbr class="term" tabindex="0" data-definition="Ventricular tachycardia">VT</abbr></td></tr>
+<tr><th scope="row">Block</th><td>Conduction fails at a level</td><td><abbr class="term" tabindex="0" data-definition="Atrioventricular">AV</abbr> block, bundle branch block</td></tr>
+</tbody></table></div>
+</div>
+                </section>
+
+                <section class="content-section">
+                    <h3>When it fails</h3>
+<div class="subsection">
+<h4 class="sc-heading">By level</h4>
+<ul class="pair-list">
+<li><span class="pair-from"><abbr class="term" tabindex="0" data-definition="Sinoatrial">SA</abbr> node</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to">Sinus node dysfunction: <a class="pair-link" href="index.html#bradyarrhythmias">Bradyarrhythmias and Heart Block</a></span></li>
+<li><span class="pair-from"><abbr class="term" tabindex="0" data-definition="Atrioventricular">AV</abbr> node and His</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to">First- to third-degree <abbr class="term" tabindex="0" data-definition="Atrioventricular">AV</abbr> block: <a class="pair-link" href="index.html#bradyarrhythmias">Bradyarrhythmias and Heart Block</a></span></li>
+<li><span class="pair-from">Re-entry</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to"><a class="pair-link" href="index.html#supraventricular-tachycardia">SVT</a>, including <abbr class="term" tabindex="0" data-definition="Wolff-Parkinson-White">WPW</abbr>; <a class="pair-link" href="index.html#atrial-fibrillation-flutter">atrial flutter</a></span></li>
+<li><span class="pair-from">Atrial chaos</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to"><a class="pair-link" href="index.html#atrial-fibrillation-flutter">A-fib</a>: the <abbr class="term" tabindex="0" data-definition="Atrioventricular">AV</abbr> node filters the rate</span></li>
+<li><span class="pair-from">Bundle branches</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to">Bundle branch block: a wide <abbr class="term" tabindex="0" data-definition="The ventricular depolarization complex on an ECG">QRS</abbr>, and dyssynchrony that <abbr class="term" tabindex="0" data-definition="Cardiac resynchronization therapy">CRT</abbr> corrects</span></li>
+</ul>
+</div>
+                </section>
+
+                <section class="content-section">
+                    <h3>Pharmacology</h3>
+<div class="table-wrap"><table class="data-table compare-table"><thead><tr><th scope="col">Drug</th><th scope="col">Acts on</th><th scope="col">Full profile</th></tr></thead><tbody>
+<tr><th scope="row">Ivabradine</th><td>Blocks <abbr class="term" tabindex="0" data-definition="The funny current">If</abbr>: slows the <abbr class="term" tabindex="0" data-definition="Sinoatrial">SA</abbr> node alone</td><td><button type="button" class="link-button" data-goto="cardio-pharm-angina">Antianginal drugs</button></td></tr>
+<tr><th scope="row">Atropine</th><td>Blocks <abbr class="term" tabindex="0" data-definition="Muscarinic acetylcholine receptor type 2">M2-AChR</abbr>: removes vagal slowing</td><td><button type="button" class="link-button" data-goto="cardio-pharm-autonomic">Adrenergic and muscarinic drugs</button></td></tr>
+<tr><th scope="row">β-blockers</th><td>Block <abbr class="term" tabindex="0" data-definition="β1 adrenergic receptor">β1-AdR</abbr>: slow the <abbr class="term" tabindex="0" data-definition="Sinoatrial">SA</abbr> and <abbr class="term" tabindex="0" data-definition="Atrioventricular">AV</abbr> nodes</td><td><button type="button" class="link-button" data-goto="cardio-pharm-autonomic">Adrenergic and muscarinic drugs</button></td></tr>
+<tr><th scope="row">Adenosine</th><td><abbr class="term" tabindex="0" data-definition="Adenosine A1 receptor">A1</abbr> receptors open <abbr class="term" tabindex="0" data-definition="The acetylcholine-activated potassium current">IK,ACh</abbr>: brief <abbr class="term" tabindex="0" data-definition="Atrioventricular">AV</abbr> block</td><td><button type="button" class="link-button" data-goto="cardio-pharm-rhythm">Antiarrhythmics</button></td></tr>
+<tr><th scope="row">Verapamil and diltiazem</th><td>Block L-type channels in the nodes</td><td><button type="button" class="link-button" data-goto="cardio-pharm-rhythm">Antiarrhythmics</button></td></tr>
+<tr><th scope="row">Digoxin</th><td>Raises vagal tone: slows <abbr class="term" tabindex="0" data-definition="Atrioventricular">AV</abbr> conduction</td><td><button type="button" class="link-button" data-goto="cardio-pharm-failure">Heart failure drugs</button></td></tr>
+</tbody></table></div>
+                </section>
+
+                <p class="see-also">
+                    Related:
+                    <button type="button" class="link-button" data-goto="cardiac-action-potentials">Cardiac Action Potentials</button>
+                    <button type="button" class="link-button" data-goto="ecg-theory">ECG Theory</button>
+                    <button type="button" class="link-button" data-goto="autonomic-circulation">Autonomic Influence on Circulation</button>
+                    <button type="button" class="link-button" data-goto="cardio-pharm-rhythm">Antiarrhythmics</button>
+                    <a class="link-button" href="index.html#bradyarrhythmias">Bradyarrhythmias and Heart Block</a>
+                    <a class="link-button" href="index.html#supraventricular-tachycardia">Supraventricular Tachycardia</a>
+                    <a class="link-button" href="index.html#atrial-fibrillation-flutter">Atrial Fibrillation and Atrial Flutter</a>
+                    <a class="link-button" href="index.html#arrhythmia-workup">Arrhythmias: Comparison and Workup</a>
+                </p>
+
+                <section class="references" aria-label="References">
+                    <h3>References</h3>
+                    <ol>
+                        <li>Kashou AH, Basit H, Chhabra L. Physiology, Sinoatrial Node. 2022. In: <em>StatPearls</em>. StatPearls Publishing. <a href="https://www.ncbi.nlm.nih.gov/books/NBK459238/" target="_blank" rel="noopener">NBK459238</a></li>
+                        <li>Heaton J, Azeez H, Collier SA. Atrioventricular Node. 2026. In: <em>StatPearls</em>. StatPearls Publishing. <a href="https://www.ncbi.nlm.nih.gov/books/NBK557664/" target="_blank" rel="noopener">NBK557664</a></li>
+                        <li>Patra C, Zhang X, Brady MF. Physiology, Bundle of His. 2023. In: <em>StatPearls</em>. StatPearls Publishing. <a href="https://www.ncbi.nlm.nih.gov/books/NBK531498/" target="_blank" rel="noopener">NBK531498</a></li>
+                        <li>Reed M, Patel P. Ivabradine. 2026. In: <em>StatPearls</em>. StatPearls Publishing. <a href="https://www.ncbi.nlm.nih.gov/books/NBK507783/" target="_blank" rel="noopener">NBK507783</a></li>
+                    </ol>
                 </section>
             </article>
 
@@ -660,17 +924,161 @@
 
                 <section class="content-section">
                     <h3>Overview</h3>
-                    <p class="pending-content">To be added.</p>
+<p>The <abbr class="term" tabindex="0" data-definition="Electrocardiogram">ECG</abbr> records, from the body surface, the sum of the heart's electrical activity as waves of depolarization and repolarization move toward or away from each lead's positive pole.</p>
+<ol class="pathway">
+<li><span class="pathway-title">Wave of depolarization</span><span class="pathway-detail">Moves through the heart</span></li>
+<li><span class="pathway-title">Net vector</span><span class="pathway-detail">Size and direction</span></li>
+<li><span class="pathway-title">Lead</span><span class="pathway-detail">A view from one angle</span></li>
+<li><span class="pathway-title">Deflection</span><span class="pathway-detail">Up or down by direction</span></li>
+</ol>
+<div class="subsection">
+<h4 class="sc-heading">One beat</h4>
+<div class="etiology-map">
+<figure class="cause-map"><svg viewBox="0 0 480 280" role="img" aria-label="One normal beat in lead II. A, the P wave, atrial depolarization; B, the PR interval, from the start of P to the start of QRS, mostly the AV node delay; C, the QRS complex, ventricular depolarization; D, the ST segment, the plateau, when all the ventricle is depolarized; E, the T wave, ventricular repolarization; F, the QT interval, from the start of QRS to the end of T; a small U wave may follow">
+<path class="cv-axis" d="M30 180H450" stroke-dasharray="3 5"/>
+<path class="cv-curve is-lv" d="M30 180H70C80 158 110 158 120 180H160L168 192L182 60L196 212L206 180H246C262 136 316 136 336 180H350C358 170 370 170 378 180H450"/>
+<path class="cv-axis" d="M70 222V230H168V222M168 236V244H336V236"/>
+<g class="site-marker"><circle cx="95" cy="140" r="11"/><text x="95" y="144.5">A</text></g><g class="site-marker"><circle cx="118" cy="214" r="11"/><text x="118" y="218.5">B</text></g><g class="site-marker"><circle cx="182" cy="40" r="11"/><text x="182" y="44.5">C</text></g><g class="site-marker"><circle cx="226" cy="162" r="11"/><text x="226" y="166.5">D</text></g><g class="site-marker"><circle cx="290" cy="120" r="11"/><text x="290" y="124.5">E</text></g><g class="site-marker"><circle cx="252" cy="256" r="11"/><text x="252" y="260.5">F</text></g>
+</svg></figure>
+<ul class="cause-list">
+<li><span class="cause-number" aria-hidden="true">A</span><span class="cause-text"><span class="cause-name">P wave</span><span class="cause-detail">Atrial depolarization, from the <abbr class="term" tabindex="0" data-definition="Sinoatrial">SA</abbr> node toward the <abbr class="term" tabindex="0" data-definition="Atrioventricular">AV</abbr> node and right to left</span></span></li>
+<li><span class="cause-number" aria-hidden="true">B</span><span class="cause-text"><span class="cause-name"><abbr class="term" tabindex="0" data-definition="The interval from the start of the P wave to the start of the QRS complex">PR</abbr> interval</span><span class="cause-detail">Start of P to start of <abbr class="term" tabindex="0" data-definition="The ventricular depolarization complex on an ECG">QRS</abbr>: mostly the <abbr class="term" tabindex="0" data-definition="Atrioventricular">AV</abbr> node delay; 120–200 ms</span></span></li>
+<li><span class="cause-number" aria-hidden="true">C</span><span class="cause-text"><span class="cause-name"><abbr class="term" tabindex="0" data-definition="The ventricular depolarization complex on an ECG">QRS</abbr> complex</span><span class="cause-detail">Ventricular depolarization; large because of the ventricular mass; under 120 ms</span></span></li>
+<li><span class="cause-number" aria-hidden="true">D</span><span class="cause-text"><span class="cause-name"><abbr class="term" tabindex="0" data-definition="ST segment, from the end of the QRS complex to the start of the T wave">ST</abbr> segment</span><span class="cause-detail">The plateau, when the whole ventricle is depolarized: normally flat</span></span></li>
+<li><span class="cause-number" aria-hidden="true">E</span><span class="cause-text"><span class="cause-name">T wave</span><span class="cause-detail">Ventricular repolarization</span></span></li>
+<li><span class="cause-number" aria-hidden="true">F</span><span class="cause-text"><span class="cause-name"><abbr class="term" tabindex="0" data-definition="The interval from the start of the QRS complex to the end of the T wave">QT</abbr> interval</span><span class="cause-detail">Start of <abbr class="term" tabindex="0" data-definition="The ventricular depolarization complex on an ECG">QRS</abbr> to end of T: depolarization and repolarization together</span></span></li>
+</ul>
+</div>
+</div>
+<p class="note"><strong>Note:</strong> Atrial repolarization is hidden in the <abbr class="term" tabindex="0" data-definition="The ventricular depolarization complex on an ECG">QRS</abbr> complex, which is why it has no wave of its own.</p>
+                </section>
+
+                <section class="content-section">
+                    <h3>Vectors and deflections</h3>
+<div class="table-wrap"><table class="data-table compare-table"><thead><tr><th scope="col">Wave</th><th scope="col">Moving toward the positive pole</th><th scope="col">Moving away</th></tr></thead><tbody>
+<tr><th scope="row">Depolarization</th><td>Upward deflection</td><td>Downward deflection</td></tr>
+<tr><th scope="row">Repolarization</th><td>Downward deflection</td><td>Upward deflection</td></tr>
+</tbody></table></div>
+<ul class="pair-list">
+<li><span class="pair-from">Upright T waves</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to">Ventricles repolarize from epicardium to endocardium, the reverse of depolarization, so repolarization moving away gives an upward T</span></li>
+<li><span class="pair-from">V1 and V2</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to">Depolarization of the thick <abbr class="term" tabindex="0" data-definition="Left ventricular">LV</abbr> moves away from them: mostly negative <abbr class="term" tabindex="0" data-definition="The ventricular depolarization complex on an ECG">QRS</abbr></span></li>
+<li><span class="pair-from">aVR</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to">Points up and to the right, away from the main vector: everything inverted, roughly lead II upside down</span></li>
+<li><span class="pair-from">Perpendicular lead</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to">A vector at right angles to a lead gives a small equiphasic complex</span></li>
+</ul>
+                </section>
+
+                <section class="content-section">
+                    <h3>Leads</h3>
+<div class="subsection">
+<h4 class="sc-heading">The 10 electrodes</h4>
+<div class="table-wrap"><table class="data-table compare-table"><thead><tr><th scope="col">Electrode</th><th scope="col">IEC color (Australia)</th><th scope="col">AHA color</th></tr></thead><tbody>
+<tr><th scope="row">Right arm</th><td>Red</td><td>White</td></tr>
+<tr><th scope="row">Left arm</th><td>Yellow</td><td>Black</td></tr>
+<tr><th scope="row">Left leg</th><td>Green</td><td>Red</td></tr>
+<tr><th scope="row">Right leg (ground)</th><td>Black</td><td>Green</td></tr>
+<tr><th scope="row">V1–V6</th><td>V1 and V2 in the 4th space beside the sternum, V4 in the 5th at the midclavicular line, V3 between, V5 and V6 level with V4 at the anterior and midaxillary lines</td><td>Same positions</td></tr>
+</tbody></table></div>
+</div>
+<div class="subsection">
+<h4 class="sc-heading">Building the 12 leads</h4>
+<div class="table-wrap"><table class="data-table compare-table"><thead><tr><th scope="col">Lead</th><th scope="col">Positive pole</th><th scope="col">Negative pole</th></tr></thead><tbody>
+<tr><th scope="row">I, II, III</th><td>Left arm, left leg, left leg</td><td>Right arm, right arm, left arm</td></tr>
+<tr><th scope="row">aVR, aVL, aVF</th><td>Right arm, left arm, left leg</td><td>Goldberger's central terminal: the average of the other two limb electrodes</td></tr>
+<tr><th scope="row">V1–V6</th><td>Each chest electrode</td><td>Wilson's central terminal: the average of all three limb electrodes</td></tr>
+</tbody></table></div>
+</div>
+<div class="formula-inline">I = left arm − right arm; II = left leg − right arm; III = left leg − left arm; so II = I + III (Einthoven)</div>
+<div class="formula-inline"><math class="formula-math"><mtext>Wilson's central terminal</mtext><mo lspace="0.25em" rspace="0.25em">=</mo><mfrac><mrow><mtext>right arm</mtext><mo lspace="0.25em" rspace="0.25em">+</mo><mtext>left arm</mtext><mo lspace="0.25em" rspace="0.25em">+</mo><mtext>left leg</mtext></mrow><mrow><mn>3</mn></mrow></mfrac></math></div>
+<p class="formula-note">Each term is the potential at that limb electrode.</p>
+<ul class="pair-list">
+<li><span class="pair-from">Planes</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to">Limb leads view the frontal plane; chest leads view the horizontal plane</span></li>
+</ul>
+                </section>
+
+                <section class="content-section">
+                    <h3>Axis</h3>
+<div class="etiology-map">
+<figure class="cause-map"><svg viewBox="0 0 480 300" role="img" aria-label="The hexaxial reference system of the six limb leads in the frontal plane: lead I at 0 degrees, lead II at +60, aVF at +90, lead III at +120, aVR at −150, and aVL at −30. The shaded sector from −30 to +90 degrees is the normal QRS axis; left axis deviation lies above −30 and right axis deviation beyond +90">
+<path class="cv-gap" d="M240 150L335.3 95.0A110 110 0 0 1 240.0 260.0Z" opacity="0.6"/>
+<path class="cv-axis" d="M130.0 150.0L350.0 150.0"/><text class="cv-small" x="368.0" y="154.0" text-anchor="middle">I 0°</text><path class="cv-axis" d="M185.0 54.7L295.0 245.3"/><text class="cv-small" x="304.0" y="264.9" text-anchor="middle">II +60°</text><path class="cv-axis" d="M240.0 40.0L240.0 260.0"/><text class="cv-small" x="240.0" y="282.0" text-anchor="middle">aVF +90°</text><path class="cv-axis" d="M295.0 54.7L185.0 245.3"/><text class="cv-small" x="176.0" y="264.9" text-anchor="middle">III +120°</text><path class="cv-axis" d="M335.3 205.0L144.7 95.0"/><text class="cv-small" x="129.1" y="90.0" text-anchor="middle">aVR −150°</text><path class="cv-axis" d="M144.7 205.0L335.3 95.0"/><text class="cv-small" x="350.9" y="90.0" text-anchor="middle">aVL −30°</text>
+</svg></figure>
+<ul class="pair-list">
+<li><span class="pair-from">Normal</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to">−30° to +90°: <abbr class="term" tabindex="0" data-definition="The ventricular depolarization complex on an ECG">QRS</abbr> positive in I and II</span></li>
+<li><span class="pair-from">Left axis deviation</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to">Beyond −30°: left anterior fascicular block, inferior <abbr class="term" tabindex="0" data-definition="Myocardial infarction">MI</abbr>, <abbr class="term" tabindex="0" data-definition="Left ventricular hypertrophy">LVH</abbr></span></li>
+<li><span class="pair-from">Right axis deviation</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to">Beyond +90°: <abbr class="term" tabindex="0" data-definition="Right ventricular">RV</abbr> hypertrophy, <abbr class="term" tabindex="0" data-definition="Pulmonary embolism">PE</abbr>, left posterior fascicular block, a tall thin build</span></li>
+<li><span class="pair-from">Quick method</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to">Positive in I and aVF is normal; if aVF is negative, check lead II</span></li>
+</ul>
+</div>
+                </section>
+
+                <section class="content-section">
+                    <h3>Intervals and territories</h3>
+<div class="subsection">
+<h4 class="sc-heading">Intervals</h4>
+<div class="table-wrap"><table class="data-table compare-table"><thead><tr><th scope="col">Measure</th><th scope="col">Normal</th><th scope="col">Long in</th></tr></thead><tbody>
+<tr><th scope="row"><abbr class="term" tabindex="0" data-definition="The interval from the start of the P wave to the start of the QRS complex">PR</abbr> interval</th><td>120–200 ms</td><td>First-degree <abbr class="term" tabindex="0" data-definition="Atrioventricular">AV</abbr> block; short in <abbr class="term" tabindex="0" data-definition="Wolff-Parkinson-White">WPW</abbr></td></tr>
+<tr><th scope="row"><abbr class="term" tabindex="0" data-definition="The ventricular depolarization complex on an ECG">QRS</abbr> duration</th><td>Under 120 ms</td><td>Bundle branch block, high K+, sodium channel blockers</td></tr>
+<tr><th scope="row"><abbr class="term" tabindex="0" data-definition="QT interval corrected for heart rate">QTc</abbr></th><td>Under about 450 ms (men) and 460 ms (women)</td><td>Long <abbr class="term" tabindex="0" data-definition="The interval from the start of the QRS complex to the end of the T wave">QT</abbr> syndromes, drugs, low K+, Mg2+, or Ca2+</td></tr>
+</tbody></table></div>
+</div>
+<div class="formula-inline"><math class="formula-math"><mtext><abbr class="term" tabindex="0" data-definition="QT interval corrected for heart rate">QTc</abbr></mtext><mo lspace="0.25em" rspace="0.25em">=</mo><mfrac><mrow><mtext><abbr class="term" tabindex="0" data-definition="The interval from the start of the QRS complex to the end of the T wave">QT</abbr></mtext></mrow><mrow><msqrt><mtext>R-R interval (s)</mtext></msqrt></mrow></mfrac></math></div>
+<p class="formula-note">Bazett correction; it overcorrects at fast rates.</p>
+<ul class="pair-list">
+<li><span class="pair-from">U wave</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to">A small wave after T, of debated origin; prominent with low K+, bradycardia, and class IA or III antiarrhythmics or digoxin</span></li>
+</ul>
+<div class="subsection">
+<h4 class="sc-heading">Lead groups</h4>
+<div class="table-wrap"><table class="data-table compare-table"><thead><tr><th scope="col">Leads</th><th scope="col">View</th><th scope="col">Usual artery</th></tr></thead><tbody>
+<tr><th scope="row">II, III, aVF</th><td>Inferior</td><td><abbr class="term" tabindex="0" data-definition="Right coronary artery">RCA</abbr> (sometimes <abbr class="term" tabindex="0" data-definition="Left circumflex artery">LCx</abbr>)</td></tr>
+<tr><th scope="row">I, aVL, V5, V6</th><td>Lateral</td><td><abbr class="term" tabindex="0" data-definition="Left circumflex artery">LCx</abbr> or <abbr class="term" tabindex="0" data-definition="Left anterior descending artery">LAD</abbr> diagonals</td></tr>
+<tr><th scope="row">V1, V2</th><td>Septal</td><td><abbr class="term" tabindex="0" data-definition="Left anterior descending artery">LAD</abbr></td></tr>
+<tr><th scope="row">V3, V4</th><td>Anterior</td><td><abbr class="term" tabindex="0" data-definition="Left anterior descending artery">LAD</abbr></td></tr>
+<tr><th scope="row">aVR</th><td>Upper right, into the cavity</td><td><abbr class="term" tabindex="0" data-definition="ST segment, from the end of the QRS complex to the start of the T wave">ST</abbr> elevation with widespread <abbr class="term" tabindex="0" data-definition="ST segment, from the end of the QRS complex to the start of the T wave">ST</abbr> depression: left main or multivessel ischemia; also <abbr class="term" tabindex="0" data-definition="Tricyclic antidepressant">TCA</abbr> toxicity and lead reversal</td></tr>
+</tbody></table></div>
+</div>
                 </section>
 
                 <section class="content-section">
                     <h3>When it fails</h3>
-                    <p class="pending-content">To be added.</p>
+<div class="subsection">
+<h4 class="sc-heading">Reading the changes</h4>
+<ul class="pair-list">
+<li><span class="pair-from">Territory</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to"><abbr class="term" tabindex="0" data-definition="ST segment, from the end of the QRS complex to the start of the T wave">ST</abbr> elevation by lead group: <a class="pair-link" href="index.html#stemi">STEMI</a></span></li>
+<li><span class="pair-from">Conduction</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to">Long <abbr class="term" tabindex="0" data-definition="The interval from the start of the P wave to the start of the QRS complex">PR</abbr>, dropped beats, wide <abbr class="term" tabindex="0" data-definition="The ventricular depolarization complex on an ECG">QRS</abbr>: <a class="pair-link" href="index.html#bradyarrhythmias">Bradyarrhythmias and Heart Block</a></span></li>
+<li><span class="pair-from">Repolarization</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to">Long <abbr class="term" tabindex="0" data-definition="QT interval corrected for heart rate">QTc</abbr>: <a class="pair-link" href="index.html#long-qt">Long QT and inherited arrhythmia syndromes</a></span></li>
+<li><span class="pair-from">Putting it together</span><span class="pair-arrow" aria-hidden="true"></span><span class="pair-to"><a class="pair-link" href="index.html#reading-ecg">Reading an ECG</a> works through a real tracing</span></li>
+</ul>
+</div>
                 </section>
 
                 <section class="content-section">
                     <h3>Pharmacology</h3>
-                    <p class="pending-content">To be added.</p>
+<div class="table-wrap"><table class="data-table compare-table"><thead><tr><th scope="col">Drug</th><th scope="col">ECG effect</th><th scope="col">Full profile</th></tr></thead><tbody>
+<tr><th scope="row">Class I antiarrhythmics</th><td>Wide <abbr class="term" tabindex="0" data-definition="The ventricular depolarization complex on an ECG">QRS</abbr></td><td><button type="button" class="link-button" data-goto="cardio-pharm-rhythm">Antiarrhythmics</button></td></tr>
+<tr><th scope="row">Class III antiarrhythmics and other hERG blockers</th><td>Long <abbr class="term" tabindex="0" data-definition="The interval from the start of the QRS complex to the end of the T wave">QT</abbr></td><td><button type="button" class="link-button" data-goto="cardio-pharm-causes">Drugs that cause heart disease</button></td></tr>
+<tr><th scope="row">Digoxin</th><td>Scooped <abbr class="term" tabindex="0" data-definition="ST segment, from the end of the QRS complex to the start of the T wave">ST</abbr> segments, short <abbr class="term" tabindex="0" data-definition="The interval from the start of the QRS complex to the end of the T wave">QT</abbr>; toxicity gives many arrhythmias</td><td><button type="button" class="link-button" data-goto="cardio-pharm-failure">Heart failure drugs</button></td></tr>
+<tr><th scope="row">β-blockers, verapamil, diltiazem</th><td>Slower rate, longer <abbr class="term" tabindex="0" data-definition="The interval from the start of the P wave to the start of the QRS complex">PR</abbr></td><td><button type="button" class="link-button" data-goto="cardio-pharm-rhythm">Antiarrhythmics</button></td></tr>
+</tbody></table></div>
+                </section>
+
+                <p class="see-also">
+                    Related:
+                    <button type="button" class="link-button" data-goto="cardiac-action-potentials">Cardiac Action Potentials</button>
+                    <button type="button" class="link-button" data-goto="pacemaking-conduction">Pacemaking and Conduction</button>
+                    <button type="button" class="link-button" data-goto="cardiac-cycle">Cardiac Cycle and the Wiggers Diagram</button>
+                    <a class="link-button" href="index.html#reading-ecg">Reading an ECG</a>
+                    <a class="link-button" href="index.html#stemi">STEMI</a>
+                    <a class="link-button" href="index.html#long-qt">Long QT and Inherited Arrhythmia Syndromes</a>
+                    <a class="link-button" href="index.html#bradyarrhythmias">Bradyarrhythmias and Heart Block</a>
+                </p>
+
+                <section class="references" aria-label="References">
+                    <h3>References</h3>
+                    <ol>
+                        <li>Hegde S, Ahmed I. Electrocardiogram: Fundamentals, Interpretation, and Rhythm Analysis. 2026. In: <em>StatPearls</em>. StatPearls Publishing. <a href="https://www.ncbi.nlm.nih.gov/books/NBK549803/" target="_blank" rel="noopener">NBK549803</a></li>
+                        <li>Shams P, Chhabra L. Electrical Right and Left Axis Deviation. 2024. In: <em>StatPearls</em>. StatPearls Publishing. <a href="https://www.ncbi.nlm.nih.gov/books/NBK470532/" target="_blank" rel="noopener">NBK470532</a></li>
+                        <li>McMahon K, Ahmed I. ECG T Wave. 2025. In: <em>StatPearls</em>. StatPearls Publishing. <a href="https://www.ncbi.nlm.nih.gov/books/NBK538264/" target="_blank" rel="noopener">NBK538264</a></li>
+                    </ol>
                 </section>
             </article>
 
