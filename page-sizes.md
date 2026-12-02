@@ -1,6 +1,6 @@
 # Page sizes
 
-Made by `node tools/page-sizes.mjs` on 2026-12-01. Page words leave out diagrams, the Related line, references, and the review article; review words count the review article. Questions are memory / reasoning / analysis.
+Made by `node tools/page-sizes.mjs` on 2026-12-02. Page words leave out diagrams, the Related line, references, and the review article; review words count the review article. Questions are memory / reasoning / analysis.
 
 Each page's target is one question per 40 page words, rounded to the nearest 5 and kept between 10 and 50, split 2:2:1. **Change** is the number of questions to add or remove, always in groups of 5 (2 memory, 2 reasoning, 1 analysis), shown only when a page is 10 or more away from its target. An asterisk marks a quiz not yet rewritten in the new style; its change is made when it is rewritten. A dash marks a page that is not written yet.
 
@@ -11,7 +11,7 @@ Each page's target is one question per 40 page words, rounded to the nearest 5 a
 | Foundations | 0 of 52 | 0 | 0 | 0 | 0 |
 | Musculoskeletal | 6 of 50 | 8633 | 1439 | 0 | 215 |
 | Respiratory | 59 of 59 | 63812 | 1082 | 0 | 1600 |
-| Cardiovascular | 22 of 73 | 31153 | 1416 | 0 | 785 |
+| Cardiovascular | 29 of 74 | 38295 | 1321 | 0 | 955 |
 | Renal | 75 of 75 | 100919 | 1346 | 180 | 2490 |
 | Endocrine | 0 of 56 | 0 | 0 | 0 | 0 |
 | Review | 0 of 55 | 0 | 0 | 0 | 0 |
@@ -438,12 +438,13 @@ Each page's target is one question per 40 page words, rounded to the nearest 5 a
 | Primary Hypertension | 1619 | 0 | 1 | 0 | 0 / 0 / 0 | – | 40 | +40 |
 | Secondary Hypertension | 1149 | 0 | 1 | 0 | 0 / 0 / 0 | – | 30 | +30 |
 | Hypertensive Emergency and Urgency | 1184 | 0 | 1 | 0 | 0 / 0 / 0 | – | 30 | +30 |
-| Bradyarrhythmias and Heart Block | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Atrial Fibrillation and Atrial Flutter | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Supraventricular Tachycardia | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Ventricular Arrhythmias and Long QT Syndrome | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Cardiac Arrest | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Arrhythmias: Comparison and Workup | 12 | – | – | 0 | 0 / 0 / 0 | – | – |  |
+| Bradyarrhythmias and Heart Block | 1043 | 0 | 2 | 0 | 0 / 0 / 0 | – | 25 | +25 |
+| Supraventricular Tachycardia | 1053 | 0 | 1 | 0 | 0 / 0 / 0 | – | 25 | +25 |
+| Atrial Fibrillation and Atrial Flutter | 1227 | 0 | 2 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| Ventricular Arrhythmias | 1026 | 0 | 1 | 0 | 0 / 0 / 0 | – | 25 | +25 |
+| Long QT and Inherited Arrhythmia Syndromes | 1066 | 0 | 1 | 0 | 0 / 0 / 0 | – | 25 | +25 |
+| Cardiac Arrest | 1051 | 0 | 1 | 0 | 0 / 0 / 0 | – | 25 | +25 |
+| Arrhythmias: Comparison and Workup | 676 | 0 | 0 | 0 | 0 / 0 / 0 | – | 15 | +15 |
 | Hypertrophic Cardiomyopathy | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
 | Dilated Cardiomyopathy | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
 | Restrictive Cardiomyopathy | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
