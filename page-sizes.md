@@ -11,7 +11,7 @@ Each page's target is one question per 40 page words, rounded to the nearest 5 a
 | Foundations | 0 of 52 | 0 | 0 | 0 | 0 |
 | Musculoskeletal | 6 of 50 | 8633 | 1439 | 0 | 215 |
 | Respiratory | 59 of 59 | 63812 | 1082 | 0 | 1600 |
-| Cardiovascular | 37 of 74 | 46753 | 1264 | 0 | 1165 |
+| Cardiovascular | 40 of 74 | 49776 | 1244 | 0 | 1240 |
 | Renal | 75 of 75 | 100919 | 1346 | 180 | 2490 |
 | Endocrine | 0 of 56 | 0 | 0 | 0 | 0 |
 | Review | 0 of 55 | 0 | 0 | 0 | 0 |
@@ -433,7 +433,7 @@ Each page's target is one question per 40 page words, rounded to the nearest 5 a
 | Vasospastic and Microvascular Angina | 1154 | 0 | 1 | 0 | 0 / 0 / 0 | – | 30 | +30 |
 | NSTEMI and Unstable Angina | 1266 | 0 | 1 | 0 | 0 / 0 / 0 | – | 30 | +30 |
 | STEMI | 1369 | 0 | 2 | 0 | 0 / 0 / 0 | – | 35 | +35 |
-| Complications of Myocardial Infarction | 1407 | 0 | 1 | 0 | 0 / 0 / 0 | – | 35 | +35 |
+| Complications of Myocardial Infarction | 1409 | 0 | 1 | 0 | 0 / 0 / 0 | – | 35 | +35 |
 | Acute Coronary Syndromes: Comparison and Workup | 1022 | 0 | 2 | 0 | 0 / 0 / 0 | – | 25 | +25 |
 | Primary Hypertension | 1619 | 0 | 1 | 0 | 0 / 0 / 0 | – | 40 | +40 |
 | Secondary Hypertension | 1149 | 0 | 1 | 0 | 0 / 0 / 0 | – | 30 | +30 |
@@ -456,9 +456,9 @@ Each page's target is one question per 40 page words, rounded to the nearest 5 a
 | Pericarditis | 1300 | 0 | 2 | 0 | 0 / 0 / 0 | – | 35 | +35 |
 | Pericardial Effusion and Tamponade | 1130 | 0 | 2 | 0 | 0 / 0 / 0 | – | 30 | +30 |
 | Constrictive Pericarditis | 1012 | 0 | 1 | 0 | 0 / 0 / 0 | – | 25 | +25 |
-| Left-to-right Shunts | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Cyanotic Heart Disease | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
-| Coarctation of the Aorta | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
+| Left-to-right Shunts | 1044 | 0 | 1 | 0 | 0 / 0 / 0 | – | 25 | +25 |
+| Cyanotic Heart Disease | 1142 | 0 | 1 | 0 | 0 / 0 / 0 | – | 30 | +30 |
+| Coarctation of the Aorta | 835 | 0 | 1 | 0 | 0 / 0 / 0 | – | 20 | +20 |
 | Aortic Aneurysm | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
 | Aortic Dissection | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
 | Peripheral Artery Disease | 22 | – | – | 0 | 0 / 0 / 0 | – | – |  |
