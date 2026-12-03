@@ -35,11 +35,13 @@ function drawTract({ stations, width, add, part, note }) {
     const onTract = order.filter((organ) => !OFF_TRACT.includes(organ));
     const lastTube = onTract.filter((organ) => !SIDE_ORGANS[organ]).pop();
 
-    /* ----- Mouth ----- */
+    /* ----- Mouth (absent when only the off-tract stations are shown) ----- */
     let y = stations[order[0]].top + 14;
-    add(svgEl("ellipse", { cx: x, cy: y, rx: 9, ry: 5, class: "map-organ", "data-organ": order[0] }));
-    note("mouth", x - 14, y + 4, "end");
-    y += 5;
+    if (onTract.length) {
+        add(svgEl("ellipse", { cx: x, cy: y, rx: 9, ry: 5, class: "map-organ", "data-organ": order[0] }));
+        note("mouth", x - 14, y + 4, "end");
+        y += 5;
+    }
 
     /* ----- The tube, one stretch per station ----- */
     onTract.forEach((organ) => {
@@ -78,8 +80,8 @@ function drawTract({ stations, width, add, part, note }) {
     });
 
     /* ----- Rectum ----- */
-    add(svgEl("path", { d: `M ${x - 7} ${y} H ${x + 7}`, class: "map-part", "data-organ": lastTube }));
-    note("rectum", x - 12, y + 3, "end");
+    if (lastTube) add(svgEl("path", { d: `M ${x - 7} ${y} H ${x + 7}`, class: "map-part", "data-organ": lastTube }));
+    if (lastTube) note("rectum", x - 12, y + 3, "end");
 
     /* ----- Off the tract ----- */
     order.filter((organ) => OFF_TRACT.includes(organ)).forEach((organ) => {

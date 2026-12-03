@@ -18,12 +18,15 @@ function svgEl(tag, attrs = {}, text = null) {
     return node;
 }
 
+const isDrawn = (station) => station.getClientRects().length > 0;
+
 // Where each station sits, in the nav's scrolling coordinates
 function measureStations() {
     const navTop = mapNav.getBoundingClientRect().top - mapNav.scrollTop;
     const spots = {};
 
-    mapStations.forEach((station) => {
+    // A station hidden by the compact sidebar's other view takes no part in the drawing
+    mapStations.filter(isDrawn).forEach((station) => {
         const box = station.getBoundingClientRect();
         const label = station.querySelector(".group-label").getBoundingClientRect();
         spots[station.dataset.organ] = {
@@ -41,7 +44,9 @@ function drawMap() {
 
     const width = parseFloat(getComputedStyle(mapNav).getPropertyValue("--map-width")) || 104;
     const s = measureStations();
-    const lastStation = mapStations[mapStations.length - 1];
+    const drawn = mapStations.filter(isDrawn);
+    if (!drawn.length) return;
+    const lastStation = drawn[drawn.length - 1];
     const height = s[lastStation.dataset.organ].bottom + 16;
 
     mapSvg.setAttribute("viewBox", `0 0 ${width} ${height}`);
@@ -85,7 +90,8 @@ function updateMapState() {
         const organ = station.dataset.organ;
         const states = {
             "is-active": Boolean(station.querySelector(".condition-item.active")),
-            "is-hover": organ === hoveredOrgan,
+            // An open group in the compact sidebar lights up as if hovered
+            "is-hover": organ === hoveredOrgan || station.classList.contains("is-open"),
             "is-match": searching && !station.classList.contains("filtered-out"),
             "is-dim": searching && station.classList.contains("filtered-out"),
         };

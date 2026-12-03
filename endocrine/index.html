@@ -16,7 +16,7 @@
     <script src="../shared/map.js" defer></script>
 </head>
 
-<body data-specialty="endocrine">
+<body data-specialty="endocrine" data-sidebar="compact">
     <a class="skip-link" href="#content-panel">Skip to content</a>
 
     <main class="app-container">
@@ -36,8 +36,10 @@
             </div>
 
             <nav class="section-switch" aria-label="Section">
-                <a href="index.html" aria-current="page">Clinical</a>
+                <a href="index.html" data-view-tab="main" aria-current="page">Clinical</a>
+                <a href="index.html#hormone-tests" data-view-tab="approach" title="Special topics">Approach</a>
                 <a href="physiology.html">Physiology</a>
+                <a href="physiology.html#endo-pharm-pituitary" title="Pharmacology">Drugs</a>
             </nav>
 
             <div class="search" role="search">
@@ -54,11 +56,11 @@
                 <div class="station" data-organ="pituitary">
                 <p class="group-label" id="group-pituitary">Pituitary</p>
                 <div class="condition-group" role="group" aria-labelledby="group-pituitary">
-                    <button type="button" class="condition-item active" data-condition="hypopituitarism" aria-current="true">Hypopituitarism</button>
+                    <button type="button" class="condition-item" data-condition="hypopituitarism">Hypopituitarism</button>
                     <button type="button" class="condition-item" data-condition="pituitary-adenomas">Pituitary adenomas</button>
                     <button type="button" class="condition-item" data-condition="hyperprolactinemia">Hyperprolactinemia</button>
                     <button type="button" class="condition-item" data-condition="acromegaly">Acromegaly and gigantism</button>
-                    <button type="button" class="condition-item" data-condition="pituitary-workup">Comparison and workup</button>
+                    <button type="button" class="condition-item active" data-condition="pituitary-workup" data-overview aria-current="true">Comparison and workup</button>
                 </div>
                 </div>
 
@@ -70,7 +72,7 @@
                     <button type="button" class="condition-item" data-condition="thyroiditis">Thyroiditis</button>
                     <button type="button" class="condition-item" data-condition="thyroid-nodules">Thyroid nodules and cancer</button>
                     <button type="button" class="condition-item" data-condition="thyroid-emergencies">Thyroid storm and myxedema coma</button>
-                    <button type="button" class="condition-item" data-condition="thyroid-workup">Comparison and workup</button>
+                    <button type="button" class="condition-item" data-condition="thyroid-workup" data-overview>Comparison and workup</button>
                 </div>
                 </div>
 
@@ -82,7 +84,7 @@
                     <button type="button" class="condition-item" data-condition="congenital-adrenal-hyperplasia">Congenital adrenal hyperplasia</button>
                     <button type="button" class="condition-item" data-condition="pheochromocytoma">Pheochromocytoma</button>
                     <button type="button" class="condition-item" data-condition="adrenal-masses">Adrenal masses</button>
-                    <button type="button" class="condition-item" data-condition="adrenal-workup">Comparison and workup</button>
+                    <button type="button" class="condition-item" data-condition="adrenal-workup" data-overview>Comparison and workup</button>
                 </div>
                 </div>
 
@@ -103,7 +105,7 @@
                     <button type="button" class="condition-item" data-condition="dka-hhs">DKA and HHS</button>
                     <button type="button" class="condition-item" data-condition="hypoglycemia">Hypoglycemia</button>
                     <button type="button" class="condition-item" data-condition="diabetes-complications">Long-term complications</button>
-                    <button type="button" class="condition-item" data-condition="diabetes-workup">Comparison and workup</button>
+                    <button type="button" class="condition-item" data-condition="diabetes-workup" data-overview>Comparison and workup</button>
                 </div>
                 </div>
 
@@ -123,7 +125,7 @@
                 </div>
                 </div>
 
-                <div class="station" data-organ="topics">
+                <div class="station" data-organ="topics" data-view="approach">
                 <p class="group-label" id="group-topics">Special topics</p>
                 <div class="condition-group" role="group" aria-labelledby="group-topics">
                     <button type="button" class="condition-item" data-condition="hormone-tests">Reading hormone tests</button>
@@ -144,7 +146,7 @@
         <!-- Right content panel -->
         <section class="content-panel" id="content-panel" tabindex="0" aria-label="Topic details">
 
-            <article class="condition-content active" id="hypopituitarism">
+            <article class="condition-content" id="hypopituitarism">
                 <h2>Hypopituitarism</h2>
 
                 <section class="content-section">
@@ -260,7 +262,7 @@
                 </section>
             </article>
 
-            <article class="condition-content" id="pituitary-workup">
+            <article class="condition-content active" id="pituitary-workup">
                 <h2>Pituitary Disease: Comparison and Workup</h2>
 
                 <section class="content-section">

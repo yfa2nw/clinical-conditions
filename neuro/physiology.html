@@ -16,7 +16,7 @@
     <script src="../shared/map.js" defer></script>
 </head>
 
-<body data-specialty="neuro-physiology" data-page="physiology">
+<body data-specialty="neuro-physiology" data-page="physiology" data-sidebar="compact">
     <a class="skip-link" href="#content-panel">Skip to content</a>
 
     <main class="app-container">
@@ -37,7 +37,9 @@
 
             <nav class="section-switch" aria-label="Section">
                 <a href="index.html">Clinical</a>
-                <a href="physiology.html" aria-current="page">Physiology</a>
+                <a href="index.html#localizing-lesions" title="Special topics">Approach</a>
+                <a href="physiology.html" data-view-tab="main" aria-current="page">Physiology</a>
+                <a href="physiology.html#neuro-pharm-clots" data-view-tab="drugs" title="Pharmacology">Drugs</a>
             </nav>
 
             <div class="search" role="search">
@@ -54,14 +56,14 @@
                 <div class="station" data-organ="development">
                 <p class="group-label" id="group-development">Development</p>
                 <div class="condition-group" role="group" aria-labelledby="group-development">
-                    <button type="button" class="condition-item" data-condition="neuro-embryology">Nervous system embryology</button>
+                    <button type="button" class="condition-item active" data-condition="neuro-embryology" aria-current="true">Nervous system embryology</button>
                 </div>
                 </div>
 
                 <div class="station" data-organ="neurons">
                 <p class="group-label" id="group-neurons">Neurons</p>
                 <div class="condition-group" role="group" aria-labelledby="group-neurons">
-                    <button type="button" class="condition-item active" data-condition="neurons" aria-current="true">Neurons and action potentials</button>
+                    <button type="button" class="condition-item" data-condition="neurons">Neurons and action potentials</button>
                     <button type="button" class="condition-item" data-condition="synapses">Synapses and neurotransmitters</button>
                 </div>
                 </div>
@@ -112,7 +114,7 @@
                 </div>
                 </div>
 
-                <div class="station" data-organ="pharmacology">
+                <div class="station" data-organ="pharmacology" data-view="drugs">
                 <p class="group-label" id="group-pharmacology">Pharmacology</p>
                 <div class="condition-group" role="group" aria-labelledby="group-pharmacology">
                     <button type="button" class="condition-item" data-condition="neuro-pharm-clots">Antithrombotics and reversal</button>
@@ -139,7 +141,7 @@
         <!-- Right content panel -->
         <section class="content-panel" id="content-panel" tabindex="0" aria-label="Topic details">
 
-            <article class="condition-content" id="neuro-embryology">
+            <article class="condition-content active" id="neuro-embryology">
                 <h2>Nervous System Embryology and Defects</h2>
 
                 <section class="content-section">
@@ -314,7 +316,7 @@
 
             </article>
 
-            <article class="condition-content active" id="neurons">
+            <article class="condition-content" id="neurons">
                 <h2>Neurons and Action Potentials</h2>
 
                 <section class="content-section">

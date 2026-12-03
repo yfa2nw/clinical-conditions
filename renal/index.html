@@ -16,7 +16,7 @@
     <script src="../shared/map.js" defer></script>
 </head>
 
-<body data-specialty="renal">
+<body data-specialty="renal" data-sidebar="compact">
     <a class="skip-link" href="#content-panel">Skip to content</a>
 
     <main class="app-container">
@@ -36,8 +36,10 @@
             </div>
 
             <nav class="section-switch" aria-label="Section">
-                <a href="index.html" aria-current="page">Clinical</a>
+                <a href="index.html" data-view-tab="main" aria-current="page">Clinical</a>
+                <a href="index.html#hematuria-proteinuria" data-view-tab="approach" title="Special topics">Approach</a>
                 <a href="physiology.html">Physiology</a>
+                <a href="physiology.html#renal-pharm-diuretics" title="Pharmacology">Drugs</a>
             </nav>
 
             <div class="search" role="search">
@@ -54,12 +56,12 @@
                 <div class="station" data-organ="aki">
                 <p class="group-label" id="group-aki">Acute kidney injury</p>
                 <div class="condition-group" role="group" aria-labelledby="group-aki">
-                    <button type="button" class="condition-item active" data-condition="prerenal-aki" aria-current="true">Prerenal AKI</button>
+                    <button type="button" class="condition-item" data-condition="prerenal-aki">Prerenal AKI</button>
                     <button type="button" class="condition-item" data-condition="intrarenal-aki">Intrarenal AKI</button>
                     <button type="button" class="condition-item" data-condition="postrenal-aki">Postrenal AKI</button>
                     <button type="button" class="condition-item" data-condition="atn">Acute tubular necrosis</button>
                     <button type="button" class="condition-item" data-condition="ain">Acute interstitial nephritis</button>
-                    <button type="button" class="condition-item" data-condition="aki-workup">Comparison and workup</button>
+                    <button type="button" class="condition-item active" data-condition="aki-workup" data-overview aria-current="true">Comparison and workup</button>
                 </div>
                 </div>
 
@@ -82,7 +84,7 @@
                     <button type="button" class="condition-item" data-condition="anti-gbm-anca-alport">Anti-GBM, ANCA, and Alport</button>
                     <button type="button" class="condition-item" data-condition="iga-psgn-mpgn">IgA nephropathy, PSGN, and MPGN</button>
                     <button type="button" class="condition-item" data-condition="lupus-nephritis">Lupus nephritis</button>
-                    <button type="button" class="condition-item" data-condition="nephrotic-nephritic">Comparison and workup</button>
+                    <button type="button" class="condition-item" data-condition="nephrotic-nephritic" data-overview>Comparison and workup</button>
                 </div>
                 </div>
 
@@ -99,7 +101,7 @@
                 <p class="group-label" id="group-inherited">Cystic kidney disease</p>
                 <div class="condition-group" role="group" aria-labelledby="group-inherited">
                     <button type="button" class="condition-item" data-condition="pkd">Polycystic kidney disease</button>
-                    <button type="button" class="condition-item" data-condition="cyst-workup">Comparison and workup</button>
+                    <button type="button" class="condition-item" data-condition="cyst-workup" data-overview>Comparison and workup</button>
                 </div>
                 </div>
 
@@ -130,7 +132,7 @@
                     <button type="button" class="condition-item" data-condition="hypernatremia">Hypernatremia</button>
                     <button type="button" class="condition-item" data-condition="siadh">SIADH</button>
                     <button type="button" class="condition-item" data-condition="diabetes-insipidus">Diabetes insipidus</button>
-                    <button type="button" class="condition-item" data-condition="volume-workup">Comparison and workup</button>
+                    <button type="button" class="condition-item" data-condition="volume-workup" data-overview>Comparison and workup</button>
                 </div>
                 </div>
 
@@ -154,11 +156,11 @@
                     <button type="button" class="condition-item" data-condition="metabolic-acidosis">Metabolic acidosis</button>
                     <button type="button" class="condition-item" data-condition="metabolic-alkalosis">Metabolic alkalosis</button>
                     <button type="button" class="condition-item" data-condition="respiratory-acid-base">Respiratory acidosis and alkalosis</button>
-                    <button type="button" class="condition-item" data-condition="acid-base-workup">Comparison and workup</button>
+                    <button type="button" class="condition-item" data-condition="acid-base-workup" data-overview>Comparison and workup</button>
                 </div>
                 </div>
 
-                <div class="station" data-organ="topics">
+                <div class="station" data-organ="topics" data-view="approach">
                 <p class="group-label" id="group-topics">Special topics</p>
                 <div class="condition-group" role="group" aria-labelledby="group-topics">
                     <button type="button" class="condition-item" data-condition="hematuria-proteinuria">Localizing hematuria and proteinuria</button>
@@ -181,7 +183,7 @@
         <!-- Right content panel -->
         <section class="content-panel" id="content-panel" tabindex="0" aria-label="Condition details">
 
-            <article class="condition-content active" id="prerenal-aki" data-on-hold data-quiz-pdf="quizzes/prerenal-aki.pdf">
+            <article class="condition-content" id="prerenal-aki" data-on-hold data-quiz-pdf="quizzes/prerenal-aki.pdf">
                 <h2>Prerenal AKI</h2>
 
                 <section class="content-section">
@@ -3867,7 +3869,7 @@
                 </dialog>
             </article>
 
-            <article class="condition-content" id="aki-workup" data-on-hold data-quiz-pdf="quizzes/aki-workup.pdf">
+            <article class="condition-content active" id="aki-workup" data-on-hold data-quiz-pdf="quizzes/aki-workup.pdf">
                 <h2>AKI: Comparison and Workup</h2>
 
                 <!-- Definition and staging -->

@@ -17,7 +17,7 @@
     <script src="journey.js" defer></script>
 </head>
 
-<body data-specialty="gi-physiology" data-page="physiology">
+<body data-specialty="gi-physiology" data-page="physiology" data-sidebar="compact">
     <a class="skip-link" href="#content-panel">Skip to content</a>
 
     <main class="app-container">
@@ -38,7 +38,9 @@
 
             <nav class="section-switch" aria-label="Section">
                 <a href="index.html">Clinical</a>
-                <a href="physiology.html" aria-current="page">Physiology</a>
+                <a href="index.html#abdominal-pain" title="Special topics">Approach</a>
+                <a href="physiology.html" data-view-tab="main" aria-current="page">Physiology</a>
+                <a href="physiology.html#gi-pharm-acid" data-view-tab="drugs" title="Pharmacology">Drugs</a>
             </nav>
 
             <div class="search" role="search">
@@ -55,14 +57,14 @@
                 <div class="station" data-organ="esophagus">
                 <p class="group-label" id="group-esophagus">Development</p>
                 <div class="condition-group" role="group" aria-labelledby="group-esophagus">
-                    <button type="button" class="condition-item" data-condition="gi-embryology" data-keywords="Foregut, midgut, hindgut, and defects">GI embryology</button>
+                    <button type="button" class="condition-item active" data-condition="gi-embryology" aria-current="true" data-keywords="Foregut, midgut, hindgut, and defects">GI embryology</button>
                 </div>
                 </div>
 
                 <div class="station" data-organ="stomach">
                 <p class="group-label" id="group-stomach">Secretion</p>
                 <div class="condition-group" role="group" aria-labelledby="group-stomach">
-                    <button type="button" class="condition-item active" data-condition="gastric-secretion" aria-current="true" data-keywords="Cephalic, gastric, and intestinal phases">Gastric secretion</button>
+                    <button type="button" class="condition-item" data-condition="gastric-secretion" data-keywords="Cephalic, gastric, and intestinal phases">Gastric secretion</button>
                     <button type="button" class="condition-item" data-condition="biliary-pancreatic-secretion">Biliary and pancreatic secretion</button>
                     <button type="button" class="condition-item" data-condition="gi-hormones">GI hormones</button>
                 </div>
@@ -99,7 +101,7 @@
                 </div>
                 </div>
 
-                <div class="station" data-organ="pharmacology">
+                <div class="station" data-organ="pharmacology" data-view="drugs">
                 <p class="group-label" id="group-pharmacology">Pharmacology</p>
                 <div class="condition-group" role="group" aria-labelledby="group-pharmacology">
                     <button type="button" class="condition-item" data-condition="gi-pharm-acid" data-keywords="Antacids, H2R antagonists, PPIs, and barriers">Acid-suppressing and protective drugs</button>
@@ -126,7 +128,7 @@
         <section class="content-panel" id="content-panel" tabindex="0" aria-label="Topic details">
 
             <!-- Gastric secretion -->
-            <article class="condition-content" id="gi-embryology" data-stop="esophagus" data-quiz-pdf="quizzes/gi-embryology.pdf">
+            <article class="condition-content active" id="gi-embryology" data-stop="esophagus" data-quiz-pdf="quizzes/gi-embryology.pdf">
                 <h2>GI Embryology and Defects</h2>
 
                 <section class="content-section">
@@ -305,7 +307,7 @@
                 </dialog>
             </article>
 
-            <article class="condition-content active" id="gastric-secretion" data-stop="stomach" data-quiz-pdf="quizzes/gastric-secretion.pdf">
+            <article class="condition-content" id="gastric-secretion" data-stop="stomach" data-quiz-pdf="quizzes/gastric-secretion.pdf">
                 <h2>Gastric Secretion</h2>
 
                 <section class="content-section">

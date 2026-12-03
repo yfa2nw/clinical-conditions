@@ -16,7 +16,7 @@
     <script src="../shared/map.js" defer></script>
 </head>
 
-<body data-specialty="resp">
+<body data-specialty="resp" data-sidebar="compact">
     <a class="skip-link" href="#content-panel">Skip to content</a>
 
     <main class="app-container">
@@ -36,8 +36,10 @@
             </div>
 
             <nav class="section-switch" aria-label="Section">
-                <a href="index.html" aria-current="page">Clinical</a>
+                <a href="index.html" data-view-tab="main" aria-current="page">Clinical</a>
+                <a href="index.html#dyspnea" data-view-tab="approach" title="Special topics">Approach</a>
                 <a href="physiology.html">Physiology</a>
+                <a href="physiology.html#resp-pharm-bronchodilators" title="Pharmacology">Drugs</a>
             </nav>
 
             <div class="search" role="search">
@@ -54,11 +56,11 @@
                 <div class="station" data-organ="obstructive">
                 <p class="group-label" id="group-obstructive">Obstructive lung disease</p>
                 <div class="condition-group" role="group" aria-labelledby="group-obstructive">
-                    <button type="button" class="condition-item active" data-condition="asthma" aria-current="true">Asthma</button>
+                    <button type="button" class="condition-item" data-condition="asthma">Asthma</button>
                     <button type="button" class="condition-item" data-condition="copd">COPD</button>
                     <button type="button" class="condition-item" data-condition="bronchiectasis">Bronchiectasis</button>
                     <button type="button" class="condition-item" data-condition="cystic-fibrosis">Cystic fibrosis</button>
-                    <button type="button" class="condition-item" data-condition="obstructive-workup">Comparison and workup</button>
+                    <button type="button" class="condition-item active" data-condition="obstructive-workup" data-overview aria-current="true">Comparison and workup</button>
                 </div>
                 </div>
 
@@ -74,7 +76,7 @@
                     <button type="button" class="condition-item" data-condition="lung-abscess">Lung abscess and aspiration</button>
                     <button type="button" class="condition-item" data-condition="fungal-lung">Fungal lung infections</button>
                     <button type="button" class="condition-item" data-condition="tuberculosis">Tuberculosis</button>
-                    <button type="button" class="condition-item" data-condition="infection-workup">Comparison and workup</button>
+                    <button type="button" class="condition-item" data-condition="infection-workup" data-overview>Comparison and workup</button>
                 </div>
                 </div>
 
@@ -84,7 +86,7 @@
                     <button type="button" class="condition-item" data-condition="interstitial-lung-disease">Interstitial lung disease</button>
                     <button type="button" class="condition-item" data-condition="pneumoconiosis">Pneumoconiosis</button>
                     <button type="button" class="condition-item" data-condition="sarcoidosis">Sarcoidosis</button>
-                    <button type="button" class="condition-item" data-condition="restrictive-workup">Comparison and workup</button>
+                    <button type="button" class="condition-item" data-condition="restrictive-workup" data-overview>Comparison and workup</button>
                 </div>
                 </div>
 
@@ -93,7 +95,7 @@
                 <div class="condition-group" role="group" aria-labelledby="group-pleura">
                     <button type="button" class="condition-item" data-condition="pneumothorax">Pneumothorax</button>
                     <button type="button" class="condition-item" data-condition="pleural-effusion">Pleural effusion and empyema</button>
-                    <button type="button" class="condition-item" data-condition="pleural-workup">Comparison and workup</button>
+                    <button type="button" class="condition-item" data-condition="pleural-workup" data-overview>Comparison and workup</button>
                 </div>
                 </div>
 
@@ -131,7 +133,7 @@
                 </div>
                 </div>
 
-                <div class="station" data-organ="topics">
+                <div class="station" data-organ="topics" data-view="approach">
                 <p class="group-label" id="group-topics">Special topics</p>
                 <div class="condition-group" role="group" aria-labelledby="group-topics">
                     <button type="button" class="condition-item" data-condition="dyspnea">Localizing dyspnea</button>
@@ -155,7 +157,7 @@
         <!-- Right content panel -->
         <section class="content-panel" id="content-panel" tabindex="0" aria-label="Topic details">
 
-            <article class="condition-content active" id="asthma">
+            <article class="condition-content" id="asthma">
                 <h2>Asthma</h2>
 
                 <section class="content-section">
@@ -1529,7 +1531,7 @@
                 </section>
             </article>
 
-            <article class="condition-content" id="obstructive-workup">
+            <article class="condition-content active" id="obstructive-workup">
                 <h2>Obstructive Lung Disease: Comparison and Workup</h2>
 
                 <section class="content-section">

@@ -117,6 +117,8 @@ conditionContents.forEach((article) => {
 ========================= */
 
 let activeArticle = conditionContents.find((article) => article.classList.contains("active"));
+// The page marked active in the markup opens when there is no hash, and on going back to no hash
+const defaultPageId = activeArticle.id;
 
 function showCondition(id, { updateHistory = true, focusTitle = false } = {}) {
     const selectedContent = document.getElementById(id);
@@ -190,7 +192,7 @@ window.addEventListener("popstate", () => {
         openQuiz({ updateHistory: false, condition: quizHashCondition() });
         return;
     }
-    showCondition(conditionFromHash() || conditionContents[0].id, { updateHistory: false });
+    showCondition(conditionFromHash() || defaultPageId, { updateHistory: false });
 });
 
 /* =========================
@@ -307,6 +309,7 @@ function filterConditions() {
         : "";
 
     highlightMatches();
+    syncCompactSidebar();
 }
 
 searchInput.addEventListener("input", filterConditions);
@@ -375,7 +378,11 @@ function scrollToFirstMatch() {
 
 // Arrow keys move between conditions in the sidebar
 document.querySelector(".condition-list").addEventListener("keydown", (event) => {
-    const visible = conditionButtons.filter(isListed);
+    // Only buttons on screen, in the order shown: the compact sidebar hides closed groups and
+    // moves each overview page to the top of its group
+    const visible = conditionButtons
+        .filter((button) => isListed(button) && button.getClientRects().length)
+        .sort((a, b) => a.getBoundingClientRect().top - b.getBoundingClientRect().top);
     const index = visible.indexOf(document.activeElement);
     if (index === -1) return;
 
@@ -613,6 +620,120 @@ document.querySelectorAll(".condition-content[data-worksheet]:not([data-on-hold]
     link.innerHTML = `<span class="header-action-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 19l1-4L16 5l3 3L9 18z"/><path d="M14 7l3 3"/></svg></span><span class="header-action-label">Worksheet <span class="worksheet-tag">PDF</span></span>`;
     article.querySelector(".header-actions").append(link);
 });
+
+/* =========================
+   Compact sidebar, for systems with <body data-sidebar="compact">
+   One group is open at a time: the open page's, or the one whose label was clicked last.
+   A group's comparison and workup page (data-overview on its button) opens from the group's
+   label, and is shown as a marked first row of the open group. A group of one page is that page:
+   its label opens it and no list is shown. Stations with a data-view (special topics, "approach";
+   pharmacology, "drugs") sit behind their own tab in the section switch, and the rest are "main". While searching, every group with a match opens, in
+   both views. The phone layout has no group labels, so it keeps the pill row of the open view.
+========================= */
+
+const compactSidebar = document.body.dataset.sidebar === "compact";
+const sidebarStations = [...document.querySelectorAll(".condition-list .station")];
+const viewTabs = [...document.querySelectorAll(".section-switch [data-view-tab]")];
+const stationView = (station) => station.dataset.view || "main";
+const lastPageInView = {};
+let openStation = null;
+let currentView = "main";
+let followedPage = null;
+
+function syncCompactSidebar() {
+    if (!compactSidebar) return;
+    const searching = currentQuery() !== "";
+    document.body.classList.toggle("is-searching", searching);
+
+    sidebarStations.forEach((station) => {
+        station.classList.toggle("is-open", station === openStation);
+        station.classList.toggle("is-other-view", !searching && stationView(station) !== currentView);
+        const toggle = station.querySelector(".group-toggle");
+        const expanded = searching ? !station.classList.contains("filtered-out") : station === openStation;
+        // A one-page group is a link to its page, not a disclosure
+        if (toggle && !station.classList.contains("is-single")) toggle.setAttribute("aria-expanded", String(expanded));
+    });
+
+    viewTabs.forEach((tab) => {
+        if (tab.dataset.viewTab === currentView) tab.setAttribute("aria-current", "page");
+        else tab.removeAttribute("aria-current");
+    });
+}
+
+// The open page decides the view and the open group; it changes through showCondition and the quiz
+function followActivePage() {
+    const button = conditionButtons.find((item) => item.classList.contains("active"));
+    if (!button || button === followedPage) return;
+    followedPage = button;
+
+    const station = button.closest(".station");
+    currentView = stationView(station);
+    lastPageInView[currentView] = button.dataset.condition;
+    openStation = station;
+    sidebarStations.forEach((item) => {
+        const toggle = item.querySelector(".group-toggle");
+        const leadsHere = button.hasAttribute("data-overview") || item.classList.contains("is-single");
+        if (toggle) toggle.classList.toggle("is-current", item === station && leadsHere);
+    });
+    syncCompactSidebar();
+}
+
+if (compactSidebar) {
+    sidebarStations.forEach((station, index) => {
+        const label = station.querySelector(".group-label");
+        const group = station.querySelector(".condition-group");
+        const overview = station.querySelector(".condition-item[data-overview]");
+        const pages = station.querySelectorAll(".condition-item:not([data-overview])").length;
+        const single = !overview && pages === 1 ? station.querySelector(".condition-item") : null;
+        // A one-page group is named by its page's sidebar label, so the label says where it goes
+        const name = single ? labelFor(single.dataset.condition) : label.textContent.trim();
+        station.classList.toggle("is-single", Boolean(single));
+
+        if (!group.id) group.id = `station-group-${index}`;
+        const toggle = document.createElement("button");
+        toggle.type = "button";
+        toggle.className = "group-toggle";
+        toggle.setAttribute("aria-controls", group.id);
+        toggle.innerHTML = `<span class="group-name"></span><span class="group-count" aria-hidden="true">${pages}</span><span class="visually-hidden">, ${pages} pages</span><span class="group-chevron" aria-hidden="true"></span>`;
+        toggle.querySelector(".group-name").textContent = name;
+        const leadsTo = overview || single;
+        if (leadsTo) toggle.title = `Open ${document.getElementById(leadsTo.dataset.condition).querySelector("h2").textContent}`;
+        if (single) {
+            toggle.removeAttribute("aria-controls");
+            toggle.querySelector(".group-count").remove();
+            toggle.querySelector(".group-chevron").remove();
+            toggle.querySelector(".visually-hidden").remove();
+        }
+        label.replaceChildren(toggle);
+
+        toggle.addEventListener("click", () => {
+            if (leadsTo) {
+                // Opening the overview, or the group's only page, opens its group through followActivePage
+                openStation = station;
+                showCondition(leadsTo.dataset.condition);
+            } else {
+                openStation = openStation === station ? null : station;
+            }
+            syncCompactSidebar();
+        });
+    });
+
+    // A view tab opens the page last read in that view, or its first page
+    viewTabs.forEach((tab) => {
+        tab.addEventListener("click", (event) => {
+            event.preventDefault();
+            const view = tab.dataset.viewTab;
+            if (view === currentView) return;
+            const first = sidebarStations.find((station) => stationView(station) === view);
+            const id = lastPageInView[view] || (first && first.querySelector(".condition-item").dataset.condition);
+            if (id) showCondition(id, { focusTitle: true });
+        });
+    });
+
+    const pageObserver = new MutationObserver(followActivePage);
+    conditionButtons.forEach((button) => pageObserver.observe(button, { attributes: true, attributeFilter: ["class"] }));
+    followActivePage();
+}
 
 /* =========================
    Start-up

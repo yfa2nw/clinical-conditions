@@ -17,7 +17,7 @@
     <script src="journey.js" defer></script>
 </head>
 
-<body data-specialty="gi">
+<body data-specialty="gi" data-sidebar="compact">
     <a class="skip-link" href="#content-panel">Skip to content</a>
 
     <main class="app-container">
@@ -37,8 +37,10 @@
             </div>
 
             <nav class="section-switch" aria-label="Section">
-                <a href="index.html" aria-current="page">Clinical</a>
+                <a href="index.html" data-view-tab="main" aria-current="page">Clinical</a>
+                <a href="index.html#abdominal-pain" data-view-tab="approach" title="Special topics">Approach</a>
                 <a href="physiology.html">Physiology</a>
+                <a href="physiology.html#gi-pharm-acid" title="Pharmacology">Drugs</a>
             </nav>
 
             <div class="search" role="search">
@@ -55,11 +57,11 @@
                 <div class="station" data-organ="esophagus">
                 <p class="group-label" id="group-esophagus">Esophagus</p>
                 <div class="condition-group" role="group" aria-labelledby="group-esophagus">
-                    <button type="button" class="condition-item active" data-condition="gerd-esophagitis" aria-current="true">GERD and esophagitis</button>
+                    <button type="button" class="condition-item" data-condition="gerd-esophagitis">GERD and esophagitis</button>
                     <button type="button" class="condition-item" data-condition="esophageal-motility">Esophageal motility disorders</button>
                     <button type="button" class="condition-item" data-condition="esophageal-cancer">Barrett and esophageal cancer</button>
                     <button type="button" class="condition-item" data-condition="esophageal-tears">Tears and varices</button>
-                    <button type="button" class="condition-item" data-condition="esophagus-workup">Comparison and workup</button>
+                    <button type="button" class="condition-item active" data-condition="esophagus-workup" data-overview aria-current="true">Comparison and workup</button>
                 </div>
                 </div>
 
@@ -69,7 +71,7 @@
                     <button type="button" class="condition-item" data-condition="gastritis-pud" data-keywords="Peptic ulcer disease">Gastritis and PUD</button>
                     <button type="button" class="condition-item" data-condition="gastric-tumors">Gastric tumors</button>
                     <button type="button" class="condition-item" data-condition="dyspepsia-gastroparesis">Dyspepsia and gastroparesis</button>
-                    <button type="button" class="condition-item" data-condition="stomach-workup">Comparison and workup</button>
+                    <button type="button" class="condition-item" data-condition="stomach-workup" data-overview>Comparison and workup</button>
                 </div>
                 </div>
 
@@ -102,7 +104,7 @@
                     <button type="button" class="condition-item" data-condition="cirrhosis">Cirrhosis</button>
                     <button type="button" class="condition-item" data-condition="portal-hypertension">Portal hypertension and ascites</button>
                     <button type="button" class="condition-item" data-condition="encephalopathy-hepatorenal">Encephalopathy and hepatorenal</button>
-                    <button type="button" class="condition-item" data-condition="liver-workup">Comparison and workup</button>
+                    <button type="button" class="condition-item" data-condition="liver-workup" data-overview>Comparison and workup</button>
                 </div>
                 </div>
 
@@ -112,7 +114,7 @@
                     <button type="button" class="condition-item" data-condition="gallbladder-stones" data-keywords="Biliary colic, Mirizzi, fistulas, gallstone ileus">Gallstones and cholecystitis</button>
                     <button type="button" class="condition-item" data-condition="bile-duct-stones" data-keywords="Gallstone pancreatitis, ascending cholangitis">Choledocholithiasis and cholangitis</button>
                     <button type="button" class="condition-item" data-condition="biliary-cancer" data-keywords="Periampullary, Courvoisier law, cholangiocarcinoma">Biliary malignancies</button>
-                    <button type="button" class="condition-item" data-condition="biliary-workup">Comparison and workup</button>
+                    <button type="button" class="condition-item" data-condition="biliary-workup" data-overview>Comparison and workup</button>
                 </div>
                 </div>
 
@@ -123,7 +125,7 @@
                     <button type="button" class="condition-item" data-condition="chronic-pancreatitis">Chronic pancreatitis</button>
                     <button type="button" class="condition-item" data-condition="pancreatic-cancer">Pancreatic cancer</button>
                     <button type="button" class="condition-item" data-condition="pancreatic-net">Neuroendocrine tumors and carcinoid</button>
-                    <button type="button" class="condition-item" data-condition="pancreas-workup">Comparison and workup</button>
+                    <button type="button" class="condition-item" data-condition="pancreas-workup" data-overview>Comparison and workup</button>
                 </div>
                 </div>
 
@@ -135,7 +137,7 @@
                     <button type="button" class="condition-item" data-condition="diarrhea">Acute diarrhea</button>
                     <button type="button" class="condition-item" data-condition="chronic-diarrhea">Chronic diarrhea</button>
                     <button type="button" class="condition-item" data-condition="ibs" data-keywords="Irritable bowel syndrome">IBS</button>
-                    <button type="button" class="condition-item" data-condition="diarrhea-workup">Comparison and workup</button>
+                    <button type="button" class="condition-item" data-condition="diarrhea-workup" data-overview>Comparison and workup</button>
                 </div>
                 </div>
 
@@ -144,7 +146,7 @@
                 <div class="condition-group" role="group" aria-labelledby="group-bowel">
                     <button type="button" class="condition-item" data-condition="crohn">Crohn disease</button>
                     <button type="button" class="condition-item" data-condition="ulcerative-colitis">Ulcerative colitis</button>
-                    <button type="button" class="condition-item" data-condition="ibd">Comparison and workup</button>
+                    <button type="button" class="condition-item" data-condition="ibd">IBD: comparison and workup</button>
                     <button type="button" class="condition-item" data-condition="intestinal-ischemia">Intestinal ischemia</button>
                     <button type="button" class="condition-item" data-condition="appendicitis">Appendicitis</button>
                     <button type="button" class="condition-item" data-condition="diverticular-diseases">Diverticular diseases</button>
@@ -169,7 +171,7 @@
                 </div>
                 </div>
 
-                <div class="station" data-organ="special">
+                <div class="station" data-organ="special" data-view="approach">
                 <p class="group-label" id="group-special">Special topics</p>
                 <div class="condition-group" role="group" aria-labelledby="group-special">
                     <button type="button" class="condition-item" data-condition="abdominal-pain">Localizing abdominal pain</button>
@@ -195,7 +197,7 @@
         <section class="content-panel" id="content-panel" tabindex="0" aria-label="Condition details">
 
             <!-- GERD and esophagitis -->
-            <article class="condition-content active" id="gerd-esophagitis" data-on-hold data-aliases="esophagitis gerd" data-stop="esophagus" data-worksheet="worksheets/gerd-esophagitis.pdf" data-quiz-pdf="quizzes/gerd-esophagitis.pdf">
+            <article class="condition-content" id="gerd-esophagitis" data-on-hold data-aliases="esophagitis gerd" data-stop="esophagus" data-worksheet="worksheets/gerd-esophagitis.pdf" data-quiz-pdf="quizzes/gerd-esophagitis.pdf">
                 <h2>GERD and Esophagitis</h2>
 
                 <section class="content-section">
@@ -9690,7 +9692,7 @@
                 </section>
             </article>
 
-            <article class="condition-content" id="esophagus-workup" data-stop="esophagus">
+            <article class="condition-content active" id="esophagus-workup" data-stop="esophagus">
                 <h2>Esophageal Disease: Comparison and Workup</h2>
 
                 <section class="content-section">

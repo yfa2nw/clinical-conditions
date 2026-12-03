@@ -114,6 +114,7 @@ body {
 ========================= */
 
 .station {
+    --closed-station: 80px; /* a closed group keeps room for a whole neuron */
     min-height: 124px;
     padding-top: 22px;
 }

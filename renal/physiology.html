@@ -16,7 +16,7 @@
     <script src="../shared/map.js" defer></script>
 </head>
 
-<body data-specialty="renal-physiology" data-page="physiology">
+<body data-specialty="renal-physiology" data-page="physiology" data-sidebar="compact">
     <a class="skip-link" href="#content-panel">Skip to content</a>
 
     <main class="app-container">
@@ -37,7 +37,9 @@
 
             <nav class="section-switch" aria-label="Section">
                 <a href="index.html">Clinical</a>
-                <a href="physiology.html" aria-current="page">Physiology</a>
+                <a href="index.html#hematuria-proteinuria" title="Special topics">Approach</a>
+                <a href="physiology.html" data-view-tab="main" aria-current="page">Physiology</a>
+                <a href="physiology.html#renal-pharm-diuretics" data-view-tab="drugs" title="Pharmacology">Drugs</a>
             </nav>
 
             <div class="search" role="search">
@@ -77,7 +79,7 @@
                 </div>
                 </div>
 
-                <div class="station" data-organ="pharmacology">
+                <div class="station" data-organ="pharmacology" data-view="drugs">
                 <p class="group-label" id="group-pharmacology">Pharmacology</p>
                 <div class="condition-group" role="group" aria-labelledby="group-pharmacology">
                     <button type="button" class="condition-item" data-condition="renal-pharm-diuretics">Diuretics</button>

@@ -17,7 +17,7 @@
     <script src="concepts.js" defer></script>
 </head>
 
-<body data-specialty="neuro">
+<body data-specialty="neuro" data-sidebar="compact">
     <a class="skip-link" href="#content-panel">Skip to content</a>
 
     <main class="app-container">
@@ -37,8 +37,10 @@
             </div>
 
             <nav class="section-switch" aria-label="Section">
-                <a href="index.html" aria-current="page">Clinical</a>
+                <a href="index.html" data-view-tab="main" aria-current="page">Clinical</a>
+                <a href="index.html#localizing-lesions" data-view-tab="approach" title="Special topics">Approach</a>
                 <a href="physiology.html">Physiology</a>
+                <a href="physiology.html#neuro-pharm-clots" title="Pharmacology">Drugs</a>
             </nav>
 
             <div class="search" role="search">
@@ -55,13 +57,13 @@
                 <div class="station" data-organ="vascular">
                 <p class="group-label" id="group-vascular">Stroke</p>
                 <div class="condition-group" role="group" aria-labelledby="group-vascular">
-                    <button type="button" class="condition-item active" data-condition="stroke-symptoms" aria-current="true">Stroke syndromes by location</button>
+                    <button type="button" class="condition-item" data-condition="stroke-symptoms">Stroke syndromes by location</button>
                     <button type="button" class="condition-item" data-condition="tia-carotid">TIA and carotid disease</button>
                     <button type="button" class="condition-item" data-condition="ischemic-stroke">Acute ischemic stroke</button>
                     <button type="button" class="condition-item" data-condition="intracerebral-hemorrhage">Intracerebral hemorrhage</button>
                     <button type="button" class="condition-item" data-condition="subarachnoid-hemorrhage">Subarachnoid hemorrhage</button>
                     <button type="button" class="condition-item" data-condition="venous-thrombosis">Cerebral venous thrombosis</button>
-                    <button type="button" class="condition-item" data-condition="stroke-workup">Comparison and workup</button>
+                    <button type="button" class="condition-item active" data-condition="stroke-workup" data-overview aria-current="true">Comparison and workup</button>
                 </div>
                 </div>
 
@@ -72,7 +74,7 @@
                     <button type="button" class="condition-item" data-condition="tension-cluster">Tension-type and cluster</button>
                     <button type="button" class="condition-item" data-condition="trigeminal-neuralgia">Trigeminal neuralgia</button>
                     <button type="button" class="condition-item" data-condition="secondary-headache">Secondary headache</button>
-                    <button type="button" class="condition-item" data-condition="headache-workup">Comparison and workup</button>
+                    <button type="button" class="condition-item" data-condition="headache-workup" data-overview>Comparison and workup</button>
                 </div>
                 </div>
 
@@ -103,7 +105,7 @@
                     <button type="button" class="condition-item" data-condition="viral-meningitis-encephalitis">Viral meningitis and encephalitis</button>
                     <button type="button" class="condition-item" data-condition="brain-abscess">Brain abscess and other infections</button>
                     <button type="button" class="condition-item" data-condition="prion-pml">Prion disease and PML</button>
-                    <button type="button" class="condition-item" data-condition="cns-infection-workup">Comparison and workup</button>
+                    <button type="button" class="condition-item" data-condition="cns-infection-workup" data-overview>Comparison and workup</button>
                 </div>
                 </div>
 
@@ -114,7 +116,7 @@
                     <button type="button" class="condition-item" data-condition="nmosd">NMOSD</button>
                     <button type="button" class="condition-item" data-condition="mogad">MOGAD</button>
                     <button type="button" class="condition-item" data-condition="autoimmune-encephalitis">Autoimmune encephalitis</button>
-                    <button type="button" class="condition-item" data-condition="demyelinating-workup">Comparison and workup</button>
+                    <button type="button" class="condition-item" data-condition="demyelinating-workup" data-overview>Comparison and workup</button>
                 </div>
                 </div>
 
@@ -138,7 +140,7 @@
                     <button type="button" class="condition-item" data-condition="myasthenia-lambert-eaton">Myasthenia gravis and Lambert-Eaton</button>
                     <button type="button" class="condition-item" data-condition="als-sma">ALS and SMA</button>
                     <button type="button" class="condition-item" data-condition="muscular-dystrophies">Muscular dystrophies</button>
-                    <button type="button" class="condition-item" data-condition="neuromuscular-workup">Comparison and workup</button>
+                    <button type="button" class="condition-item" data-condition="neuromuscular-workup" data-overview>Comparison and workup</button>
                 </div>
                 </div>
 
@@ -161,7 +163,7 @@
                     <button type="button" class="condition-item" data-condition="delirium">Delirium</button>
                     <button type="button" class="condition-item" data-condition="coma-brain-death">Coma and brain death</button>
                     <button type="button" class="condition-item" data-condition="wernicke-korsakoff">Wernicke-Korsakoff syndrome</button>
-                    <button type="button" class="condition-item" data-condition="cognition-workup">Comparison and workup</button>
+                    <button type="button" class="condition-item" data-condition="cognition-workup" data-overview>Comparison and workup</button>
                 </div>
                 </div>
 
@@ -198,7 +200,7 @@
                 </div>
                 </div>
 
-                <div class="station" data-organ="special">
+                <div class="station" data-organ="special" data-view="approach">
                 <p class="group-label" id="group-special">Special topics</p>
                 <div class="condition-group" role="group" aria-labelledby="group-special">
                     <button type="button" class="condition-item" data-condition="localizing-lesions">Localizing a lesion</button>
@@ -220,7 +222,7 @@
         <!-- Right content panel -->
         <section class="content-panel" id="content-panel" tabindex="0" aria-label="Condition details">
 
-            <article class="condition-content active" id="stroke-symptoms" data-on-hold data-worksheet="worksheets/stroke-symptoms.pdf">
+            <article class="condition-content" id="stroke-symptoms" data-on-hold data-worksheet="worksheets/stroke-symptoms.pdf">
                 <h2>Stroke Syndromes by Location</h2>
 
                 <section class="content-section">
@@ -2614,7 +2616,7 @@
                 </section>
             </article>
 
-            <article class="condition-content" id="stroke-workup">
+            <article class="condition-content active" id="stroke-workup">
                 <h2>Stroke: Comparison and Workup</h2>
 
                 <section class="content-section">

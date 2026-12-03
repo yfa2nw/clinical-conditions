@@ -16,7 +16,7 @@
     <script src="../shared/map.js" defer></script>
 </head>
 
-<body data-specialty="cardio">
+<body data-specialty="cardio" data-sidebar="compact">
     <a class="skip-link" href="#content-panel">Skip to content</a>
 
     <main class="app-container">
@@ -36,8 +36,10 @@
             </div>
 
             <nav class="section-switch" aria-label="Section">
-                <a href="index.html" aria-current="page">Clinical</a>
+                <a href="index.html" data-view-tab="main" aria-current="page">Clinical</a>
+                <a href="index.html#chest-pain" data-view-tab="approach" title="Special topics">Approach</a>
                 <a href="physiology.html">Physiology</a>
+                <a href="physiology.html#cardio-pharm-autonomic" title="Pharmacology">Drugs</a>
             </nav>
 
             <div class="search" role="search">
@@ -54,12 +56,12 @@
                 <div class="station" data-organ="valves">
                 <p class="group-label" id="group-valves">Valvular disease</p>
                 <div class="condition-group" role="group" aria-labelledby="group-valves">
-                    <button type="button" class="condition-item active" data-condition="aortic-stenosis" aria-current="true">Aortic stenosis</button>
+                    <button type="button" class="condition-item" data-condition="aortic-stenosis">Aortic stenosis</button>
                     <button type="button" class="condition-item" data-condition="aortic-regurgitation">Aortic regurgitation</button>
                     <button type="button" class="condition-item" data-condition="mitral-stenosis">Mitral stenosis</button>
                     <button type="button" class="condition-item" data-condition="mitral-regurgitation">Mitral regurgitation</button>
                     <button type="button" class="condition-item" data-condition="right-sided-valves">Tricuspid and pulmonary valves</button>
-                    <button type="button" class="condition-item" data-condition="valve-workup">Comparison and workup</button>
+                    <button type="button" class="condition-item active" data-condition="valve-workup" data-overview aria-current="true">Comparison and workup</button>
                 </div>
                 </div>
 
@@ -81,7 +83,7 @@
                     <button type="button" class="condition-item" data-condition="nstemi-unstable-angina">NSTEMI and unstable angina</button>
                     <button type="button" class="condition-item" data-condition="stemi">STEMI</button>
                     <button type="button" class="condition-item" data-condition="mi-complications">Complications of MI</button>
-                    <button type="button" class="condition-item" data-condition="acs-workup">Comparison and workup</button>
+                    <button type="button" class="condition-item" data-condition="acs-workup">ACS: comparison and workup</button>
                 </div>
                 </div>
 
@@ -103,7 +105,7 @@
                     <button type="button" class="condition-item" data-condition="ventricular-arrhythmias">Ventricular arrhythmias</button>
                     <button type="button" class="condition-item" data-condition="long-qt">Long QT and inherited syndromes</button>
                     <button type="button" class="condition-item" data-condition="cardiac-arrest">Cardiac arrest</button>
-                    <button type="button" class="condition-item" data-condition="arrhythmia-workup">Comparison and workup</button>
+                    <button type="button" class="condition-item" data-condition="arrhythmia-workup" data-overview>Comparison and workup</button>
                 </div>
                 </div>
 
@@ -114,7 +116,7 @@
                     <button type="button" class="condition-item" data-condition="dilated-cardiomyopathy">Dilated</button>
                     <button type="button" class="condition-item" data-condition="restrictive-cardiomyopathy">Restrictive</button>
                     <button type="button" class="condition-item" data-condition="other-cardiomyopathies">Arrhythmogenic, Takotsubo, and others</button>
-                    <button type="button" class="condition-item" data-condition="cardiomyopathy-workup">Comparison and workup</button>
+                    <button type="button" class="condition-item" data-condition="cardiomyopathy-workup" data-overview>Comparison and workup</button>
                 </div>
                 </div>
 
@@ -157,7 +159,7 @@
                 </div>
                 </div>
 
-                <div class="station" data-organ="topics">
+                <div class="station" data-organ="topics" data-view="approach">
                 <p class="group-label" id="group-topics">Special topics</p>
                 <div class="condition-group" role="group" aria-labelledby="group-topics">
                     <button type="button" class="condition-item" data-condition="chest-pain">Localizing chest pain</button>
@@ -180,7 +182,7 @@
         <!-- Right content panel -->
         <section class="content-panel" id="content-panel" tabindex="0" aria-label="Topic details">
 
-            <article class="condition-content active" id="aortic-stenosis">
+            <article class="condition-content" id="aortic-stenosis">
                 <h2>Aortic Stenosis</h2>
 
                 <section class="content-section">
@@ -1628,7 +1630,7 @@
                 </section>
             </article>
 
-            <article class="condition-content" id="valve-workup">
+            <article class="condition-content active" id="valve-workup">
                 <h2>Valvular Disease: Comparison and Workup</h2>
 
                 <section class="content-section">
